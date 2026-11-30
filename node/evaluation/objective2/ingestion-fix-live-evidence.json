@@ -1,0 +1,14 @@
+{
+  "recovered_sample_aliases": [
+    {
+      "sensor_id": "N1_TEMP01",
+      "event_time": "2026-11-19T22:00:16.137780Z",
+      "original_id": "NODE001-1988e38dd0cfeb8cfbcd7846a382593b-1809",
+      "alias_id": "NODE001-1988e38dd0cfeb8cfbcd7846a382593b-1812",
+      "received_at": "2026-11-19T22:08:53.409203Z"
+    }
+  ],
+  "backend_regressions_passed": 64,
+  "firmware_unchanged": true,
+  "schema_migration_required": false
+}

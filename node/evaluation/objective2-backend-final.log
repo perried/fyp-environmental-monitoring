@@ -1,0 +1,120 @@
+test_mqtt_ack_is_committed_before_transport_ack (test_actuators.ActuatorTests.test_mqtt_ack_is_committed_before_transport_ack) ... ok
+test_revision_restart_expiry_and_independent_actuators (test_actuators.ActuatorTests.test_revision_restart_expiry_and_independent_actuators) ... ok
+test_validation_disabled_nodes_and_rejected_or_protected_output (test_actuators.ActuatorTests.test_validation_disabled_nodes_and_rejected_or_protected_output) ... ok
+test_actuator_delivery_retention_and_device_report (test_alert_transport.AlertTransportTests.test_actuator_delivery_retention_and_device_report) ... C:\Users\perie\AppData\Local\Programs\Python\Python314\Lib\site-packages\paho\mqtt\client.py:2343: ResourceWarning: unclosed <socket.socket fd=832, family=2, type=1, proto=0, laddr=('127.0.0.1', 51626), raddr=('127.0.0.1', 51623)>
+  self._sockpairR, self._sockpairW = _socketpair_compat()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+C:\Users\perie\AppData\Local\Programs\Python\Python314\Lib\site-packages\paho\mqtt\client.py:2343: ResourceWarning: unclosed <socket.socket fd=836, family=2, type=1, proto=0, laddr=('127.0.0.1', 51623), raddr=('127.0.0.1', 51626)>
+  self._sockpairR, self._sockpairW = _socketpair_compat()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+ok
+test_commit_receipt_duplicate_acknowledgment_and_recovery (test_alert_transport.AlertTransportTests.test_commit_receipt_duplicate_acknowledgment_and_recovery) ... ok
+test_retained_threshold_delivery_and_device_acknowledgment (test_alert_transport.AlertTransportTests.test_retained_threshold_delivery_and_device_acknowledgment) ... C:\Users\perie\AppData\Local\Programs\Python\Python314\Lib\site-packages\paho\mqtt\client.py:2343: ResourceWarning: unclosed <socket.socket fd=660, family=2, type=1, proto=0, laddr=('127.0.0.1', 51642), raddr=('127.0.0.1', 51641)>
+  self._sockpairR, self._sockpairW = _socketpair_compat()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+C:\Users\perie\AppData\Local\Programs\Python\Python314\Lib\site-packages\paho\mqtt\client.py:2343: ResourceWarning: unclosed <socket.socket fd=424, family=2, type=1, proto=0, laddr=('127.0.0.1', 51641), raddr=('127.0.0.1', 51642)>
+  self._sockpairR, self._sockpairW = _socketpair_compat()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+ok
+test_aggregate_validation_and_line_protocol (test_backend.DatabaseTests.test_aggregate_validation_and_line_protocol) ... ok
+test_alert_ack_resolution_and_sensor_ownership (test_backend.DatabaseTests.test_alert_ack_resolution_and_sensor_ownership) ... ok
+test_bounded_clock_skew_preserves_timestamps_and_evidence (test_backend.DatabaseTests.test_bounded_clock_skew_preserves_timestamps_and_evidence) ... ok
+test_clock_migration_preserves_populated_database (test_backend.DatabaseTests.test_clock_migration_preserves_populated_database) ... ERROR
+test_evaluation_integrity_and_link_actuator (test_backend.DatabaseTests.test_evaluation_integrity_and_link_actuator) ... ok
+test_history_adapter (test_backend.DatabaseTests.test_history_adapter) ... ok
+test_http_routes_and_errors (test_backend.DatabaseTests.test_http_routes_and_errors) ... 127.0.0.1 - - [19/Nov/2026 09:10:46] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [19/Nov/2026 09:10:46] "GET /api/snapshot HTTP/1.1" 200 -
+127.0.0.1 - - [19/Nov/2026 09:10:46] "GET /database.html HTTP/1.1" 302 -
+127.0.0.1 - - [19/Nov/2026 09:10:46] "GET /index.html HTTP/1.1" 200 -
+127.0.0.1 - - [19/Nov/2026 09:10:46] "GET /frontend/?sample=1 HTTP/1.1" 302 -
+127.0.0.1 - - [19/Nov/2026 09:10:46] "GET /index.html?sample=1 HTTP/1.1" 200 -
+127.0.0.1 - - [19/Nov/2026 09:10:46] "POST /api/sites/SITE001/settings HTTP/1.1" 200 -
+127.0.0.1 - - [19/Nov/2026 09:10:46] "POST /api/alerts/A1/clear HTTP/1.1" 200 -
+127.0.0.1 - - [19/Nov/2026 09:10:46] "POST /api/alerts/A1/clear HTTP/1.1" 400 -
+127.0.0.1 - - [19/Nov/2026 09:10:46] "POST /api/nodes/NODE001/actuators/fan HTTP/1.1" 200 -
+127.0.0.1 - - [19/Nov/2026 09:10:46] "POST /api/ingest HTTP/1.1" 202 -
+127.0.0.1 - - [19/Nov/2026 09:10:46] "POST /api/records/site HTTP/1.1" 403 -
+127.0.0.1 - - [19/Nov/2026 09:10:46] "GET /api/history?sensor_id=N1_TEMP01&hours=2 HTTP/1.1" 400 -
+ok
+test_invalid_payloads_roll_back (test_backend.DatabaseTests.test_invalid_payloads_roll_back) ... ok
+test_manual_clear_does_not_fabricate_power_restoration (test_backend.DatabaseTests.test_manual_clear_does_not_fabricate_power_restoration) ... ok
+test_manual_clear_preserves_history_and_survives_restart_and_replay (test_backend.DatabaseTests.test_manual_clear_preserves_history_and_survives_restart_and_replay) ... ok
+test_manual_clear_validation_and_device_recovery_provenance (test_backend.DatabaseTests.test_manual_clear_validation_and_device_recovery_provenance) ... ok
+test_metadata_validation (test_backend.DatabaseTests.test_metadata_validation) ... ok
+test_migration_seed_and_restart (test_backend.DatabaseTests.test_migration_seed_and_restart) ... ok
+test_mqtt_topic_identity (test_backend.DatabaseTests.test_mqtt_topic_identity) ... ok
+test_outbox_failure_and_retry (test_backend.DatabaseTests.test_outbox_failure_and_retry) ... ok
+test_relationships_and_history_deletion_restricted (test_backend.DatabaseTests.test_relationships_and_history_deletion_restricted) ... ok
+test_replay_does_not_replace_newer_observation (test_backend.DatabaseTests.test_replay_does_not_replace_newer_observation) ... ok
+test_single_sensor_migration_retires_channels_preserving_history (test_backend.DatabaseTests.test_single_sensor_migration_retires_channels_preserving_history) ... ERROR
+test_site_settings_survive_restart_and_apply_to_new_nodes (test_backend.DatabaseTests.test_site_settings_survive_restart_and_apply_to_new_nodes) ... ok
+test_telemetry_delivery_and_duplicate (test_backend.DatabaseTests.test_telemetry_delivery_and_duplicate) ... ok
+test_unresolved_alerts_are_not_lost_behind_history_limit (test_backend.DatabaseTests.test_unresolved_alerts_are_not_lost_behind_history_limit) ... ok
+test_version_one_migration_preserves_inventory_and_alerts (test_backend.DatabaseTests.test_version_one_migration_preserves_inventory_and_alerts) ... FAIL
+test_ack_identity_values_and_disabled_node (test_configuration.ConfigurationTests.test_ack_identity_values_and_disabled_node) ... ok
+test_configuration_revision_persistence_and_new_node_inheritance (test_configuration.ConfigurationTests.test_configuration_revision_persistence_and_new_node_inheritance) ... ok
+test_mqtt_ack_follows_database_commit (test_configuration.ConfigurationTests.test_mqtt_ack_follows_database_commit) ... ok
+test_ack_only_after_storage_or_permanent_rejection (test_mqtt.MqttTests.test_ack_only_after_storage_or_permanent_rejection) ... ok
+test_alert_receipts_follow_commit_retry_and_resolution (test_mqtt.MqttTests.test_alert_receipts_follow_commit_retry_and_resolution) ... ok
+test_connection_failure_retries_and_shutdown_disconnects (test_mqtt.MqttTests.test_connection_failure_retries_and_shutdown_disconnects) ... ok
+test_power_loss_retry_acknowledgment_and_restoration_without_readings (test_mqtt.MqttTests.test_power_loss_retry_acknowledgment_and_restoration_without_readings) ... ok
+test_second_dashboard_cannot_bind_same_port (test_mqtt.MqttTests.test_second_dashboard_cannot_bind_same_port) ... ok
+test_stopped_worker_does_not_connect (test_mqtt.MqttTests.test_stopped_worker_does_not_connect) ... ok
+test_all_durable_routine_types_receive_commit_receipts (test_objective2.Objective2Tests.test_all_durable_routine_types_receive_commit_receipts) ... ok
+test_commit_then_receipt_and_lost_receipt_reboot_dedup (test_objective2.Objective2Tests.test_commit_then_receipt_and_lost_receipt_reboot_dedup) ... ok
+test_conflicting_id_cannot_release_queue (test_objective2.Objective2Tests.test_conflicting_id_cannot_release_queue) ... ok
+test_failed_write_has_no_receipt_or_transport_ack (test_objective2.Objective2Tests.test_failed_write_has_no_receipt_or_transport_ack) ... ok
+test_full_sync_and_migration_are_idempotent (test_objective2.Objective2Tests.test_full_sync_and_migration_are_idempotent) ... ok
+test_integrity_write_failure_has_no_receipt (test_objective2.Objective2Tests.test_integrity_write_failure_has_no_receipt) ... ok
+test_offline_cold_boot_has_explicit_unknown_time_and_stable_dedup (test_objective2.Objective2Tests.test_offline_cold_boot_has_explicit_unknown_time_and_stable_dedup) ... ok
+test_unknown_clock_requires_uptime_and_invalid_topic_is_not_receipted (test_objective2.Objective2Tests.test_unknown_clock_requires_uptime_and_invalid_topic_is_not_receipted) ... ok
+test_conflict_rolls_back_and_invalid_counts_create_nothing (test_samples.SampleTests.test_conflict_rolls_back_and_invalid_counts_create_nothing) ... ok
+test_full_fleet_persists_without_resetting_edits_or_device_inventory (test_samples.SampleTests.test_full_fleet_persists_without_resetting_edits_or_device_inventory) ... ok
+test_history_ranges_aggregates_and_device_isolation (test_samples.SampleTests.test_history_ranges_aggregates_and_device_isolation) ... ok
+test_sample_http_history_does_not_require_influx (test_samples.SampleTests.test_sample_http_history_does_not_require_influx) ... 127.0.0.1 - - [19/Nov/2026 09:10:59] "GET /api/history?sensor_id=SAMPLE-NODE-001-TEMP01&hours=24&method=raw HTTP/1.1" 200 -
+ok
+test_all_scenarios_persist_through_http_and_recover (test_simulator.SimulatorTests.test_all_scenarios_persist_through_http_and_recover) ... ok
+test_cli_one_batch_and_invalid_payload (test_simulator.SimulatorTests.test_cli_one_batch_and_invalid_payload) ... ok
+test_collision_and_disabled_inventory_do_not_get_adopted (test_simulator.SimulatorTests.test_collision_and_disabled_inventory_do_not_get_adopted) ... ok
+test_disabled_sensor_stops_registration (test_simulator.SimulatorTests.test_disabled_sensor_stops_registration) ... ok
+test_saved_settings_preserved_and_used (test_simulator.SimulatorTests.test_saved_settings_preserved_and_used) ... ok
+test_unavailable_server_and_permanent_errors (test_simulator.SimulatorTests.test_unavailable_server_and_permanent_errors) ... ok
+test_uncertain_commit_retries_identical_message (test_simulator.SimulatorTests.test_uncertain_commit_retries_identical_message) ... ok
+test_fault_retains_alarm_and_raw_null_without_erasing_other_telemetry (test_temperature_state.TemperatureStateTests.test_fault_retains_alarm_and_raw_null_without_erasing_other_telemetry) ... ok
+test_history_restart_replay_and_latest_order (test_temperature_state.TemperatureStateTests.test_history_restart_replay_and_latest_order) ... ok
+test_invalid_diagnostics_roll_back_entire_delivery (test_temperature_state.TemperatureStateTests.test_invalid_diagnostics_roll_back_entire_delivery) ... ok
+test_legacy_heartbeat_still_accepted_and_conflicts_detected (test_temperature_state.TemperatureStateTests.test_legacy_heartbeat_still_accepted_and_conflicts_detected) ... ok
+
+======================================================================
+ERROR: test_clock_migration_preserves_populated_database (test_backend.DatabaseTests.test_clock_migration_preserves_populated_database)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\perie\Desktop\FYP\backend\tests\test_backend.py", line 68, in test_clock_migration_preserves_populated_database
+    db.execute('INSERT INTO old_' + table + ' SELECT ' + ','.join(cols) + ' FROM ' + table)
+    ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+sqlite3.OperationalError: table old_alert has 12 columns but 15 values were supplied
+
+======================================================================
+ERROR: test_single_sensor_migration_retires_channels_preserving_history (test_backend.DatabaseTests.test_single_sensor_migration_retires_channels_preserving_history)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\perie\Desktop\FYP\backend\tests\test_backend.py", line 154, in test_single_sensor_migration_retires_channels_preserving_history
+    migrated=Store(self.store.path)
+  File "C:\Users\perie\Desktop\FYP\backend\store.py", line 122, in __init__
+    db.executescript('BEGIN IMMEDIATE;\n' + (ROOT / 'migrations/010_store_forward.sql').read_text(encoding='utf-8') + '\nPRAGMA user_version=10;\nCOMMIT;')
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+sqlite3.OperationalError: duplicate column name: clock_quality
+
+======================================================================
+FAIL: test_version_one_migration_preserves_inventory_and_alerts (test_backend.DatabaseTests.test_version_one_migration_preserves_inventory_and_alerts)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\perie\Desktop\FYP\backend\tests\test_backend.py", line 143, in test_version_one_migration_preserves_inventory_and_alerts
+    self.assertEqual(db.execute('PRAGMA user_version').fetchone()[0],9)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 10 != 9
+
+----------------------------------------------------------------------
+Ran 60 tests in 35.314s
+
+FAILED (failures=1, errors=2)

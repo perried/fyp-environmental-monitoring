@@ -1,0 +1,64 @@
+{
+  "backup_bytes": 4194304,
+  "backup_sha256": "0e32a6cc409530b4d3932a0bd816171585ab15ff4e2299e7ec65a194a7b26d21",
+  "partitions": [
+    {
+      "type": 1,
+      "subtype": 2,
+      "offset": 36864,
+      "size": 20480,
+      "label": "nvs",
+      "flags": 0
+    },
+    {
+      "type": 1,
+      "subtype": 0,
+      "offset": 57344,
+      "size": 8192,
+      "label": "otadata",
+      "flags": 0
+    },
+    {
+      "type": 0,
+      "subtype": 16,
+      "offset": 65536,
+      "size": 1310720,
+      "label": "app0",
+      "flags": 0
+    },
+    {
+      "type": 0,
+      "subtype": 17,
+      "offset": 1376256,
+      "size": 1310720,
+      "label": "app1",
+      "flags": 0
+    },
+    {
+      "type": 1,
+      "subtype": 130,
+      "offset": 2686976,
+      "size": 1441792,
+      "label": "spiffs",
+      "flags": 0
+    },
+    {
+      "type": 1,
+      "subtype": 3,
+      "offset": 4128768,
+      "size": 65536,
+      "label": "coredump",
+      "flags": 0
+    }
+  ],
+  "original_app_matches_production": true,
+  "app": {
+    "type": 0,
+    "subtype": 16,
+    "offset": 65536,
+    "size": 1310720,
+    "label": "app0",
+    "flags": 0
+  },
+  "restore_sha256": "8eaa89b993bf6ea76fdde084a795280cd0e1f610cd78b917b885691321df4459"
+}

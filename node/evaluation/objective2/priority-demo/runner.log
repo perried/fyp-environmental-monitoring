@@ -1,0 +1,32 @@
+Demo baseline healthy: LittleFS available, queue empty, UTC ready.
+{
+  "passed": true,
+  "persistence_priorities": [
+    1,
+    1,
+    2,
+    3
+  ],
+  "observed_transmission_priorities": [
+    1,
+    1,
+    2,
+    3
+  ],
+  "emergency_fifo": [
+    "SMOKE",
+    "POWER_LOSS"
+  ],
+  "conservative_priority1_latency_seconds": {
+    "SIM-9c230f55adde6bcb878d38b06e97acc7-open": 6.266217,
+    "SIM-0315cbc4ef1d7d5dfb514cd1bf8bdf0c-open": 6.569652
+  },
+  "final_metrics": {
+    "generated": 5,
+    "stored": 5,
+    "acked": 5,
+    "rejected": 0,
+    "queue": 0,
+    "available": 1
+  }
+}

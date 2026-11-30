@@ -1,0 +1,31 @@
+{
+  "scope": "Software experiment: production C++ queue with in-memory LittleFS fault stubs; real isolated Mosquitto and SQLite; no ESP32 hardware",
+  "generated": 4,
+  "stored_locally": 4,
+  "acknowledged_unique": 4,
+  "delivery_success_percent": 100.0,
+  "critical_generated": 3,
+  "critical_acknowledged": 3,
+  "max_critical_reconnection_to_receipt_seconds": 2.071642,
+  "per_message_reconnection_to_receipt_seconds": {
+    "SIM-64a7b981e16dd90a13da31ace81cf03b-open": 2.053538,
+    "SIM-b56ecdf6f6d7485ee44c71b02532d52d-open": 2.062055,
+    "SIM-02816726e2d3b29404ae6254d47442e6-open": 2.071642,
+    "SIM-d93d32b29202ede738732d38e7547992": 2.081518
+  },
+  "retry_count": 1,
+  "priority_order": [
+    1,
+    1,
+    2,
+    3
+  ],
+  "priority_correct": true,
+  "duplicate_logical_alerts": 0,
+  "host_scenario_groups": 14,
+  "sender_scenario_groups": 4,
+  "short_write_cut_points": 1790,
+  "queue_capacity": 32,
+  "emergency_reserved_slots": 16,
+  "restart_recovery": "Host-tested committed queue and active episodes; physical flash not tested"
+}

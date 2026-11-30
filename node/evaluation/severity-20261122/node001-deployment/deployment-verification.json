@@ -1,0 +1,12 @@
+{
+  "node_id": "NODE001",
+  "port": "COM4",
+  "mac": "1c:c3:ab:c2:7d:d8",
+  "application_matches": true,
+  "outside_application_erase_range_unchanged": true,
+  "full_flash_matches_expected": true,
+  "before_sha256": "1aa59424f2e48e0fb4b482eb6f43a455f3205db0ad2e6f76f3eb95963aa57fbb",
+  "after_sha256": "b31eb4177c009830debeefdcbe343572f19de4515ce1aa76116eb8f8a1e4ec53",
+  "bytes_verified": 4194304,
+  "esptool_version": "5.3.0"
+}

@@ -1,0 +1,39 @@
+{
+  "server_time": "2026-11-19T23:14:29.086458Z",
+  "node_last_seen": "2026-11-19T23:14:28.000531Z",
+  "age_seconds": 1.085927,
+  "synthetic_test_ids_in_production_database": 0,
+  "latest_real_readings": [
+    {
+      "sensor_id": "N1_SMK01",
+      "event_time": "2026-11-19T23:14:25.978346Z",
+      "received_at": "2026-11-19T23:14:27.985665Z",
+      "value": 0.0,
+      "aggregation_method": "raw",
+      "node_id": "NODE001",
+      "sensor_type": "smoke",
+      "unit": "status"
+    },
+    {
+      "sensor_id": "N1_TEMP01",
+      "event_time": "2026-11-19T23:14:24.094194Z",
+      "received_at": "2026-11-19T23:14:27.971547Z",
+      "value": 26.2,
+      "aggregation_method": "raw",
+      "node_id": "NODE001",
+      "sensor_type": "temperature",
+      "unit": "\u00b0C"
+    },
+    {
+      "sensor_id": "N1_HUM01",
+      "event_time": "2026-11-19T23:14:24.094236Z",
+      "received_at": "2026-11-19T23:14:28.000531Z",
+      "value": 67.3,
+      "aggregation_method": "raw",
+      "node_id": "NODE001",
+      "sensor_type": "humidity",
+      "unit": "%RH"
+    }
+  ],
+  "simulation_disabled_restore_image_verified": true
+}

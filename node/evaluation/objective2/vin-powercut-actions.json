@@ -1,0 +1,9 @@
+{
+  "test": "Full VIN interruption with application receipts unavailable",
+  "ingestion_stopped_at": "2026-11-20T00:43:32.8770905+02:00",
+  "dashboard_without_ingestion_pid": 36568,
+  "broker_pid": 23240,
+  "hotspot_kept_on": true,
+  "backend_restoration_command_at": "2026-11-19T22:49:38.6989858+00:00",
+  "restored_backend_pid": 3200
+}

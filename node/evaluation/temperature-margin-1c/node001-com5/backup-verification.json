@@ -1,0 +1,56 @@
+{
+  "backup_bytes": 4194304,
+  "backup_sha256": "c2c011a5960f606cbcd509262a8c5b9296f77445097fb4abecf0068f73efa86f",
+  "partitions": [
+    {
+      "type": 1,
+      "subtype": 2,
+      "offset": 36864,
+      "size": 20480,
+      "label": "nvs"
+    },
+    {
+      "type": 1,
+      "subtype": 0,
+      "offset": 57344,
+      "size": 8192,
+      "label": "otadata"
+    },
+    {
+      "type": 0,
+      "subtype": 16,
+      "offset": 65536,
+      "size": 1310720,
+      "label": "app0"
+    },
+    {
+      "type": 0,
+      "subtype": 17,
+      "offset": 1376256,
+      "size": 1310720,
+      "label": "app1"
+    },
+    {
+      "type": 1,
+      "subtype": 130,
+      "offset": 2686976,
+      "size": 1441792,
+      "label": "spiffs"
+    },
+    {
+      "type": 1,
+      "subtype": 3,
+      "offset": 4128768,
+      "size": 65536,
+      "label": "coredump"
+    }
+  ],
+  "ota_sequence": 1,
+  "ota_crc_valid": true,
+  "old_app_sha256": "1bb187fbb9a24e29f556108e9c63eeb5ad837ab94a681b253d08932debcfcc13",
+  "new_app_sha256": "809f17592e2538544e8f919bd9c18e3ce6b5443f8f90acacd52fadee6b005767",
+  "active_app": "app0",
+  "node": "NODE001",
+  "port": "COM5",
+  "mac": "1c:c3:ab:c2:7d:d8"
+}

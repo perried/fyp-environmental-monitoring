@@ -1,0 +1,30 @@
+C:\Users\perie\AppData\Local\Programs\Python\Python314\Lib\site-packages\paho\mqtt\client.py:2343: ResourceWarning: unclosed <socket.socket fd=860, family=2, type=1, proto=0, laddr=('127.0.0.1', 56412), raddr=('127.0.0.1', 56410)>
+  self._sockpairR, self._sockpairW = _socketpair_compat()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+C:\Users\perie\AppData\Local\Programs\Python\Python314\Lib\site-packages\paho\mqtt\client.py:2343: ResourceWarning: unclosed <socket.socket fd=856, family=2, type=1, proto=0, laddr=('127.0.0.1', 56410), raddr=('127.0.0.1', 56412)>
+  self._sockpairR, self._sockpairW = _socketpair_compat()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+C:\Users\perie\AppData\Local\Programs\Python\Python314\Lib\site-packages\paho\mqtt\client.py:2343: ResourceWarning: unclosed <socket.socket fd=852, family=2, type=1, proto=0, laddr=('127.0.0.1', 51577), raddr=('127.0.0.1', 51576)>
+  self._sockpairR, self._sockpairW = _socketpair_compat()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+C:\Users\perie\AppData\Local\Programs\Python\Python314\Lib\site-packages\paho\mqtt\client.py:2343: ResourceWarning: unclosed <socket.socket fd=552, family=2, type=1, proto=0, laddr=('127.0.0.1', 51576), raddr=('127.0.0.1', 51577)>
+  self._sockpairR, self._sockpairW = _socketpair_compat()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+127.0.0.1 - - [22/Nov/2026 14:55:02] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [22/Nov/2026 14:55:02] "GET /api/snapshot HTTP/1.1" 200 -
+127.0.0.1 - - [22/Nov/2026 14:55:02] "GET /database.html HTTP/1.1" 302 -
+127.0.0.1 - - [22/Nov/2026 14:55:02] "GET /index.html HTTP/1.1" 200 -
+127.0.0.1 - - [22/Nov/2026 14:55:02] "GET /frontend/?sample=1 HTTP/1.1" 302 -
+127.0.0.1 - - [22/Nov/2026 14:55:02] "GET /index.html?sample=1 HTTP/1.1" 200 -
+127.0.0.1 - - [22/Nov/2026 14:55:02] "POST /api/sites/SITE001/settings HTTP/1.1" 200 -
+127.0.0.1 - - [22/Nov/2026 14:55:02] "POST /api/alerts/A1/clear HTTP/1.1" 200 -
+127.0.0.1 - - [22/Nov/2026 14:55:02] "POST /api/alerts/A1/clear HTTP/1.1" 400 -
+127.0.0.1 - - [22/Nov/2026 14:55:02] "POST /api/nodes/NODE001/actuators/fan HTTP/1.1" 200 -
+127.0.0.1 - - [22/Nov/2026 14:55:02] "POST /api/ingest HTTP/1.1" 202 -
+127.0.0.1 - - [22/Nov/2026 14:55:02] "POST /api/records/site HTTP/1.1" 403 -
+127.0.0.1 - - [22/Nov/2026 14:55:02] "GET /api/history?sensor_id=N1_TEMP01&hours=2 HTTP/1.1" 400 -
+127.0.0.1 - - [22/Nov/2026 14:55:13] "GET /api/history?sensor_id=SAMPLE-NODE-001-TEMP01&hours=24&method=raw HTTP/1.1" 200 -
+----------------------------------------------------------------------
+Ran 80 tests in 35.821s
+
+OK

@@ -1,0 +1,371 @@
+----------------------------------
+Node: NODE002  Uptime: 25197 ms
+Temperature: 26.1 C  Cooling: OFF
+Humidity: 68.2 %RH
+Power: LOST
+Buzzer: OFF
+Temp fault: 0
+Status: WARMING_UP
+Smoke latch: clear (manual clear required for latched alarm).
+MQ1 | Raw: 13.0 | Rs: 78.49 kOhm | Rs/Ro: 12.77 | Health: HEALTHY | Gas: NO
+MQ2 WARMING_UP | Remaining: 35 s
+Gas status: WARMING_UP
+MQTT: queued 2/3 sensor readings on cems/NODE002/messages
+----------------------------------
+Node: NODE002  Uptime: 27697 ms
+Temperature: 26.2 C  Cooling: OFF
+Humidity: 68.2 %RH
+Power: LOST
+Buzzer: OFF
+Temp fault: 0
+Status: WARMING_UP
+Smoke latch: clear (manual clear required for latched alarm).
+MQ1 | Raw: 13.0 | Rs: 78.49 kOhm | Rs/Ro: 12.77 | Health: HEALTHY | Gas: NO
+MQ2 WARMING_UP | Remaining: 33 s
+Gas status: WARMING_UP
+Objective2: generated=0 stored=0 acked=2 rejected=0 queue=0 available=1
+MQTT: Wi-Fi=UP UTC=READY broker=UP acknowledged=0
+----------------------------------
+Node: NODE002  Uptime: 30197 ms
+Temperature: 26.1 C  Cooling: OFF
+Humidity: 68.2 %RH
+Power: LOST
+Buzzer: OFF
+Temp fault: 0
+Status: WARMING_UP
+Smoke latch: clear (manual clear required for latched alarm).
+MQ1 | Raw: 13.0 | Rs: 78.49 kOhm | Rs/Ro: 12.77 | Health: HEALTHY | Gas: NO
+MQ2 WARMING_UP | Remaining: 30 s
+Gas status: WARMING_UP
+MQTT: queued 2/3 sensor readings on cems/NODE002/messages
+----------------------------------
+Node: NODE002  Uptime: 32697 ms
+Temperature: 26.1 C  Cooling: OFF
+Humidity: 68.4 %RH
+Power: LOST
+Buzzer: OFF
+Temp fault: 0
+Status: WARMING_UP
+Smoke latch: clear (manual clear required for latched alarm).
+MQ1 | Raw: 13.0 | Rs: 78.49 kOhm | Rs/Ro: 12.77 | Health: HEALTHY | Gas: NO
+MQ2 WARMING_UP | Remaining: 28 s
+Gas status: WARMING_UP
+----------------------------------
+Node: NODE002  Uptime: 35197 ms
+Temperature: 26.1 C  Cooling: OFF
+Humidity: 68.3 %RH
+Power: LOST
+Buzzer: OFF
+Temp fault: 0
+Status: WARMING_UP
+Smoke latch: clear (manual clear required for latched alarm).
+MQ1 | Raw: 13.0 | Rs: 78.49 kOhm | Rs/Ro: 12.77 | Health: HEALTHY | Gas: NO
+MQ2 WARMING_UP | Remaining: 25 s
+Gas status: WARMING_UP
+MQTT: queued 2/3 sensor readings on cems/NODE002/messages
+----------------------------------
+Node: NODE002  Uptime: 37697 ms
+Temperature: 26.1 C  Cooling: OFF
+Humidity: 68.4 %RH
+Power: LOST
+Buzzer: OFF
+Temp fault: 0
+Status: WARMING_UP
+Smoke latch: clear (manual clear required for latched alarm).
+MQ1 | Raw: 13.0 | Rs: 78.49 kOhm | Rs/Ro: 12.77 | Health: HEALTHY | Gas: NO
+MQ2 WARMING_UP | Remaining: 23 s
+Gas status: WARMING_UP
+----------------------------------
+Node: NODE002  Uptime: 40197 ms
+Temperature: 26.1 C  Cooling: OFF
+Humidity: 68.4 %RH
+Power: LOST
+Buzzer: OFF
+Temp fault: 0
+Status: WARMING_UP
+Smoke latch: clear (manual clear required for latched alarm).
+MQ1 | Raw: 13.0 | Rs: 78.49 kOhm | Rs/Ro: 12.77 | Health: HEALTHY | Gas: NO
+MQ2 WARMING_UP | Remaining: 20 s
+Gas status: WARMING_UP
+MQTT: queued 2/3 sensor readings on cems/NODE002/messages
+----------------------------------
+Node: NODE002  Uptime: 42697 ms
+Temperature: 26.1 C  Cooling: OFF
+Humidity: 68.4 %RH
+Power: LOST
+Buzzer: OFF
+Temp fault: 0
+Status: WARMING_UP
+Smoke latch: clear (manual clear required for latched alarm).
+MQ1 | Raw: 13.0 | Rs: 78.49 kOhm | Rs/Ro: 12.77 | Health: HEALTHY | Gas: NO
+MQ2 WARMING_UP | Remaining: 18 s
+Gas status: WARMING_UP
+Objective2: generated=0 stored=0 acked=2 rejected=0 queue=0 available=1
+MQTT: Wi-Fi=UP UTC=READY broker=UP acknowledged=0
+----------------------------------
+Node: NODE002  Uptime: 45197 ms
+Temperature: 26.1 C  Cooling: OFF
+Humidity: 68.4 %RH
+Power: LOST
+Buzzer: OFF
+Temp fault: 0
+Status: WARMING_UP
+Smoke latch: clear (manual clear required for latched alarm).
+MQ1 | Raw: 13.0 | Rs: 78.49 kOhm | Rs/Ro: 12.77 | Health: HEALTHY | Gas: NO
+MQ2 WARMING_UP | Remaining: 15 s
+Gas status: WARMING_UP
+MQTT: queued 2/3 sensor readings on cems/NODE002/messages
+----------------------------------
+Node: NODE002  Uptime: 47697 ms
+Temperature: 26.1 C  Cooling: OFF
+Humidity: 68.4 %RH
+Power: LOST
+Buzzer: OFF
+Temp fault: 0
+Status: WARMING_UP
+Smoke latch: clear (manual clear required for latched alarm).
+MQ1 | Raw: 13.0 | Rs: 78.49 kOhm | Rs/Ro: 12.77 | Health: HEALTHY | Gas: NO
+MQ2 WARMING_UP | Remaining: 13 s
+Gas status: WARMING_UP
+----------------------------------
+Node: NODE002  Uptime: 50197 ms
+Temperature: 26.1 C  Cooling: OFF
+Humidity: 68.3 %RH
+Power: LOST
+Buzzer: OFF
+Temp fault: 0
+Status: WARMING_UP
+Smoke latch: clear (manual clear required for latched alarm).
+MQ1 | Raw: 13.0 | Rs: 78.49 kOhm | Rs/Ro: 12.77 | Health: HEALTHY | Gas: NO
+MQ2 WARMING_UP | Remaining: 10 s
+Gas status: WARMING_UP
+MQTT: queued 2/3 sensor readings on cems/NODE002/messages
+----------------------------------
+Node: NODE002  Uptime: 52697 ms
+Temperature: 26.1 C  Cooling: OFF
+Humidity: 68.3 %RH
+Power: LOST
+Buzzer: OFF
+Temp fault: 0
+Status: WARMING_UP
+Smoke latch: clear (manual clear required for latched alarm).
+MQ1 | Raw: 13.0 | Rs: 78.49 kOhm | Rs/Ro: 12.77 | Health: HEALTHY | Gas: NO
+MQ2 WARMING_UP | Remaining: 8 s
+Gas status: WARMING_UP
+----------------------------------
+Node: NODE002  Uptime: 55197 ms
+Temperature: 26.2 C  Cooling: OFF
+Humidity: 68.4 %RH
+Power: LOST
+Buzzer: OFF
+Temp fault: 0
+Status: WARMING_UP
+Smoke latch: clear (manual clear required for latched alarm).
+MQ1 | Raw: 13.0 | Rs: 78.49 kOhm | Rs/Ro: 12.77 | Health: HEALTHY | Gas: NO
+MQ2 WARMING_UP | Remaining: 5 s
+Gas status: WARMING_UP
+MQTT: queued 2/3 sensor readings on cems/NODE002/messages
+----------------------------------
+Node: NODE002  Uptime: 57697 ms
+Temperature: 26.1 C  Cooling: OFF
+Humidity: 68.3 %RH
+Power: LOST
+Buzzer: OFF
+Temp fault: 0
+Status: WARMING_UP
+Smoke latch: clear (manual clear required for latched alarm).
+MQ1 | Raw: 13.0 | Rs: 78.49 kOhm | Rs/Ro: 12.77 | Health: HEALTHY | Gas: NO
+MQ2 WARMING_UP | Remaining: 3 s
+Gas status: WARMING_UP
+Objective2: generated=0 stored=0 acked=2 rejected=0 queue=0 available=1
+MQTT: Wi-Fi=UP UTC=READY broker=UP acknowledged=0
+----------------------------------
+Node: NODE002  Uptime: 60197 ms
+Temperature: 26.2 C  Cooling: OFF
+Humidity: 68.3 %RH
+Power: LOST
+Buzzer: OFF
+Temp fault: 0
+Status: WARMING_UP
+Smoke latch: clear (manual clear required for latched alarm).
+MQ1 | Raw: 13.0 | Rs: 78.49 kOhm | Rs/Ro: 12.77 | Health: HEALTHY | Gas: NO
+MQ2 WARMING_UP | Remaining: 0 s
+Gas status: WARMING_UP
+MQ2 READY
+MQTT: queued 3/3 sensor readings on cems/NODE002/messages
+----------------------------------
+Node: NODE002  Uptime: 62697 ms
+Temperature: 26.2 C  Cooling: OFF
+Humidity: 68.3 %RH
+Power: LOST
+Buzzer: OFF
+Temp fault: 0
+Status: BLACKOUT
+Smoke latch: clear (manual clear required for latched alarm).
+MQ1 | Raw: 13.0 | Rs: 78.49 kOhm | Rs/Ro: 12.77 | Health: HEALTHY | Gas: NO
+Gas status: NORMAL
+----------------------------------
+Node: NODE002  Uptime: 65197 ms
+Temperature: 26.2 C  Cooling: OFF
+Humidity: 68.3 %RH
+Power: LOST
+Buzzer: OFF
+Temp fault: 0
+Status: BLACKOUT
+Smoke latch: clear (manual clear required for latched alarm).
+MQ1 | Raw: 13.1 | Rs: 78.18 kOhm | Rs/Ro: 12.72 | Health: HEALTHY | Gas: NO
+Gas status: NORMAL
+MQTT: queued 3/3 sensor readings on cems/NODE002/messages
+----------------------------------
+Node: NODE002  Uptime: 67697 ms
+Temperature: 26.1 C  Cooling: OFF
+Humidity: 68.3 %RH
+Power: LOST
+Buzzer: OFF
+Temp fault: 0
+Status: BLACKOUT
+Smoke latch: clear (manual clear required for latched alarm).
+MQ1 | Raw: 13.2 | Rs: 77.28 kOhm | Rs/Ro: 12.58 | Health: HEALTHY | Gas: NO
+Gas status: NORMAL
+----------------------------------
+Node: NODE002  Uptime: 70197 ms
+Temperature: 26.2 C  Cooling: OFF
+Humidity: 68.3 %RH
+Power: LOST
+Buzzer: OFF
+Temp fault: 0
+Status: BLACKOUT
+Smoke latch: clear (manual clear required for latched alarm).
+MQ1 | Raw: 13.1 | Rs: 77.88 kOhm | Rs/Ro: 12.67 | Health: HEALTHY | Gas: NO
+Gas status: NORMAL
+MQTT: queued 3/3 sensor readings on cems/NODE002/messages
+----------------------------------
+Node: NODE002  Uptime: 72697 ms
+Temperature: 26.1 C  Cooling: OFF
+Humidity: 68.4 %RH
+Power: LOST
+Buzzer: OFF
+Temp fault: 0
+Status: BLACKOUT
+Smoke latch: clear (manual clear required for latched alarm).
+MQ1 | Raw: 13.1 | Rs: 78.18 kOhm | Rs/Ro: 12.72 | Health: HEALTHY | Gas: NO
+Gas status: NORMAL
+Objective2: generated=0 stored=0 acked=2 rejected=0 queue=0 available=1
+MQTT: Wi-Fi=UP UTC=READY broker=UP acknowledged=0
+----------------------------------
+Node: NODE002  Uptime: 75197 ms
+Temperature: 26.2 C  Cooling: OFF
+Humidity: 68.3 %RH
+Power: LOST
+Buzzer: OFF
+Temp fault: 0
+Status: BLACKOUT
+Smoke latch: clear (manual clear required for latched alarm).
+MQ1 | Raw: 13.3 | Rs: 76.99 kOhm | Rs/Ro: 12.53 | Health: HEALTHY | Gas: NO
+Gas status: NORMAL
+MQTT: queued 3/3 sensor readings on cems/NODE002/messages
+----------------------------------
+Node: NODE002  Uptime: 77697 ms
+Temperature: 26.2 C  Cooling: OFF
+Humidity: 68.3 %RH
+Power: LOST
+Buzzer: OFF
+Temp fault: 0
+Status: BLACKOUT
+Smoke latch: clear (manual clear required for latched alarm).
+MQ1 | Raw: 13.4 | Rs: 76.40 kOhm | Rs/Ro: 12.43 | Health: HEALTHY | Gas: NO
+Gas status: NORMAL
+----------------------------------
+Node: NODE002  Uptime: 80197 ms
+Temperature: 26.2 C  Cooling: OFF
+Humidity: 68.3 %RH
+Power: LOST
+Buzzer: OFF
+Temp fault: 0
+Status: BLACKOUT
+Smoke latch: clear (manual clear required for latched alarm).
+MQ1 | Raw: 13.7 | Rs: 74.43 kOhm | Rs/Ro: 12.11 | Health: HEALTHY | Gas: NO
+Gas status: NORMAL
+MQTT: queued 3/3 sensor readings on cems/NODE002/messages
+----------------------------------
+Node: NODE002  Uptime: 82697 ms
+Temperature: 26.1 C  Cooling: OFF
+Humidity: 68.3 %RH
+Power: LOST
+Buzzer: OFF
+Temp fault: 0
+Status: BLACKOUT
+Smoke latch: clear (manual clear required for latched alarm).
+MQ1 | Raw: 13.5 | Rs: 75.54 kOhm | Rs/Ro: 12.29 | Health: HEALTHY | Gas: NO
+Gas status: NORMAL
+----------------------------------
+Node: NODE002  Uptime: 85197 ms
+Temperature: 26.1 C  Cooling: ON
+Humidity: 68.4 %RH
+Power: LOST
+Buzzer: ON
+Temp fault: 0
+Status: BLACKOUT
+Smoke latch: clear (manual clear required for latched alarm).
+MQ1 | Raw: 13.1 | Rs: 77.58 kOhm | Rs/Ro: 12.63 | Health: HEALTHY | Gas: NO
+Gas status: NORMAL
+MQTT: queued 3/3 sensor readings on cems/NODE002/messages
+----------------------------------
+Node: NODE002  Uptime: 87697 ms
+Temperature: 26.2 C  Cooling: ON
+Humidity: 68.3 %RH
+Power: LOST
+Buzzer: ON
+Temp fault: 0
+Status: BLACKOUT
+Smoke latch: clear (manual clear required for latched alarm).
+MQ1 | Raw: 13.4 | Rs: 76.11 kOhm | Rs/Ro: 12.39 | Health: HEALTHY | Gas: NO
+Gas status: NORMAL
+Objective2: generated=0 stored=0 acked=2 rejected=0 queue=0 available=1
+MQTT: Wi-Fi=UP UTC=READY broker=UP acknowledged=0
+----------------------------------
+Node: NODE002  Uptime: 90197 ms
+Temperature: 26.2 C  Cooling: ON
+Humidity: 68.3 %RH
+Power: LOST
+Buzzer: ON
+Temp fault: 0
+Status: BLACKOUT
+Smoke latch: clear (manual clear required for latched alarm).
+MQ1 | Raw: 13.8 | Rs: 73.88 kOhm | Rs/Ro: 12.02 | Health: HEALTHY | Gas: NO
+Gas status: NORMAL
+MQTT: queued 3/3 sensor readings on cems/NODE002/messages
+----------------------------------
+Node: NODE002  Uptime: 92697 ms
+Temperature: 26.2 C  Cooling: ON
+Humidity: 68.4 %RH
+Power: LOST
+Buzzer: ON
+Temp fault: 0
+Status: BLACKOUT
+Smoke latch: clear (manual clear required for latched alarm).
+MQ1 | Raw: 13.9 | Rs: 73.61 kOhm | Rs/Ro: 11.98 | Health: HEALTHY | Gas: NO
+Gas status: NORMAL
+----------------------------------
+Node: NODE002  Uptime: 95197 ms
+Temperature: 26.2 C  Cooling: OFF
+Humidity: 68.4 %RH
+Power: LOST
+Buzzer: OFF
+Temp fault: 0
+Status: BLACKOUT
+Smoke latch: clear (manual clear required for latched alarm).
+MQ1 | Raw: 14.0 | Rs: 72.81 kOhm | Rs/Ro: 11.85 | Health: HEALTHY | Gas: NO
+Gas status: NORMAL
+MQTT: queued 3/3 sensor readings on cems/NODE002/messages
+----------------------------------
+Node: NODE002  Uptime: 97697 ms
+Temperature: 26.1 C  Cooling: OFF
+Humidity: 68.3 %RH
+Power: LOST
+Buzzer: OFF
+Temp fault: 0
+Status: BLACKOUT
+Smoke latch: clear (manual clear required for latched alarm).
+MQ1 | Raw: 14.0 | Rs: 72.81 kOhm | Rs/Ro: 11.85 | Health: HEALTHY | Gas: NO
+Gas status: NORMAL

@@ -1,0 +1,325 @@
+----------------------------------
+Node: NODE002  Uptime: 70182 ms
+Temperature: 27.8 C  Cooling: OFF
+Humidity: 65.4 %RH
+Power: LOST
+Buzzer: OFF
+Temp fault: 0
+Status: BLACKOUT
+MQ1 | Raw: 12.0 | Rs: 85.11 kOhm | Rs/Ro: 13.85 | Health: HEALTHY | Gas: NO
+Gas status: NORMAL
+MQTT: queued 3/3 sensor readings on cems/NODE002/messages
+----------------------------------
+Node: NODE002  Uptime: 72676 ms
+Temperature: 27.8 C  Cooling: OFF
+Humidity: 65.4 %RH
+Power: LOST
+Buzzer: OFF
+Temp fault: 0
+Status: BLACKOUT
+MQ1 | Raw: 12.0 | Rs: 85.11 kOhm | Rs/Ro: 13.85 | Health: HEALTHY | Gas: NO
+Gas status: NORMAL
+Objective2: generated=0 stored=0 acked=0 rejected=0 queue=0 available=1
+MQTT: Wi-Fi=UP UTC=READY broker=UP acknowledged=0
+----------------------------------
+Node: NODE002  Uptime: 75176 ms
+Temperature: 27.8 C  Cooling: OFF
+Humidity: 65.4 %RH
+Power: LOST
+Buzzer: OFF
+Temp fault: 0
+Status: BLACKOUT
+MQ1 | Raw: 12.0 | Rs: 85.11 kOhm | Rs/Ro: 13.85 | Health: HEALTHY | Gas: NO
+Gas status: NORMAL
+MQTT: queued 3/3 sensor readings on cems/NODE002/messages
+----------------------------------
+Node: NODE002  Uptime: 77676 ms
+Temperature: 27.8 C  Cooling: OFF
+Humidity: 65.4 %RH
+Power: LOST
+Buzzer: OFF
+Temp fault: 0
+Status: BLACKOUT
+MQ1 | Raw: 12.0 | Rs: 85.11 kOhm | Rs/Ro: 13.85 | Health: HEALTHY | Gas: NO
+Gas status: NORMAL
+----------------------------------
+Node: NODE002  Uptime: 80182 ms
+Temperature: 27.8 C  Cooling: OFF
+Humidity: 65.4 %RH
+Power: LOST
+Buzzer: OFF
+Temp fault: 0
+Status: BLACKOUT
+MQ1 | Raw: 12.0 | Rs: 85.11 kOhm | Rs/Ro: 13.85 | Health: HEALTHY | Gas: NO
+Gas status: NORMAL
+MQTT: queued 3/3 sensor readings on cems/NODE002/messages
+----------------------------------
+Node: NODE002  Uptime: 82676 ms
+Temperature: 27.8 C  Cooling: OFF
+Humidity: 65.4 %RH
+Power: LOST
+Buzzer: OFF
+Temp fault: 0
+Status: BLACKOUT
+MQ1 | Raw: 12.0 | Rs: 85.11 kOhm | Rs/Ro: 13.85 | Health: HEALTHY | Gas: NO
+Gas status: NORMAL
+----------------------------------
+Node: NODE002  Uptime: 85176 ms
+Temperature: 27.8 C  Cooling: OFF
+Humidity: 65.4 %RH
+Power: LOST
+Buzzer: OFF
+Temp fault: 0
+Status: BLACKOUT
+MQ1 | Raw: 12.0 | Rs: 85.11 kOhm | Rs/Ro: 13.85 | Health: HEALTHY | Gas: NO
+Gas status: NORMAL
+MQTT: queued 3/3 sensor readings on cems/NODE002/messages
+----------------------------------
+Node: NODE002  Uptime: 87676 ms
+Temperature: 27.8 C  Cooling: OFF
+Humidity: 65.4 %RH
+Power: LOST
+Buzzer: OFF
+Temp fault: 0
+Status: BLACKOUT
+MQ1 | Raw: 12.0 | Rs: 85.11 kOhm | Rs/Ro: 13.85 | Health: HEALTHY | Gas: NO
+Gas status: NORMAL
+Objective2: generated=0 stored=0 acked=0 rejected=0 queue=0 available=1
+MQTT: Wi-Fi=UP UTC=READY broker=UP acknowledged=0
+----------------------------------
+Node: NODE002  Uptime: 90182 ms
+Temperature: 27.8 C  Cooling: OFF
+Humidity: 65.4 %RH
+Power: LOST
+Buzzer: OFF
+Temp fault: 0
+Status: BLACKOUT
+MQ1 | Raw: 12.0 | Rs: 85.11 kOhm | Rs/Ro: 13.85 | Health: HEALTHY | Gas: NO
+Gas status: NORMAL
+MQTT: queued 3/3 sensor readings on cems/NODE002/messages
+----------------------------------
+Node: NODE002  Uptime: 92676 ms
+Temperature: 27.8 C  Cooling: OFF
+Humidity: 65.4 %RH
+Power: LOST
+Buzzer: OFF
+Temp fault: 0
+Status: BLACKOUT
+MQ1 | Raw: 12.0 | Rs: 85.11 kOhm | Rs/Ro: 13.85 | Health: HEALTHY | Gas: NO
+Gas status: NORMAL
+----------------------------------
+Node: NODE002  Uptime: 95176 ms
+Temperature: 27.8 C  Cooling: OFF
+Humidity: 65.4 %RH
+Power: LOST
+Buzzer: OFF
+Temp fault: 0
+Status: BLACKOUT
+MQ1 | Raw: 12.0 | Rs: 85.11 kOhm | Rs/Ro: 13.85 | Health: HEALTHY | Gas: NO
+Gas status: NORMAL
+MQTT: queued 3/3 sensor readings on cems/NODE002/messages
+----------------------------------
+Node: NODE002  Uptime: 97676 ms
+Temperature: 27.8 C  Cooling: OFF
+Humidity: 65.4 %RH
+Power: LOST
+Buzzer: OFF
+Temp fault: 0
+Status: BLACKOUT
+MQ1 | Raw: 12.0 | Rs: 85.11 kOhm | Rs/Ro: 13.85 | Health: HEALTHY | Gas: NO
+Gas status: NORMAL
+----------------------------------
+Node: NODE002  Uptime: 100182 ms
+Temperature: 27.8 C  Cooling: OFF
+Humidity: 65.4 %RH
+Power: LOST
+Buzzer: OFF
+Temp fault: 0
+Status: BLACKOUT
+MQ1 | Raw: 12.0 | Rs: 85.11 kOhm | Rs/Ro: 13.85 | Health: HEALTHY | Gas: NO
+Gas status: NORMAL
+MQTT: queued 3/3 sensor readings on cems/NODE002/messages
+----------------------------------
+Node: NODE002  Uptime: 102676 ms
+Temperature: 27.8 C  Cooling: OFF
+Humidity: 65.4 %RH
+Power: LOST
+Buzzer: OFF
+Temp fault: 0
+Status: BLACKOUT
+MQ1 | Raw: 12.0 | Rs: 85.11 kOhm | Rs/Ro: 13.85 | Health: HEALTHY | Gas: NO
+Gas status: NORMAL
+Objective2: generated=0 stored=0 acked=0 rejected=0 queue=0 available=1
+MQTT: Wi-Fi=UP UTC=READY broker=UP acknowledged=0
+----------------------------------
+Node: NODE002  Uptime: 105176 ms
+Temperature: 27.8 C  Cooling: OFF
+Humidity: 65.4 %RH
+Power: LOST
+Buzzer: OFF
+Temp fault: 0
+Status: BLACKOUT
+MQ1 | Raw: 12.0 | Rs: 85.11 kOhm | Rs/Ro: 13.85 | Health: HEALTHY | Gas: NO
+Gas status: NORMAL
+MQTT: queued 3/3 sensor readings on cems/NODE002/messages
+----------------------------------
+Node: NODE002  Uptime: 107676 ms
+Temperature: 27.8 C  Cooling: OFF
+Humidity: 65.4 %RH
+Power: LOST
+Buzzer: OFF
+Temp fault: 0
+Status: BLACKOUT
+MQ1 | Raw: 12.0 | Rs: 85.11 kOhm | Rs/Ro: 13.85 | Health: HEALTHY | Gas: NO
+Gas status: NORMAL
+----------------------------------
+Node: NODE002  Uptime: 110182 ms
+Temperature: 27.8 C  Cooling: OFF
+Humidity: 65.5 %RH
+Power: LOST
+Buzzer: OFF
+Temp fault: 0
+Status: BLACKOUT
+MQ1 | Raw: 12.0 | Rs: 85.11 kOhm | Rs/Ro: 13.85 | Health: HEALTHY | Gas: NO
+Gas status: NORMAL
+MQTT: queued 3/3 sensor readings on cems/NODE002/messages
+----------------------------------
+Node: NODE002  Uptime: 112676 ms
+Temperature: 27.8 C  Cooling: OFF
+Humidity: 65.5 %RH
+Power: LOST
+Buzzer: OFF
+Temp fault: 0
+Status: BLACKOUT
+MQ1 | Raw: 12.0 | Rs: 85.11 kOhm | Rs/Ro: 13.85 | Health: HEALTHY | Gas: NO
+Gas status: NORMAL
+----------------------------------
+Node: NODE002  Uptime: 115176 ms
+Temperature: 27.8 C  Cooling: OFF
+Humidity: 65.5 %RH
+Power: LOST
+Buzzer: OFF
+Temp fault: 0
+Status: BLACKOUT
+MQ1 | Raw: 12.0 | Rs: 85.11 kOhm | Rs/Ro: 13.85 | Health: HEALTHY | Gas: NO
+Gas status: NORMAL
+MQTT: queued 3/3 sensor readings on cems/NODE002/messages
+----------------------------------
+Node: NODE002  Uptime: 117676 ms
+Temperature: 27.7 C  Cooling: OFF
+Humidity: 65.5 %RH
+Power: LOST
+Buzzer: OFF
+Temp fault: 0
+Status: BLACKOUT
+MQ1 | Raw: 12.0 | Rs: 85.11 kOhm | Rs/Ro: 13.85 | Health: HEALTHY | Gas: NO
+Gas status: NORMAL
+Objective2: generated=0 stored=0 acked=0 rejected=0 queue=0 available=1
+MQTT: Wi-Fi=UP UTC=READY broker=UP acknowledged=0
+----------------------------------
+Node: NODE002  Uptime: 120182 ms
+Temperature: 27.8 C  Cooling: OFF
+Humidity: 65.6 %RH
+Power: LOST
+Buzzer: OFF
+Temp fault: 0
+Status: BLACKOUT
+MQ1 | Raw: 12.0 | Rs: 85.11 kOhm | Rs/Ro: 13.85 | Health: HEALTHY | Gas: NO
+Gas status: NORMAL
+MQTT: queued 3/3 sensor readings on cems/NODE002/messages
+----------------------------------
+Node: NODE002  Uptime: 122676 ms
+Temperature: 27.8 C  Cooling: OFF
+Humidity: 65.5 %RH
+Power: LOST
+Buzzer: OFF
+Temp fault: 0
+Status: BLACKOUT
+MQ1 | Raw: 12.0 | Rs: 85.11 kOhm | Rs/Ro: 13.85 | Health: HEALTHY | Gas: NO
+Gas status: NORMAL
+----------------------------------
+Node: NODE002  Uptime: 125176 ms
+Temperature: 27.8 C  Cooling: OFF
+Humidity: 65.5 %RH
+Power: LOST
+Buzzer: OFF
+Temp fault: 0
+Status: BLACKOUT
+MQ1 | Raw: 12.0 | Rs: 85.11 kOhm | Rs/Ro: 13.85 | Health: HEALTHY | Gas: NO
+Gas status: NORMAL
+MQTT: queued 3/3 sensor readings on cems/NODE002/messages
+----------------------------------
+Node: NODE002  Uptime: 127676 ms
+Temperature: 27.7 C  Cooling: OFF
+Humidity: 65.5 %RH
+Power: LOST
+Buzzer: OFF
+Temp fault: 0
+Status: BLACKOUT
+MQ1 | Raw: 12.0 | Rs: 85.11 kOhm | Rs/Ro: 13.85 | Health: HEALTHY | Gas: NO
+Gas status: NORMAL
+----------------------------------
+Node: NODE002  Uptime: 130182 ms
+Temperature: 27.8 C  Cooling: OFF
+Humidity: 65.5 %RH
+Power: LOST
+Buzzer: OFF
+Temp fault: 0
+Status: BLACKOUT
+MQ1 | Raw: 12.0 | Rs: 85.11 kOhm | Rs/Ro: 13.85 | Health: HEALTHY | Gas: NO
+Gas status: NORMAL
+MQTT: queued 3/3 sensor readings on cems/NODE002/messages
+----------------------------------
+Node: NODE002  Uptime: 132676 ms
+Temperature: 27.7 C  Cooling: OFF
+Humidity: 65.5 %RH
+Power: LOST
+Buzzer: OFF
+Temp fault: 0
+Status: BLACKOUT
+MQ1 | Raw: 12.0 | Rs: 85.11 kOhm | Rs/Ro: 13.85 | Health: HEALTHY | Gas: NO
+Gas status: NORMAL
+Objective2: generated=0 stored=0 acked=0 rejected=0 queue=0 available=1
+MQTT: Wi-Fi=UP UTC=READY broker=UP acknowledged=0
+----------------------------------
+Node: NODE002  Uptime: 135176 ms
+Temperature: 27.8 C  Cooling: OFF
+Humidity: 65.5 %RH
+Power: LOST
+Buzzer: OFF
+Temp fault: 0
+Status: BLACKOUT
+MQ1 | Raw: 12.0 | Rs: 85.11 kOhm | Rs/Ro: 13.85 | Health: HEALTHY | Gas: NO
+Gas status: NORMAL
+MQTT: queued 3/3 sensor readings on cems/NODE002/messages
+----------------------------------
+Node: NODE002  Uptime: 137676 ms
+Temperature: 27.7 C  Cooling: OFF
+Humidity: 65.5 %RH
+Power: LOST
+Buzzer: OFF
+Temp fault: 0
+Status: BLACKOUT
+MQ1 | Raw: 12.0 | Rs: 85.11 kOhm | Rs/Ro: 13.85 | Health: HEALTHY | Gas: NO
+Gas status: NORMAL
+----------------------------------
+Node: NODE002  Uptime: 140182 ms
+Temperature: 27.7 C  Cooling: OFF
+Humidity: 65.6 %RH
+Power: LOST
+Buzzer: OFF
+Temp fault: 0
+Status: BLACKOUT
+MQ1 | Raw: 12.0 | Rs: 85.11 kOhm | Rs/Ro: 13.85 | Health: HEALTHY | Gas: NO
+Gas status: NORMAL
+MQTT: queued 3/3 sensor readings on cems/NODE002/messages
+----------------------------------
+Node: NODE002  Uptime: 142676 ms
+Temperature: 27.7 C  Cooling: OFF
+Humidity: 65.6 %RH
+Power: LOST
+Buzzer: OFF
+Temp fault: 0
+Status: BLACKOUT
+MQ1 | Raw: 12.0 | Rs: 85.11 kOhm | Rs/Ro: 13.85 | Health: HEALTHY | Gas: NO
+Gas status: NORMAL

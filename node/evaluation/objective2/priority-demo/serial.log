@@ -1,0 +1,179 @@
+2026-11-19T23:09:45.630656+00:00 ----------------------------------
+2026-11-19T23:09:45.633389+00:00 Node: NODE001  Uptime: 100178 ms
+2026-11-19T23:09:45.636184+00:00 Temperature: 26.5 C  Cooling: OFF
+2026-11-19T23:09:45.636513+00:00 Humidity: 67.0 %RH
+2026-11-19T23:09:45.639306+00:00 Power: LOST
+2026-11-19T23:09:45.639831+00:00 Buzzer: OFF
+2026-11-19T23:09:45.641655+00:00 Temp fault: 0
+2026-11-19T23:09:45.641948+00:00 Status: BLACKOUT
+2026-11-19T23:09:45.650521+00:00 MQ1 | Raw: 20.0 | Rs: 50.67 kOhm | Rs/Ro: 8.25 | Health: HEALTHY | Gas: NO
+2026-11-19T23:09:45.650849+00:00 Gas status: NORMAL
+2026-11-19T23:09:46.145596+00:00 MQTT: connected using plain TCP, anonymous access.
+2026-11-19T23:09:46.148285+00:00 Objective2: broker restored uptime_ms=100693
+2026-11-19T23:09:46.157293+00:00 Objective2: sent=NODE001-e0e56871d2899986fcff507999041b2d-1 recovery_elapsed_ms=0 retries=0
+2026-11-19T23:09:46.393329+00:00 Objective2: receipt=NODE001-e0e56871d2899986fcff507999041b2d-1 recovery_to_receipt_ms=244
+2026-11-19T23:09:46.529503+00:00 Alerts: backend STORED receipt committed; event removed from LittleFS queue.
+2026-11-19T23:09:46.534050+00:00 MQTT: queued 3/3 sensor readings on cems/NODE001/messages
+2026-11-19T23:09:48.125050+00:00 ----------------------------------
+2026-11-19T23:09:48.127761+00:00 Node: NODE001  Uptime: 102672 ms
+2026-11-19T23:09:48.130471+00:00 Temperature: 26.4 C  Cooling: OFF
+2026-11-19T23:09:48.130854+00:00 Humidity: 66.9 %RH
+2026-11-19T23:09:48.133257+00:00 Power: LOST
+2026-11-19T23:09:48.133479+00:00 Buzzer: OFF
+2026-11-19T23:09:48.136190+00:00 Temp fault: 0
+2026-11-19T23:09:48.136756+00:00 Status: BLACKOUT
+2026-11-19T23:09:48.144857+00:00 MQ1 | Raw: 20.7 | Rs: 48.92 kOhm | Rs/Ro: 7.96 | Health: HEALTHY | Gas: NO
+2026-11-19T23:09:48.145867+00:00 Gas status: NORMAL
+2026-11-19T23:09:50.495852+00:00 Objective2: generated=1 stored=1 acked=1 rejected=0 queue=0 available=1
+2026-11-19T23:09:50.499384+00:00 MQTT: Wi-Fi=UP UTC=READY broker=UP acknowledged=0
+2026-11-19T23:09:50.536698+00:00 E (105078) transport_base: tcp_read error, errno=Connection reset by peer
+2026-11-19T23:09:50.545166+00:00 E (105078) mqtt_client: esp_mqtt_handle_transport_read_error: transport_read() error: errno=104
+2026-11-19T23:09:50.550514+00:00 MQTT error: Wi-Fi status=3 RSSI=-22 dBm free heap=119076 bytes
+2026-11-19T23:09:50.550809+00:00 MQTT error: type=1
+2026-11-19T23:09:50.558823+00:00 MQTT error: ESP-TLS=0x0 (ESP_OK) TLS-stack=0 certificate-flags=0x0
+2026-11-19T23:09:50.562018+00:00 MQTT error: socket errno=104 (Connection reset by peer)
+2026-11-19T23:09:50.569777+00:00 E (105105) mqtt_client: mqtt_process_receive: mqtt_message_receive() returned -2
+2026-11-19T23:09:50.574369+00:00 MQTT: disconnected; automatic retry, monitoring continues.
+2026-11-19T23:09:50.624938+00:00 ----------------------------------
+2026-11-19T23:09:50.627788+00:00 Node: NODE001  Uptime: 105172 ms
+2026-11-19T23:09:50.630547+00:00 Temperature: 26.4 C  Cooling: OFF
+2026-11-19T23:09:50.630858+00:00 Humidity: 66.9 %RH
+2026-11-19T23:09:50.633336+00:00 Power: LOST
+2026-11-19T23:09:50.633551+00:00 Buzzer: OFF
+2026-11-19T23:09:50.636112+00:00 Temp fault: 0
+2026-11-19T23:09:50.636720+00:00 Status: BLACKOUT
+2026-11-19T23:09:50.644873+00:00 MQ1 | Raw: 21.0 | Rs: 48.21 kOhm | Rs/Ro: 7.85 | Health: HEALTHY | Gas: NO
+2026-11-19T23:09:50.645310+00:00 Gas status: NORMAL
+2026-11-19T23:09:53.125313+00:00 ----------------------------------
+2026-11-19T23:09:53.127895+00:00 Node: NODE001  Uptime: 107672 ms
+2026-11-19T23:09:53.130684+00:00 Temperature: 26.4 C  Cooling: OFF
+2026-11-19T23:09:53.130977+00:00 Humidity: 66.9 %RH
+2026-11-19T23:09:53.133380+00:00 Power: LOST
+2026-11-19T23:09:53.133584+00:00 Buzzer: OFF
+2026-11-19T23:09:53.136075+00:00 Temp fault: 0
+2026-11-19T23:09:53.136339+00:00 Status: BLACKOUT
+2026-11-19T23:09:53.145067+00:00 MQ1 | Raw: 21.0 | Rs: 48.21 kOhm | Rs/Ro: 7.85 | Health: HEALTHY | Gas: NO
+2026-11-19T23:09:53.145480+00:00 Gas status: NORMAL
+2026-11-19T23:09:55.664305+00:00 ----------------------------------
+2026-11-19T23:09:55.667101+00:00 Node: NODE001  Uptime: 110211 ms
+2026-11-19T23:09:55.669951+00:00 Temperature: 26.4 C  Cooling: OFF
+2026-11-19T23:09:55.670313+00:00 Humidity: 66.9 %RH
+2026-11-19T23:09:55.672621+00:00 Power: LOST
+2026-11-19T23:09:55.672814+00:00 Buzzer: OFF
+2026-11-19T23:09:55.675344+00:00 Temp fault: 0
+2026-11-19T23:09:55.675591+00:00 Status: BLACKOUT
+2026-11-19T23:09:55.684131+00:00 MQ1 | Raw: 21.0 | Rs: 48.21 kOhm | Rs/Ro: 7.85 | Health: HEALTHY | Gas: NO
+2026-11-19T23:09:55.684397+00:00 Gas status: NORMAL
+2026-11-19T23:09:58.158570+00:00 ----------------------------------
+2026-11-19T23:09:58.161180+00:00 Node: NODE001  Uptime: 112705 ms
+2026-11-19T23:09:58.164121+00:00 Temperature: 26.4 C  Cooling: OFF
+2026-11-19T23:09:58.164530+00:00 Humidity: 66.9 %RH
+2026-11-19T23:09:58.166689+00:00 Power: LOST
+2026-11-19T23:09:58.166920+00:00 Buzzer: OFF
+2026-11-19T23:09:58.169515+00:00 Temp fault: 0
+2026-11-19T23:09:58.169838+00:00 Status: BLACKOUT
+2026-11-19T23:09:58.178622+00:00 MQ1 | Raw: 21.0 | Rs: 48.21 kOhm | Rs/Ro: 7.85 | Health: HEALTHY | Gas: NO
+2026-11-19T23:09:58.179290+00:00 Gas status: NORMAL
+2026-11-19T23:10:00.658533+00:00 ----------------------------------
+2026-11-19T23:10:00.661377+00:00 Node: NODE001  Uptime: 115205 ms
+2026-11-19T23:10:00.664176+00:00 Temperature: 26.4 C  Cooling: OFF
+2026-11-19T23:10:00.664564+00:00 Humidity: 66.9 %RH
+2026-11-19T23:10:00.666874+00:00 Power: LOST
+2026-11-19T23:10:00.667093+00:00 Buzzer: OFF
+2026-11-19T23:10:00.669885+00:00 Temp fault: 0
+2026-11-19T23:10:00.670182+00:00 Status: BLACKOUT
+2026-11-19T23:10:00.678544+00:00 MQ1 | Raw: 21.0 | Rs: 48.21 kOhm | Rs/Ro: 7.85 | Health: HEALTHY | Gas: NO
+2026-11-19T23:10:00.678844+00:00 Gas status: NORMAL
+2026-11-19T23:10:03.158681+00:00 ----------------------------------
+2026-11-19T23:10:03.161569+00:00 Node: NODE001  Uptime: 117705 ms
+2026-11-19T23:10:03.164901+00:00 Temperature: 26.4 C  Cooling: OFF
+2026-11-19T23:10:03.165227+00:00 Humidity: 66.9 %RH
+2026-11-19T23:10:03.167469+00:00 Power: LOST
+2026-11-19T23:10:03.167680+00:00 Buzzer: OFF
+2026-11-19T23:10:03.169787+00:00 Temp fault: 0
+2026-11-19T23:10:03.170116+00:00 Status: BLACKOUT
+2026-11-19T23:10:03.178720+00:00 MQ1 | Raw: 20.6 | Rs: 49.04 kOhm | Rs/Ro: 7.98 | Health: HEALTHY | Gas: NO
+2026-11-19T23:10:03.179107+00:00 Gas status: NORMAL
+2026-11-19T23:10:05.496841+00:00 Objective2: generated=5 stored=5 acked=1 rejected=0 queue=4 available=1
+2026-11-19T23:10:05.500467+00:00 MQTT: Wi-Fi=UP UTC=READY broker=DOWN acknowledged=0
+2026-11-19T23:10:05.664800+00:00 ----------------------------------
+2026-11-19T23:10:05.667706+00:00 Node: NODE001  Uptime: 120211 ms
+2026-11-19T23:10:05.670628+00:00 Temperature: 26.4 C  Cooling: OFF
+2026-11-19T23:10:05.671044+00:00 Humidity: 66.9 %RH
+2026-11-19T23:10:05.673100+00:00 Power: LOST
+2026-11-19T23:10:05.673297+00:00 Buzzer: OFF
+2026-11-19T23:10:05.676083+00:00 Temp fault: 0
+2026-11-19T23:10:05.676537+00:00 Status: BLACKOUT
+2026-11-19T23:10:05.684706+00:00 MQ1 | Raw: 20.5 | Rs: 49.28 kOhm | Rs/Ro: 8.02 | Health: HEALTHY | Gas: NO
+2026-11-19T23:10:05.684993+00:00 Gas status: NORMAL
+2026-11-19T23:10:07.837030+00:00 Objective2: broker restored uptime_ms=122383
+2026-11-19T23:10:07.845306+00:00 Objective2: sent=SIM-9c230f55adde6bcb878d38b06e97acc7-open recovery_elapsed_ms=0 retries=0
+2026-11-19T23:10:07.848901+00:00 MQTT: connected using plain TCP, anonymous access.
+2026-11-19T23:10:08.163291+00:00 ----------------------------------
+2026-11-19T23:10:08.166178+00:00 Node: NODE001  Uptime: 122709 ms
+2026-11-19T23:10:08.168833+00:00 Temperature: 26.4 C  Cooling: OFF
+2026-11-19T23:10:08.169135+00:00 Humidity: 67.0 %RH
+2026-11-19T23:10:08.171620+00:00 Power: LOST
+2026-11-19T23:10:08.171878+00:00 Buzzer: OFF
+2026-11-19T23:10:08.174440+00:00 Temp fault: 0
+2026-11-19T23:10:08.174962+00:00 Status: BLACKOUT
+2026-11-19T23:10:08.183436+00:00 MQ1 | Raw: 21.0 | Rs: 48.32 kOhm | Rs/Ro: 7.86 | Health: HEALTHY | Gas: NO
+2026-11-19T23:10:08.184041+00:00 Gas status: NORMAL
+2026-11-19T23:10:09.845622+00:00 Objective2: sent=SIM-9c230f55adde6bcb878d38b06e97acc7-open recovery_elapsed_ms=2002 retries=1
+2026-11-19T23:10:10.672184+00:00 ----------------------------------
+2026-11-19T23:10:10.675101+00:00 Node: NODE001  Uptime: 125218 ms
+2026-11-19T23:10:10.678475+00:00 Temperature: 26.4 C  Cooling: OFF
+2026-11-19T23:10:10.678859+00:00 Humidity: 67.0 %RH
+2026-11-19T23:10:10.680665+00:00 Power: LOST
+2026-11-19T23:10:10.681001+00:00 Buzzer: OFF
+2026-11-19T23:10:10.683260+00:00 Temp fault: 0
+2026-11-19T23:10:10.683518+00:00 Status: BLACKOUT
+2026-11-19T23:10:10.692072+00:00 MQ1 | Raw: 21.0 | Rs: 48.21 kOhm | Rs/Ro: 7.85 | Health: HEALTHY | Gas: NO
+2026-11-19T23:10:10.692355+00:00 Gas status: NORMAL
+2026-11-19T23:10:11.846475+00:00 Objective2: sent=SIM-9c230f55adde6bcb878d38b06e97acc7-open recovery_elapsed_ms=4003 retries=2
+2026-11-19T23:10:11.870068+00:00 Objective2: receipt=SIM-9c230f55adde6bcb878d38b06e97acc7-open recovery_to_receipt_ms=4029
+2026-11-19T23:10:12.142394+00:00 Alerts: backend STORED receipt committed; event removed from LittleFS queue.
+2026-11-19T23:10:12.150178+00:00 Objective2: sent=SIM-0315cbc4ef1d7d5dfb514cd1bf8bdf0c-open recovery_elapsed_ms=4032 retries=2
+2026-11-19T23:10:12.174759+00:00 Objective2: receipt=SIM-0315cbc4ef1d7d5dfb514cd1bf8bdf0c-open recovery_to_receipt_ms=4334
+2026-11-19T23:10:12.280614+00:00 Alerts: backend STORED receipt committed; event removed from LittleFS queue.
+2026-11-19T23:10:12.288494+00:00 Objective2: sent=SIM-3c6427666b50a0a5da52d5966c79472f-open recovery_elapsed_ms=4359 retries=2
+2026-11-19T23:10:12.303378+00:00 Objective2: receipt=SIM-3c6427666b50a0a5da52d5966c79472f-open recovery_to_receipt_ms=4462
+2026-11-19T23:10:12.383536+00:00 Alerts: backend STORED receipt committed; event removed from LittleFS queue.
+2026-11-19T23:10:12.390874+00:00 Objective2: sent=SIM-6e588c51cd431d4d5cc0a867b72a8909 recovery_elapsed_ms=4466 retries=2
+2026-11-19T23:10:12.414195+00:00 Objective2: receipt=SIM-6e588c51cd431d4d5cc0a867b72a8909 recovery_to_receipt_ms=4574
+2026-11-19T23:10:12.460022+00:00 Alerts: backend STORED receipt committed; event removed from LittleFS queue.
+2026-11-19T23:10:12.464191+00:00 MQTT: queued 3/3 sensor readings on cems/NODE001/messages
+2026-11-19T23:10:13.195498+00:00 ----------------------------------
+2026-11-19T23:10:13.198270+00:00 Node: NODE001  Uptime: 127741 ms
+2026-11-19T23:10:13.201034+00:00 Temperature: 26.4 C  Cooling: OFF
+2026-11-19T23:10:13.201377+00:00 Humidity: 66.9 %RH
+2026-11-19T23:10:13.203918+00:00 Power: LOST
+2026-11-19T23:10:13.204201+00:00 Buzzer: OFF
+2026-11-19T23:10:13.206536+00:00 Temp fault: 0
+2026-11-19T23:10:13.206879+00:00 Status: BLACKOUT
+2026-11-19T23:10:13.215441+00:00 MQ1 | Raw: 21.0 | Rs: 48.21 kOhm | Rs/Ro: 7.85 | Health: HEALTHY | Gas: NO
+2026-11-19T23:10:13.215808+00:00 Gas status: NORMAL
+2026-11-19T23:10:15.701727+00:00 ----------------------------------
+2026-11-19T23:10:15.704437+00:00 Node: NODE001  Uptime: 130247 ms
+2026-11-19T23:10:15.707243+00:00 Temperature: 26.4 C  Cooling: OFF
+2026-11-19T23:10:15.707649+00:00 Humidity: 67.0 %RH
+2026-11-19T23:10:15.710117+00:00 Power: LOST
+2026-11-19T23:10:15.710521+00:00 Buzzer: OFF
+2026-11-19T23:10:15.712748+00:00 Temp fault: 0
+2026-11-19T23:10:15.713158+00:00 Status: BLACKOUT
+2026-11-19T23:10:15.721552+00:00 MQ1 | Raw: 21.0 | Rs: 48.21 kOhm | Rs/Ro: 7.85 | Health: HEALTHY | Gas: NO
+2026-11-19T23:10:15.721953+00:00 Gas status: NORMAL
+2026-11-19T23:10:17.416265+00:00 MQTT: queued 3/3 sensor readings on cems/NODE001/messages
+2026-11-19T23:10:18.195810+00:00 ----------------------------------
+2026-11-19T23:10:18.198640+00:00 Node: NODE001  Uptime: 132741 ms
+2026-11-19T23:10:18.201329+00:00 Temperature: 26.4 C  Cooling: OFF
+2026-11-19T23:10:18.201624+00:00 Humidity: 67.0 %RH
+2026-11-19T23:10:18.204291+00:00 Power: LOST
+2026-11-19T23:10:18.204664+00:00 Buzzer: OFF
+2026-11-19T23:10:18.206871+00:00 Temp fault: 0
+2026-11-19T23:10:18.207304+00:00 Status: BLACKOUT
+2026-11-19T23:10:18.215671+00:00 MQ1 | Raw: 21.0 | Rs: 48.21 kOhm | Rs/Ro: 7.85 | Health: HEALTHY | Gas: NO
+2026-11-19T23:10:18.215975+00:00 Gas status: NORMAL
+2026-11-19T23:10:20.497641+00:00 Objective2: generated=5 stored=5 acked=5 rejected=0 queue=0 available=1
+2026-11-19T23:10:20.501336+00:00 MQTT: Wi-Fi=UP UTC=READY broker=UP acknowledged=0
+2026-11-19T23:10:20.695868+00:00 ----------------------------------

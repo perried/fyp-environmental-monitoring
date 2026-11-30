@@ -1,0 +1,52 @@
+{
+  "test": "VIN-powered NODE001 offline PC817 loss and recovery",
+  "hotspot_action_started_utc": "2026-11-19T22:01:33.944Z",
+  "hotspot_on_observed_utc": "2026-11-19T22:01:37.610Z",
+  "user_confirmed_esp32_remained_powered": true,
+  "delivery_records": [
+    {
+      "message_id": "A-277e8081c530e3b61aba4cdfdf36cb6b-close",
+      "node_id": "NODE001",
+      "message_type": "resolution",
+      "priority": 1,
+      "qos": 0,
+      "aggregation_method": "raw",
+      "payload_bytes": 257,
+      "event_time": "2026-11-19T22:01:02.377929Z",
+      "received_at": "2026-11-19T22:01:42.341261Z",
+      "replayed": 0,
+      "payload_hash": "789f58491872909fb5a959798680cbbdff03633b180242159e36eb8f98c8b34f",
+      "clock_skew_ms": 0,
+      "clock_quality": "utc",
+      "event_uptime_ms": 1738428,
+      "simulated": 0
+    },
+    {
+      "message_id": "A-277e8081c530e3b61aba4cdfdf36cb6b-open",
+      "node_id": "NODE001",
+      "message_type": "alert",
+      "priority": 1,
+      "qos": 0,
+      "aggregation_method": "raw",
+      "payload_bytes": 354,
+      "event_time": "2026-11-19T22:00:47.966904Z",
+      "received_at": "2026-11-19T22:01:42.014049Z",
+      "replayed": 0,
+      "payload_hash": "b794f8f39c7194bf968be5bee666b8e050a196784518adb5986f231c7493d3ea",
+      "clock_skew_ms": 0,
+      "clock_quality": "utc",
+      "event_uptime_ms": 1724017,
+      "simulated": 0
+    }
+  ],
+  "activation_command_to_storage_seconds": [
+    8.397261,
+    8.070049
+  ],
+  "result": "Both power-loss and recovery persisted; one logical alert, device-resolved.",
+  "limits": [
+    "UI timing brackets hotspot activation; not an independent RF availability measurement.",
+    "No serial queue-depth or receipt-removal evidence captured in this VIN-only run.",
+    "No ESP32 restart occurred; restart persistence and mixed-priority ordering remain untested."
+  ]
+}

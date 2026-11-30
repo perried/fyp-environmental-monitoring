@@ -1,0 +1,55 @@
+{
+  "test": "Offline PC817 loss/recovery through user-reported EN reboot; VIN continuously connected",
+  "hotspot_off_command_utc": "2026-11-19T22:16:16.647Z",
+  "hotspot_on_command_utc": "2026-11-19T22:18:23.967Z",
+  "hotspot_on_observed_utc": "2026-11-19T22:18:27.661Z",
+  "boot_identity_changed": true,
+  "before_heartbeat_id": "NODE001-1988e38dd0cfeb8cfbcd7846a382593b-2063",
+  "after_heartbeat_id": "NODE001-bd6b52812df51ac632b9eee21f558973-8",
+  "recovered_records": [
+    {
+      "message_id": "A-de716863ef452012fe23ff16a364fec5-close",
+      "node_id": "NODE001",
+      "message_type": "resolution",
+      "priority": 1,
+      "qos": 0,
+      "aggregation_method": "raw",
+      "payload_bytes": 257,
+      "event_time": "2026-11-19T22:16:55.606925Z",
+      "received_at": "2026-11-19T22:18:33.998101Z",
+      "replayed": 0,
+      "payload_hash": "d7f02e52c7124202ab797ad77f27fc920762dd8cb701b42a4c8ce7e5098105c3",
+      "clock_skew_ms": 0,
+      "clock_quality": "utc",
+      "event_uptime_ms": 2691657,
+      "simulated": 0
+    },
+    {
+      "message_id": "A-de716863ef452012fe23ff16a364fec5-open",
+      "node_id": "NODE001",
+      "message_type": "alert",
+      "priority": 1,
+      "qos": 0,
+      "aggregation_method": "raw",
+      "payload_bytes": 354,
+      "event_time": "2026-11-19T22:16:34.499898Z",
+      "received_at": "2026-11-19T22:18:33.866805Z",
+      "replayed": 0,
+      "payload_hash": "56c67412d096d540c80515de67bd564d0b0c990b022c99e6d59b57cc92387a09",
+      "clock_skew_ms": 0,
+      "clock_quality": "utc",
+      "event_uptime_ms": 2670550,
+      "simulated": 0
+    }
+  ],
+  "command_to_storage_seconds": [
+    10.031101,
+    9.899805
+  ],
+  "result": "Original offline loss and recovery delivered in order with original UTC times; one device-resolved alert; routine telemetry resumed.",
+  "limits": [
+    "No pre-reboot queue diagnostic or direct checkpoint commit observation.",
+    "EN reset with VIN connected; no supply interruption test claimed.",
+    "Hotspot UI activation timing; exact radio availability not measured."
+  ]
+}

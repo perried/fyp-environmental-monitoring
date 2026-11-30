@@ -1,0 +1,29 @@
+{
+  "historical_alerts_checked": 122,
+  "history_preserved": true,
+  "site_settings_unchanged": true,
+  "mq2_warmup_observed": true,
+  "mq2_ready_observed": true,
+  "new_smoke_alerts": [],
+  "nodes": [
+    {
+      "node_id": "NODE002",
+      "site_id": "SITE002",
+      "node_name": "Site Node 2",
+      "firmware_version": null,
+      "installed_at": null,
+      "last_seen": "2026-11-22T11:18:33.103103Z",
+      "enabled": 1
+    },
+    {
+      "node_id": "NODE001",
+      "site_id": "SITE001",
+      "node_name": "Site Node 1",
+      "firmware_version": null,
+      "installed_at": null,
+      "last_seen": "2026-11-22T11:18:32.398822Z",
+      "enabled": 1
+    }
+  ],
+  "server_time": "2026-11-22T11:18:33.323285Z"
+}

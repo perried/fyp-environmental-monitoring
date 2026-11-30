@@ -1,0 +1,11 @@
+test_equal_count_duplicate_cannot_mask_missing_sample (test_objective3_analysis.CaptureValidation.test_equal_count_duplicate_cannot_mask_missing_sample) ... ok
+test_nonfinite_is_rejected (test_objective3_analysis.CaptureValidation.test_nonfinite_is_rejected) ... ok
+test_partial_window_is_not_complete (test_objective3_analysis.CaptureValidation.test_partial_window_is_not_complete) ... ok
+test_plausible_but_wrong_aggregate_is_rejected (test_objective3_analysis.CaptureValidation.test_plausible_but_wrong_aggregate_is_rejected) ... ok
+test_real_serialization_classifies (test_objective3_analysis.CaptureValidation.test_real_serialization_classifies) ... ok
+test_wrong_node_is_rejected (test_objective3_analysis.CaptureValidation.test_wrong_node_is_rejected) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.051s
+
+OK

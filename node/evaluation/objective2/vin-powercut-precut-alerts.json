@@ -1,0 +1,527 @@
+{
+  "events": [
+    {
+      "observed_at": "2026-11-19T22:43:56.990414+00:00",
+      "kind": "message",
+      "topic": "cems/NODE001/messages",
+      "payload": {
+        "message_id": "A-6710c092c4300c2e32fb2c6c2ce07dea-open",
+        "node_id": "NODE001",
+        "message_type": "alert",
+        "alert_id": "A-6710c092c4300c2e32fb2c6c2ce07dea",
+        "alert_type": "POWER_LOSS",
+        "severity": "EMERGENCY",
+        "event_time": "2026-11-19T22:43:55.010491Z",
+        "priority": 1,
+        "message": "Mains power lost (PC817 input confirmed).",
+        "clock_quality": "utc",
+        "event_uptime_ms": 1569984
+      }
+    },
+    {
+      "observed_at": "2026-11-19T22:43:58.991319+00:00",
+      "kind": "message",
+      "topic": "cems/NODE001/messages",
+      "payload": {
+        "message_id": "A-6710c092c4300c2e32fb2c6c2ce07dea-open",
+        "node_id": "NODE001",
+        "message_type": "alert",
+        "alert_id": "A-6710c092c4300c2e32fb2c6c2ce07dea",
+        "alert_type": "POWER_LOSS",
+        "severity": "EMERGENCY",
+        "event_time": "2026-11-19T22:43:55.010491Z",
+        "priority": 1,
+        "message": "Mains power lost (PC817 input confirmed).",
+        "clock_quality": "utc",
+        "event_uptime_ms": 1569984
+      }
+    },
+    {
+      "observed_at": "2026-11-19T22:44:00.992313+00:00",
+      "kind": "message",
+      "topic": "cems/NODE001/messages",
+      "payload": {
+        "message_id": "A-6710c092c4300c2e32fb2c6c2ce07dea-open",
+        "node_id": "NODE001",
+        "message_type": "alert",
+        "alert_id": "A-6710c092c4300c2e32fb2c6c2ce07dea",
+        "alert_type": "POWER_LOSS",
+        "severity": "EMERGENCY",
+        "event_time": "2026-11-19T22:43:55.010491Z",
+        "priority": 1,
+        "message": "Mains power lost (PC817 input confirmed).",
+        "clock_quality": "utc",
+        "event_uptime_ms": 1569984
+      }
+    },
+    {
+      "observed_at": "2026-11-19T22:44:02.994046+00:00",
+      "kind": "message",
+      "topic": "cems/NODE001/messages",
+      "payload": {
+        "message_id": "A-6710c092c4300c2e32fb2c6c2ce07dea-open",
+        "node_id": "NODE001",
+        "message_type": "alert",
+        "alert_id": "A-6710c092c4300c2e32fb2c6c2ce07dea",
+        "alert_type": "POWER_LOSS",
+        "severity": "EMERGENCY",
+        "event_time": "2026-11-19T22:43:55.010491Z",
+        "priority": 1,
+        "message": "Mains power lost (PC817 input confirmed).",
+        "clock_quality": "utc",
+        "event_uptime_ms": 1569984
+      }
+    },
+    {
+      "observed_at": "2026-11-19T22:44:04.994687+00:00",
+      "kind": "message",
+      "topic": "cems/NODE001/messages",
+      "payload": {
+        "message_id": "A-6710c092c4300c2e32fb2c6c2ce07dea-open",
+        "node_id": "NODE001",
+        "message_type": "alert",
+        "alert_id": "A-6710c092c4300c2e32fb2c6c2ce07dea",
+        "alert_type": "POWER_LOSS",
+        "severity": "EMERGENCY",
+        "event_time": "2026-11-19T22:43:55.010491Z",
+        "priority": 1,
+        "message": "Mains power lost (PC817 input confirmed).",
+        "clock_quality": "utc",
+        "event_uptime_ms": 1569984
+      }
+    },
+    {
+      "observed_at": "2026-11-19T22:44:06.996211+00:00",
+      "kind": "message",
+      "topic": "cems/NODE001/messages",
+      "payload": {
+        "message_id": "A-6710c092c4300c2e32fb2c6c2ce07dea-open",
+        "node_id": "NODE001",
+        "message_type": "alert",
+        "alert_id": "A-6710c092c4300c2e32fb2c6c2ce07dea",
+        "alert_type": "POWER_LOSS",
+        "severity": "EMERGENCY",
+        "event_time": "2026-11-19T22:43:55.010491Z",
+        "priority": 1,
+        "message": "Mains power lost (PC817 input confirmed).",
+        "clock_quality": "utc",
+        "event_uptime_ms": 1569984
+      }
+    },
+    {
+      "observed_at": "2026-11-19T22:44:08.998158+00:00",
+      "kind": "message",
+      "topic": "cems/NODE001/messages",
+      "payload": {
+        "message_id": "A-6710c092c4300c2e32fb2c6c2ce07dea-open",
+        "node_id": "NODE001",
+        "message_type": "alert",
+        "alert_id": "A-6710c092c4300c2e32fb2c6c2ce07dea",
+        "alert_type": "POWER_LOSS",
+        "severity": "EMERGENCY",
+        "event_time": "2026-11-19T22:43:55.010491Z",
+        "priority": 1,
+        "message": "Mains power lost (PC817 input confirmed).",
+        "clock_quality": "utc",
+        "event_uptime_ms": 1569984
+      }
+    },
+    {
+      "observed_at": "2026-11-19T22:44:11.030985+00:00",
+      "kind": "message",
+      "topic": "cems/NODE001/messages",
+      "payload": {
+        "message_id": "A-6710c092c4300c2e32fb2c6c2ce07dea-open",
+        "node_id": "NODE001",
+        "message_type": "alert",
+        "alert_id": "A-6710c092c4300c2e32fb2c6c2ce07dea",
+        "alert_type": "POWER_LOSS",
+        "severity": "EMERGENCY",
+        "event_time": "2026-11-19T22:43:55.010491Z",
+        "priority": 1,
+        "message": "Mains power lost (PC817 input confirmed).",
+        "clock_quality": "utc",
+        "event_uptime_ms": 1569984
+      }
+    },
+    {
+      "observed_at": "2026-11-19T22:44:13.000471+00:00",
+      "kind": "message",
+      "topic": "cems/NODE001/messages",
+      "payload": {
+        "message_id": "A-6710c092c4300c2e32fb2c6c2ce07dea-open",
+        "node_id": "NODE001",
+        "message_type": "alert",
+        "alert_id": "A-6710c092c4300c2e32fb2c6c2ce07dea",
+        "alert_type": "POWER_LOSS",
+        "severity": "EMERGENCY",
+        "event_time": "2026-11-19T22:43:55.010491Z",
+        "priority": 1,
+        "message": "Mains power lost (PC817 input confirmed).",
+        "clock_quality": "utc",
+        "event_uptime_ms": 1569984
+      }
+    },
+    {
+      "observed_at": "2026-11-19T22:44:15.001189+00:00",
+      "kind": "message",
+      "topic": "cems/NODE001/messages",
+      "payload": {
+        "message_id": "A-6710c092c4300c2e32fb2c6c2ce07dea-open",
+        "node_id": "NODE001",
+        "message_type": "alert",
+        "alert_id": "A-6710c092c4300c2e32fb2c6c2ce07dea",
+        "alert_type": "POWER_LOSS",
+        "severity": "EMERGENCY",
+        "event_time": "2026-11-19T22:43:55.010491Z",
+        "priority": 1,
+        "message": "Mains power lost (PC817 input confirmed).",
+        "clock_quality": "utc",
+        "event_uptime_ms": 1569984
+      }
+    },
+    {
+      "observed_at": "2026-11-19T22:44:17.002562+00:00",
+      "kind": "message",
+      "topic": "cems/NODE001/messages",
+      "payload": {
+        "message_id": "A-6710c092c4300c2e32fb2c6c2ce07dea-open",
+        "node_id": "NODE001",
+        "message_type": "alert",
+        "alert_id": "A-6710c092c4300c2e32fb2c6c2ce07dea",
+        "alert_type": "POWER_LOSS",
+        "severity": "EMERGENCY",
+        "event_time": "2026-11-19T22:43:55.010491Z",
+        "priority": 1,
+        "message": "Mains power lost (PC817 input confirmed).",
+        "clock_quality": "utc",
+        "event_uptime_ms": 1569984
+      }
+    },
+    {
+      "observed_at": "2026-11-19T22:44:19.002543+00:00",
+      "kind": "message",
+      "topic": "cems/NODE001/messages",
+      "payload": {
+        "message_id": "A-6710c092c4300c2e32fb2c6c2ce07dea-open",
+        "node_id": "NODE001",
+        "message_type": "alert",
+        "alert_id": "A-6710c092c4300c2e32fb2c6c2ce07dea",
+        "alert_type": "POWER_LOSS",
+        "severity": "EMERGENCY",
+        "event_time": "2026-11-19T22:43:55.010491Z",
+        "priority": 1,
+        "message": "Mains power lost (PC817 input confirmed).",
+        "clock_quality": "utc",
+        "event_uptime_ms": 1569984
+      }
+    },
+    {
+      "observed_at": "2026-11-19T22:44:21.004375+00:00",
+      "kind": "message",
+      "topic": "cems/NODE001/messages",
+      "payload": {
+        "message_id": "A-6710c092c4300c2e32fb2c6c2ce07dea-open",
+        "node_id": "NODE001",
+        "message_type": "alert",
+        "alert_id": "A-6710c092c4300c2e32fb2c6c2ce07dea",
+        "alert_type": "POWER_LOSS",
+        "severity": "EMERGENCY",
+        "event_time": "2026-11-19T22:43:55.010491Z",
+        "priority": 1,
+        "message": "Mains power lost (PC817 input confirmed).",
+        "clock_quality": "utc",
+        "event_uptime_ms": 1569984
+      }
+    },
+    {
+      "observed_at": "2026-11-19T22:44:23.005841+00:00",
+      "kind": "message",
+      "topic": "cems/NODE001/messages",
+      "payload": {
+        "message_id": "A-6710c092c4300c2e32fb2c6c2ce07dea-open",
+        "node_id": "NODE001",
+        "message_type": "alert",
+        "alert_id": "A-6710c092c4300c2e32fb2c6c2ce07dea",
+        "alert_type": "POWER_LOSS",
+        "severity": "EMERGENCY",
+        "event_time": "2026-11-19T22:43:55.010491Z",
+        "priority": 1,
+        "message": "Mains power lost (PC817 input confirmed).",
+        "clock_quality": "utc",
+        "event_uptime_ms": 1569984
+      }
+    },
+    {
+      "observed_at": "2026-11-19T22:44:25.007661+00:00",
+      "kind": "message",
+      "topic": "cems/NODE001/messages",
+      "payload": {
+        "message_id": "A-6710c092c4300c2e32fb2c6c2ce07dea-open",
+        "node_id": "NODE001",
+        "message_type": "alert",
+        "alert_id": "A-6710c092c4300c2e32fb2c6c2ce07dea",
+        "alert_type": "POWER_LOSS",
+        "severity": "EMERGENCY",
+        "event_time": "2026-11-19T22:43:55.010491Z",
+        "priority": 1,
+        "message": "Mains power lost (PC817 input confirmed).",
+        "clock_quality": "utc",
+        "event_uptime_ms": 1569984
+      }
+    },
+    {
+      "observed_at": "2026-11-19T22:44:27.009926+00:00",
+      "kind": "message",
+      "topic": "cems/NODE001/messages",
+      "payload": {
+        "message_id": "A-6710c092c4300c2e32fb2c6c2ce07dea-open",
+        "node_id": "NODE001",
+        "message_type": "alert",
+        "alert_id": "A-6710c092c4300c2e32fb2c6c2ce07dea",
+        "alert_type": "POWER_LOSS",
+        "severity": "EMERGENCY",
+        "event_time": "2026-11-19T22:43:55.010491Z",
+        "priority": 1,
+        "message": "Mains power lost (PC817 input confirmed).",
+        "clock_quality": "utc",
+        "event_uptime_ms": 1569984
+      }
+    },
+    {
+      "observed_at": "2026-11-19T22:44:29.010148+00:00",
+      "kind": "message",
+      "topic": "cems/NODE001/messages",
+      "payload": {
+        "message_id": "A-6710c092c4300c2e32fb2c6c2ce07dea-open",
+        "node_id": "NODE001",
+        "message_type": "alert",
+        "alert_id": "A-6710c092c4300c2e32fb2c6c2ce07dea",
+        "alert_type": "POWER_LOSS",
+        "severity": "EMERGENCY",
+        "event_time": "2026-11-19T22:43:55.010491Z",
+        "priority": 1,
+        "message": "Mains power lost (PC817 input confirmed).",
+        "clock_quality": "utc",
+        "event_uptime_ms": 1569984
+      }
+    },
+    {
+      "observed_at": "2026-11-19T22:44:31.011460+00:00",
+      "kind": "message",
+      "topic": "cems/NODE001/messages",
+      "payload": {
+        "message_id": "A-6710c092c4300c2e32fb2c6c2ce07dea-open",
+        "node_id": "NODE001",
+        "message_type": "alert",
+        "alert_id": "A-6710c092c4300c2e32fb2c6c2ce07dea",
+        "alert_type": "POWER_LOSS",
+        "severity": "EMERGENCY",
+        "event_time": "2026-11-19T22:43:55.010491Z",
+        "priority": 1,
+        "message": "Mains power lost (PC817 input confirmed).",
+        "clock_quality": "utc",
+        "event_uptime_ms": 1569984
+      }
+    },
+    {
+      "observed_at": "2026-11-19T22:44:33.012527+00:00",
+      "kind": "message",
+      "topic": "cems/NODE001/messages",
+      "payload": {
+        "message_id": "A-6710c092c4300c2e32fb2c6c2ce07dea-open",
+        "node_id": "NODE001",
+        "message_type": "alert",
+        "alert_id": "A-6710c092c4300c2e32fb2c6c2ce07dea",
+        "alert_type": "POWER_LOSS",
+        "severity": "EMERGENCY",
+        "event_time": "2026-11-19T22:43:55.010491Z",
+        "priority": 1,
+        "message": "Mains power lost (PC817 input confirmed).",
+        "clock_quality": "utc",
+        "event_uptime_ms": 1569984
+      }
+    },
+    {
+      "observed_at": "2026-11-19T22:44:35.013660+00:00",
+      "kind": "message",
+      "topic": "cems/NODE001/messages",
+      "payload": {
+        "message_id": "A-6710c092c4300c2e32fb2c6c2ce07dea-open",
+        "node_id": "NODE001",
+        "message_type": "alert",
+        "alert_id": "A-6710c092c4300c2e32fb2c6c2ce07dea",
+        "alert_type": "POWER_LOSS",
+        "severity": "EMERGENCY",
+        "event_time": "2026-11-19T22:43:55.010491Z",
+        "priority": 1,
+        "message": "Mains power lost (PC817 input confirmed).",
+        "clock_quality": "utc",
+        "event_uptime_ms": 1569984
+      }
+    },
+    {
+      "observed_at": "2026-11-19T22:44:37.016591+00:00",
+      "kind": "message",
+      "topic": "cems/NODE001/messages",
+      "payload": {
+        "message_id": "A-6710c092c4300c2e32fb2c6c2ce07dea-open",
+        "node_id": "NODE001",
+        "message_type": "alert",
+        "alert_id": "A-6710c092c4300c2e32fb2c6c2ce07dea",
+        "alert_type": "POWER_LOSS",
+        "severity": "EMERGENCY",
+        "event_time": "2026-11-19T22:43:55.010491Z",
+        "priority": 1,
+        "message": "Mains power lost (PC817 input confirmed).",
+        "clock_quality": "utc",
+        "event_uptime_ms": 1569984
+      }
+    },
+    {
+      "observed_at": "2026-11-19T22:44:39.017578+00:00",
+      "kind": "message",
+      "topic": "cems/NODE001/messages",
+      "payload": {
+        "message_id": "A-6710c092c4300c2e32fb2c6c2ce07dea-open",
+        "node_id": "NODE001",
+        "message_type": "alert",
+        "alert_id": "A-6710c092c4300c2e32fb2c6c2ce07dea",
+        "alert_type": "POWER_LOSS",
+        "severity": "EMERGENCY",
+        "event_time": "2026-11-19T22:43:55.010491Z",
+        "priority": 1,
+        "message": "Mains power lost (PC817 input confirmed).",
+        "clock_quality": "utc",
+        "event_uptime_ms": 1569984
+      }
+    },
+    {
+      "observed_at": "2026-11-19T22:44:41.019514+00:00",
+      "kind": "message",
+      "topic": "cems/NODE001/messages",
+      "payload": {
+        "message_id": "A-6710c092c4300c2e32fb2c6c2ce07dea-open",
+        "node_id": "NODE001",
+        "message_type": "alert",
+        "alert_id": "A-6710c092c4300c2e32fb2c6c2ce07dea",
+        "alert_type": "POWER_LOSS",
+        "severity": "EMERGENCY",
+        "event_time": "2026-11-19T22:43:55.010491Z",
+        "priority": 1,
+        "message": "Mains power lost (PC817 input confirmed).",
+        "clock_quality": "utc",
+        "event_uptime_ms": 1569984
+      }
+    },
+    {
+      "observed_at": "2026-11-19T22:44:43.022138+00:00",
+      "kind": "message",
+      "topic": "cems/NODE001/messages",
+      "payload": {
+        "message_id": "A-6710c092c4300c2e32fb2c6c2ce07dea-open",
+        "node_id": "NODE001",
+        "message_type": "alert",
+        "alert_id": "A-6710c092c4300c2e32fb2c6c2ce07dea",
+        "alert_type": "POWER_LOSS",
+        "severity": "EMERGENCY",
+        "event_time": "2026-11-19T22:43:55.010491Z",
+        "priority": 1,
+        "message": "Mains power lost (PC817 input confirmed).",
+        "clock_quality": "utc",
+        "event_uptime_ms": 1569984
+      }
+    },
+    {
+      "observed_at": "2026-11-19T22:44:45.021269+00:00",
+      "kind": "message",
+      "topic": "cems/NODE001/messages",
+      "payload": {
+        "message_id": "A-6710c092c4300c2e32fb2c6c2ce07dea-open",
+        "node_id": "NODE001",
+        "message_type": "alert",
+        "alert_id": "A-6710c092c4300c2e32fb2c6c2ce07dea",
+        "alert_type": "POWER_LOSS",
+        "severity": "EMERGENCY",
+        "event_time": "2026-11-19T22:43:55.010491Z",
+        "priority": 1,
+        "message": "Mains power lost (PC817 input confirmed).",
+        "clock_quality": "utc",
+        "event_uptime_ms": 1569984
+      }
+    },
+    {
+      "observed_at": "2026-11-19T22:44:47.022425+00:00",
+      "kind": "message",
+      "topic": "cems/NODE001/messages",
+      "payload": {
+        "message_id": "A-6710c092c4300c2e32fb2c6c2ce07dea-open",
+        "node_id": "NODE001",
+        "message_type": "alert",
+        "alert_id": "A-6710c092c4300c2e32fb2c6c2ce07dea",
+        "alert_type": "POWER_LOSS",
+        "severity": "EMERGENCY",
+        "event_time": "2026-11-19T22:43:55.010491Z",
+        "priority": 1,
+        "message": "Mains power lost (PC817 input confirmed).",
+        "clock_quality": "utc",
+        "event_uptime_ms": 1569984
+      }
+    },
+    {
+      "observed_at": "2026-11-19T22:44:49.024965+00:00",
+      "kind": "message",
+      "topic": "cems/NODE001/messages",
+      "payload": {
+        "message_id": "A-6710c092c4300c2e32fb2c6c2ce07dea-open",
+        "node_id": "NODE001",
+        "message_type": "alert",
+        "alert_id": "A-6710c092c4300c2e32fb2c6c2ce07dea",
+        "alert_type": "POWER_LOSS",
+        "severity": "EMERGENCY",
+        "event_time": "2026-11-19T22:43:55.010491Z",
+        "priority": 1,
+        "message": "Mains power lost (PC817 input confirmed).",
+        "clock_quality": "utc",
+        "event_uptime_ms": 1569984
+      }
+    },
+    {
+      "observed_at": "2026-11-19T22:44:51.026833+00:00",
+      "kind": "message",
+      "topic": "cems/NODE001/messages",
+      "payload": {
+        "message_id": "A-6710c092c4300c2e32fb2c6c2ce07dea-open",
+        "node_id": "NODE001",
+        "message_type": "alert",
+        "alert_id": "A-6710c092c4300c2e32fb2c6c2ce07dea",
+        "alert_type": "POWER_LOSS",
+        "severity": "EMERGENCY",
+        "event_time": "2026-11-19T22:43:55.010491Z",
+        "priority": 1,
+        "message": "Mains power lost (PC817 input confirmed).",
+        "clock_quality": "utc",
+        "event_uptime_ms": 1569984
+      }
+    },
+    {
+      "observed_at": "2026-11-19T22:44:53.024191+00:00",
+      "kind": "message",
+      "topic": "cems/NODE001/messages",
+      "payload": {
+        "message_id": "A-6710c092c4300c2e32fb2c6c2ce07dea-open",
+        "node_id": "NODE001",
+        "message_type": "alert",
+        "alert_id": "A-6710c092c4300c2e32fb2c6c2ce07dea",
+        "alert_type": "POWER_LOSS",
+        "severity": "EMERGENCY",
+        "event_time": "2026-11-19T22:43:55.010491Z",
+        "priority": 1,
+        "message": "Mains power lost (PC817 input confirmed).",
+        "clock_quality": "utc",
+        "event_uptime_ms": 1569984
+      }
+    }
+  ],
+  "receipts": []
+}

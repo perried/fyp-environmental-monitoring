@@ -1,0 +1,8 @@
+{
+  "dashboard_without_ingestion_pid": 30184,
+  "ingestion_stopped_at": "2026-11-20T00:24:19.2954841+02:00",
+  "broker_pid": 23240,
+  "hotspot_kept_on": true,
+  "restoration_command_at": "2026-11-19T22:34:24.0069004+00:00",
+  "restored_backend_pid": 1924
+}

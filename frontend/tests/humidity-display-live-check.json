@@ -1,0 +1,21 @@
+{
+  "checked_at": "2026-11-22T11:30:17.199Z",
+  "sites": [
+    {
+      "id": "SITE002",
+      "humidity": 64.9,
+      "humidityAbnormal": false,
+      "condition": "Within limits"
+    },
+    {
+      "id": "SITE001",
+      "humidity": 64.5,
+      "humidityAbnormal": false,
+      "condition": "Abnormal"
+    }
+  ],
+  "operational_alerts": 1,
+  "stored_humidity_alerts": 7,
+  "humidity_filtered_from_operational_alerts": true,
+  "readings_visible": true
+}

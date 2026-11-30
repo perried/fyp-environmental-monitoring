@@ -1,0 +1,84 @@
+{
+  "test": "Backend ingestion outage; broker/hotspot/VIN stay on",
+  "actions": {
+    "dashboard_without_ingestion_pid": 30184,
+    "ingestion_stopped_at": "2026-11-20T00:24:19.2954841+02:00",
+    "broker_pid": 23240,
+    "hotspot_kept_on": true,
+    "restoration_command_at": "2026-11-19T22:34:24.0069004+00:00",
+    "restored_backend_pid": 1924
+  },
+  "pre_restore_sends_by_id": {
+    "A-5b2173c3cfb19b0be00e9981ab15cc5d-open": 277
+  },
+  "pre_restore_receipts": 0,
+  "stored_records": [
+    {
+      "message_id": "A-5b2173c3cfb19b0be00e9981ab15cc5d-close",
+      "node_id": "NODE001",
+      "message_type": "resolution",
+      "priority": 1,
+      "qos": 0,
+      "aggregation_method": "raw",
+      "payload_bytes": 256,
+      "event_time": "2026-11-19T22:28:20.63548Z",
+      "received_at": "2026-11-19T22:34:26.673054Z",
+      "replayed": 0,
+      "payload_hash": "9f3c6829a16aa9df9a3867e4381304ce10b221a019a91f6202ff6452cef8e5c6",
+      "clock_skew_ms": 0,
+      "clock_quality": "utc",
+      "event_uptime_ms": 635609,
+      "simulated": 0
+    },
+    {
+      "message_id": "A-5b2173c3cfb19b0be00e9981ab15cc5d-open",
+      "node_id": "NODE001",
+      "message_type": "alert",
+      "priority": 1,
+      "qos": 0,
+      "aggregation_method": "raw",
+      "payload_bytes": 353,
+      "event_time": "2026-11-19T22:25:06.977475Z",
+      "received_at": "2026-11-19T22:34:26.560675Z",
+      "replayed": 0,
+      "payload_hash": "c9867560a0cae1dd61db785990dba1c89a7804e4aad3c8a356393ce28f55e826",
+      "clock_skew_ms": 0,
+      "clock_quality": "utc",
+      "event_uptime_ms": 441951,
+      "simulated": 0
+    }
+  ],
+  "observed_application_receipts": [
+    {
+      "observed_at": "2026-11-19T22:34:26.568407+00:00",
+      "kind": "message",
+      "topic": "cems/NODE001/receipts",
+      "payload": {
+        "message_id": "A-5b2173c3cfb19b0be00e9981ab15cc5d-open",
+        "status": "stored"
+      }
+    },
+    {
+      "observed_at": "2026-11-19T22:34:26.684073+00:00",
+      "kind": "message",
+      "topic": "cems/NODE001/receipts",
+      "payload": {
+        "message_id": "A-5b2173c3cfb19b0be00e9981ab15cc5d-close",
+        "status": "stored"
+      }
+    }
+  ],
+  "stored_row_counts": {
+    "A-5b2173c3cfb19b0be00e9981ab15cc5d-open": 1,
+    "A-5b2173c3cfb19b0be00e9981ab15cc5d-close": 1
+  },
+  "restart_command_to_storage_seconds": {
+    "A-5b2173c3cfb19b0be00e9981ab15cc5d-close": 2.666154,
+    "A-5b2173c3cfb19b0be00e9981ab15cc5d-open": 2.553775
+  },
+  "outcome": "Both events stored once and receipted after backend restoration; one device-resolved episode; fresh telemetry resumed.",
+  "limits": [
+    "Timing is from backend restart command, not an independently measured subscriber-ready timestamp.",
+    "Serial queue depth not observed; retained identity/retries and eventual receipts were observed on broker."
+  ]
+}

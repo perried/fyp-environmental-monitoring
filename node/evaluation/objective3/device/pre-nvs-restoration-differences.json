@@ -1,0 +1,38 @@
+[
+  {
+    "label": "nvs",
+    "offset": 36864,
+    "size": 20480,
+    "changed_bytes": 241
+  },
+  {
+    "label": "otadata",
+    "offset": 57344,
+    "size": 8192,
+    "changed_bytes": 0
+  },
+  {
+    "label": "app0",
+    "offset": 65536,
+    "size": 1310720,
+    "changed_bytes": 0
+  },
+  {
+    "label": "app1",
+    "offset": 1376256,
+    "size": 1310720,
+    "changed_bytes": 0
+  },
+  {
+    "label": "spiffs",
+    "offset": 2686976,
+    "size": 1441792,
+    "changed_bytes": 0
+  },
+  {
+    "label": "coredump",
+    "offset": 4128768,
+    "size": 65536,
+    "changed_bytes": 0
+  }
+]

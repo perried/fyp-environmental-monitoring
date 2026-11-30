@@ -1,0 +1,4 @@
+#pragma once
+// Freestanding compiler builtins for running the unchanged firmware header in WASM.
+#define NAN (__builtin_nanf(""))
+namespace std { inline bool isfinite(float value) { return __builtin_isfinite(value); } }

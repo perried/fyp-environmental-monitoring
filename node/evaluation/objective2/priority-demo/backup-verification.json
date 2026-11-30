@@ -1,0 +1,6 @@
+{
+  "backup_bytes": 4194304,
+  "backup_sha256": "74d2065d4bf37f96396114cd7312650cd579766431bc9026ae70d694ce8b4a9f",
+  "restore_image_sha256": "606890df4dc703dae9d0b9ed20359b2c77f07d176640c822cbb1c2cd723a3178",
+  "restore_image_matches_backed_up_application": true
+}

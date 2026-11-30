@@ -1,0 +1,48 @@
+{
+  "purpose": "One combined undergraduate Objective 2 mixed-priority/recovery demonstration",
+  "device": "NODE001",
+  "firmware_build": "node/build-objective2-demo",
+  "demo_flags": [
+    "CEMS_NODE_NUMBER=1",
+    "CEMS_OBJECTIVE2_SIMULATION=1"
+  ],
+  "production_restore_image": "node/build-clock-sync/EnvironmentalMonitor.ino.bin",
+  "test_database": "C:\\Users\\perie\\Desktop\\FYP\\node\\evaluation\\objective2\\priority-demo\\demo.sqlite3",
+  "test_dashboard_port": 8766,
+  "influx_writes_enabled": false,
+  "network_plan": "Reserve existing hotspot broker port 1883 for the test while production ingestion is paused; replace original broker temporarily, restore afterwards. No new firewall rule.",
+  "generation_commands": [
+    "4",
+    "3",
+    "1",
+    "2"
+  ],
+  "synthetic_generation_priorities": [
+    3,
+    2,
+    1,
+    1
+  ],
+  "expected_synthetic_delivery_priorities": [
+    1,
+    1,
+    2,
+    3
+  ],
+  "timing_reference": "Independent TCP readiness probe on hotspot broker address; bracket last failed and first successful probe, retain both. Wi-Fi stays available.",
+  "pass_criteria": [
+    "Emergency records precede critical and routine; equal-priority FIFO",
+    "All four synthetic message IDs persisted once and receive STORED",
+    "Final queue drained; ordinary readings resume",
+    "Every defined-backlog priority-1 message persisted within 60 seconds of independently observed broker restoration"
+  ],
+  "finish": [
+    "Restore production image without erasing filesystem",
+    "Restore production broker/ingestion",
+    "Verify demo queue drained and production readings fresh"
+  ],
+  "scope_limits": [
+    "Not exhaustive endurance, fault-injection or queue-saturation validation",
+    "Broker restoration with Wi-Fi continuously available; not an independently timed hotspot radio restoration"
+  ]
+}

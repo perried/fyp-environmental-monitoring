@@ -1,0 +1,10 @@
+Traceback (most recent call last):
+  File "C:\Users\perie\Desktop\FYP\backend\run_priority_hardware.py", line 216, in <module>
+    main()
+    ~~~~^^
+  File "C:\Users\perie\Desktop\FYP\backend\run_priority_hardware.py", line 91, in main
+    broker, _ = start_broker()
+                ~~~~~~~~~~~~^^
+  File "C:\Users\perie\Desktop\FYP\backend\run_priority_hardware.py", line 69, in start_broker
+    raise RuntimeError('Isolated broker did not become reachable.')
+RuntimeError: Isolated broker did not become reachable.

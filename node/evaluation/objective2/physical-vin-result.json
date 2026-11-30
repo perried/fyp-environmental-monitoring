@@ -1,0 +1,116 @@
+{
+  "test": "Full VIN supply interruption with backend receipts unavailable; hotspot and broker kept on",
+  "actions": {
+    "test": "Full VIN interruption with application receipts unavailable",
+    "ingestion_stopped_at": "2026-11-20T00:43:32.8770905+02:00",
+    "dashboard_without_ingestion_pid": 36568,
+    "broker_pid": 23240,
+    "hotspot_kept_on": true,
+    "backend_restoration_command_at": "2026-11-19T22:49:38.6989858+00:00",
+    "restored_backend_pid": 3200
+  },
+  "poweroff": {
+    "checked_at": "2026-11-19T22:48:24.715099+00:00",
+    "user_confirmed_board_power_light_off": true,
+    "last_node_message_at": "2026-11-19T22:47:43.401114+00:00",
+    "seconds_without_node_messages": 41.313985
+  },
+  "wire_recovery_before_ingestion": {
+    "checked_at": "2026-11-19T22:49:18.270940+00:00",
+    "last_before_poweroff": "2026-11-19T22:47:43.401114+00:00",
+    "first_after_reconnect": "2026-11-19T22:48:48.475973+00:00",
+    "message_gap_seconds": 65.074859,
+    "original_id_recovered": true,
+    "original_payload_unchanged": true,
+    "resumed_message_count": 15,
+    "first_resumed_payload": {
+      "message_id": "A-6710c092c4300c2e32fb2c6c2ce07dea-open",
+      "node_id": "NODE001",
+      "message_type": "alert",
+      "alert_id": "A-6710c092c4300c2e32fb2c6c2ce07dea",
+      "alert_type": "POWER_LOSS",
+      "severity": "EMERGENCY",
+      "event_time": "2026-11-19T22:43:55.010491Z",
+      "priority": 1,
+      "message": "Mains power lost (PC817 input confirmed).",
+      "clock_quality": "utc",
+      "event_uptime_ms": 1569984
+    }
+  },
+  "boot_identity_changed": true,
+  "pre_restore_send_counts": {
+    "A-6710c092c4300c2e32fb2c6c2ce07dea-open": 140
+  },
+  "pre_restore_receipts": 0,
+  "stored_records": [
+    {
+      "message_id": "A-6710c092c4300c2e32fb2c6c2ce07dea-close",
+      "node_id": "NODE001",
+      "message_type": "resolution",
+      "priority": 1,
+      "qos": 0,
+      "aggregation_method": "raw",
+      "payload_bytes": 257,
+      "event_time": "2026-11-19T22:45:06.46348Z",
+      "received_at": "2026-11-19T22:49:40.693495Z",
+      "replayed": 0,
+      "payload_hash": "78de166d4a48c0c5d41e735c1604ab231094ba66ff31548b44b214bf318a6686",
+      "clock_skew_ms": 0,
+      "clock_quality": "utc",
+      "event_uptime_ms": 1641437,
+      "simulated": 0
+    },
+    {
+      "message_id": "A-6710c092c4300c2e32fb2c6c2ce07dea-open",
+      "node_id": "NODE001",
+      "message_type": "alert",
+      "priority": 1,
+      "qos": 0,
+      "aggregation_method": "raw",
+      "payload_bytes": 354,
+      "event_time": "2026-11-19T22:43:55.010491Z",
+      "received_at": "2026-11-19T22:49:40.570803Z",
+      "replayed": 0,
+      "payload_hash": "f04354b97ad60d38908f519e1ac36be928f734b8bdcef1c40eee9fefc95be4c7",
+      "clock_skew_ms": 0,
+      "clock_quality": "utc",
+      "event_uptime_ms": 1569984,
+      "simulated": 0
+    }
+  ],
+  "application_receipts": [
+    {
+      "observed_at": "2026-11-19T22:49:40.580442+00:00",
+      "kind": "message",
+      "topic": "cems/NODE001/receipts",
+      "payload": {
+        "message_id": "A-6710c092c4300c2e32fb2c6c2ce07dea-open",
+        "status": "stored"
+      }
+    },
+    {
+      "observed_at": "2026-11-19T22:49:40.704270+00:00",
+      "kind": "message",
+      "topic": "cems/NODE001/receipts",
+      "payload": {
+        "message_id": "A-6710c092c4300c2e32fb2c6c2ce07dea-close",
+        "status": "stored"
+      }
+    }
+  ],
+  "stored_row_counts": {
+    "A-6710c092c4300c2e32fb2c6c2ce07dea-close": 1,
+    "A-6710c092c4300c2e32fb2c6c2ce07dea-open": 1
+  },
+  "restart_command_to_storage_seconds": {
+    "A-6710c092c4300c2e32fb2c6c2ce07dea-close": 1.99451,
+    "A-6710c092c4300c2e32fb2c6c2ce07dea-open": 1.871818
+  },
+  "outcome": "Original pending event recovered unchanged after user-confirmed full board power loss; pre-powercut loss and recovery persisted once and receipted; telemetry resumed.",
+  "limits": [
+    "Controlled power cut after storage wait, not an interrupted-checkpoint write test.",
+    "Physical power-light observation supplied by user; independent evidence is traffic gap, changed boot identity and immutable replay.",
+    "No serial queue occupancy measured.",
+    "Backend recovery timing is separate from the deliberate power-off gap and Wi-Fi availability timing."
+  ]
+}

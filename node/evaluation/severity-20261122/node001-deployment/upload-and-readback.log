@@ -1,0 +1,19 @@
+Note: Pre-connection option "no-reset" was selected. Connection may fail if the chip is not in bootloader or flasher stub mode.
+Connecting........
+Detecting chip type... ESP32
+Uploading stub flasher...
+Running stub flasher...
+Stub flasher running.
+Changing baud rate to 460800...
+Changed.
+Traceback (most recent call last):
+  File "C:\Users\perie\Desktop\FYP\node\tests\deploy_severity_node001.py", line 33, in <module>
+    esptool.write_flash(esp, [(start, io.BytesIO(image))], compress=True)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Espressif\tools\python\v6.0.1\venv\Lib\site-packages\esptool\cmds.py", line 924, in write_flash
+    norm_addr_data = [(addr, get_bytes(data)) for addr, data in addr_data]
+                             ~~~~~~~~~^^^^^^
+  File "C:\Espressif\tools\python\v6.0.1\venv\Lib\site-packages\esptool\util.py", line 115, in get_bytes
+    source = input.name
+             ^^^^^^^^^^
+AttributeError: '_io.BytesIO' object has no attribute 'name'

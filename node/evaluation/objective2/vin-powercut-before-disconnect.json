@@ -1,0 +1,21 @@
+{
+  "checked_at": "2026-11-19T22:47:25.244567+00:00",
+  "send_counts": {
+    "A-6710c092c4300c2e32fb2c6c2ce07dea-open": 104
+  },
+  "receipts": [],
+  "last_pending_payload": {
+    "message_id": "A-6710c092c4300c2e32fb2c6c2ce07dea-open",
+    "node_id": "NODE001",
+    "message_type": "alert",
+    "alert_id": "A-6710c092c4300c2e32fb2c6c2ce07dea",
+    "alert_type": "POWER_LOSS",
+    "severity": "EMERGENCY",
+    "event_time": "2026-11-19T22:43:55.010491Z",
+    "priority": 1,
+    "message": "Mains power lost (PC817 input confirmed).",
+    "clock_quality": "utc",
+    "event_uptime_ms": 1569984
+  },
+  "user_reported_monitored_input_restored": true
+}

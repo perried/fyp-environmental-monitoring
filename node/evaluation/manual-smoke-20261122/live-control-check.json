@@ -1,0 +1,197 @@
+[
+  {
+    "mode": "ON",
+    "reports": [
+      {
+        "node_id": "NODE001",
+        "actuator": "fan",
+        "revision": 55,
+        "mode": "ON",
+        "expires_at": 1795413903,
+        "requested_at": "2026-11-23T06:00:03.959240Z",
+        "applied_revision": 55,
+        "reported_at": "2026-11-23T06:00:11.496380Z",
+        "observed_at": "2026-11-23T06:00:10.000000Z",
+        "output_on": 1,
+        "effective_mode": "ON",
+        "override_reason": "",
+        "last_error": null
+      },
+      {
+        "node_id": "NODE001",
+        "actuator": "buzzer",
+        "revision": 33,
+        "mode": "ON",
+        "expires_at": 1795413903,
+        "requested_at": "2026-11-23T06:00:03.974636Z",
+        "applied_revision": 33,
+        "reported_at": "2026-11-23T06:00:11.504725Z",
+        "observed_at": "2026-11-23T06:00:10.000000Z",
+        "output_on": 1,
+        "effective_mode": "ON",
+        "override_reason": "",
+        "last_error": null
+      },
+      {
+        "node_id": "NODE002",
+        "actuator": "fan",
+        "revision": 52,
+        "mode": "ON",
+        "expires_at": 1795413903,
+        "requested_at": "2026-11-23T06:00:03.987531Z",
+        "applied_revision": 52,
+        "reported_at": "2026-11-23T06:00:13.792813Z",
+        "observed_at": "2026-11-23T06:00:12.000000Z",
+        "output_on": 1,
+        "effective_mode": "ON",
+        "override_reason": "",
+        "last_error": null
+      },
+      {
+        "node_id": "NODE002",
+        "actuator": "buzzer",
+        "revision": 30,
+        "mode": "ON",
+        "expires_at": 1795413904,
+        "requested_at": "2026-11-23T06:00:04.000122Z",
+        "applied_revision": 30,
+        "reported_at": "2026-11-23T06:00:13.801172Z",
+        "observed_at": "2026-11-23T06:00:12.000000Z",
+        "output_on": 1,
+        "effective_mode": "ON",
+        "override_reason": "",
+        "last_error": null
+      }
+    ]
+  },
+  {
+    "mode": "OFF",
+    "reports": [
+      {
+        "node_id": "NODE001",
+        "actuator": "fan",
+        "revision": 56,
+        "mode": "OFF",
+        "expires_at": 1795413914,
+        "requested_at": "2026-11-23T06:00:14.522511Z",
+        "applied_revision": 56,
+        "reported_at": "2026-11-23T06:00:16.478871Z",
+        "observed_at": "2026-11-23T06:00:15.000000Z",
+        "output_on": 0,
+        "effective_mode": "OFF",
+        "override_reason": "",
+        "last_error": null
+      },
+      {
+        "node_id": "NODE001",
+        "actuator": "buzzer",
+        "revision": 34,
+        "mode": "OFF",
+        "expires_at": 1795413914,
+        "requested_at": "2026-11-23T06:00:14.534642Z",
+        "applied_revision": 34,
+        "reported_at": "2026-11-23T06:00:16.486361Z",
+        "observed_at": "2026-11-23T06:00:15.000000Z",
+        "output_on": 0,
+        "effective_mode": "OFF",
+        "override_reason": "",
+        "last_error": null
+      },
+      {
+        "node_id": "NODE002",
+        "actuator": "fan",
+        "revision": 53,
+        "mode": "OFF",
+        "expires_at": 1795413914,
+        "requested_at": "2026-11-23T06:00:14.573556Z",
+        "applied_revision": 53,
+        "reported_at": "2026-11-23T06:00:16.501085Z",
+        "observed_at": "2026-11-23T06:00:15.000000Z",
+        "output_on": 0,
+        "effective_mode": "OFF",
+        "override_reason": "",
+        "last_error": null
+      },
+      {
+        "node_id": "NODE002",
+        "actuator": "buzzer",
+        "revision": 31,
+        "mode": "OFF",
+        "expires_at": 1795413914,
+        "requested_at": "2026-11-23T06:00:14.583678Z",
+        "applied_revision": 31,
+        "reported_at": "2026-11-23T06:00:16.509428Z",
+        "observed_at": "2026-11-23T06:00:15.000000Z",
+        "output_on": 0,
+        "effective_mode": "OFF",
+        "override_reason": "",
+        "last_error": null
+      }
+    ]
+  },
+  {
+    "mode": "AUTO",
+    "reports": [
+      {
+        "node_id": "NODE001",
+        "actuator": "fan",
+        "revision": 57,
+        "mode": "AUTO",
+        "expires_at": 0,
+        "requested_at": "2026-11-23T06:00:17.409547Z",
+        "applied_revision": 57,
+        "reported_at": "2026-11-23T06:00:21.537216Z",
+        "observed_at": "2026-11-23T06:00:20.000000Z",
+        "output_on": 0,
+        "effective_mode": "AUTO",
+        "override_reason": "",
+        "last_error": null
+      },
+      {
+        "node_id": "NODE001",
+        "actuator": "buzzer",
+        "revision": 35,
+        "mode": "AUTO",
+        "expires_at": 0,
+        "requested_at": "2026-11-23T06:00:17.419296Z",
+        "applied_revision": 35,
+        "reported_at": "2026-11-23T06:00:21.544903Z",
+        "observed_at": "2026-11-23T06:00:20.000000Z",
+        "output_on": 0,
+        "effective_mode": "AUTO",
+        "override_reason": "",
+        "last_error": null
+      },
+      {
+        "node_id": "NODE002",
+        "actuator": "fan",
+        "revision": 54,
+        "mode": "AUTO",
+        "expires_at": 0,
+        "requested_at": "2026-11-23T06:00:17.428872Z",
+        "applied_revision": 54,
+        "reported_at": "2026-11-23T06:00:21.519111Z",
+        "observed_at": "2026-11-23T06:00:20.000000Z",
+        "output_on": 0,
+        "effective_mode": "AUTO",
+        "override_reason": "",
+        "last_error": null
+      },
+      {
+        "node_id": "NODE002",
+        "actuator": "buzzer",
+        "revision": 32,
+        "mode": "AUTO",
+        "expires_at": 0,
+        "requested_at": "2026-11-23T06:00:17.439220Z",
+        "applied_revision": 32,
+        "reported_at": "2026-11-23T06:00:21.528290Z",
+        "observed_at": "2026-11-23T06:00:20.000000Z",
+        "output_on": 0,
+        "effective_mode": "AUTO",
+        "override_reason": "",
+        "last_error": null
+      }
+    ]
+  }
+]

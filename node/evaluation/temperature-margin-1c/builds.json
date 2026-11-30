@@ -1,0 +1,32 @@
+{
+  "date": "2026-11-20",
+  "margin_c": 1,
+  "recovery_ms": 10000,
+  "builds": [
+    {
+      "node": "NODE001",
+      "application": "node\\evaluation\\temperature-margin-1c\\node001-app.bin",
+      "sha256": "809f17592e2538544e8f919bd9c18e3ce6b5443f8f90acacd52fadee6b005767",
+      "bytes": 1210272,
+      "build_properties": "build.extra_flags=-DCEMS_NODE_NUMBER=1",
+      "uploaded": true,
+      "uploaded_at": "2026-11-20T14:05:17.890470+00:00",
+      "port": "COM5",
+      "mac": "1c:c3:ab:c2:7d:d8",
+      "verification": "esptool written-data hash verified; NODE001 serial identity, healthy temperature sensor, LittleFS available and fresh dashboard telemetry/configuration observed"
+    },
+    {
+      "node": "NODE002",
+      "application": "node\\evaluation\\temperature-margin-1c\\node002-app.bin",
+      "sha256": "6508125c47aadfd9e547a06cd2ef4d8466fe994a628049db65277c22f6312980",
+      "bytes": 1210272,
+      "build_properties": "build.extra_flags=-DCEMS_NODE_NUMBER=2",
+      "uploaded": true,
+      "uploaded_at": "2026-11-20T13:56:01.452918+00:00",
+      "port": "COM5",
+      "mac": "b0:cb:d8:c9:cd:14",
+      "verification": "esptool written-data hash verified; correct NODE002 serial identity and fresh dashboard telemetry/configuration observed"
+    }
+  ],
+  "upload_status": "Both NODE001 and NODE002 uploaded and verified on COM5, one board at a time."
+}

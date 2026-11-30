@@ -1,0 +1,116 @@
+{
+  "ramp": {
+    "raw": {
+      "messages": 120,
+      "payload_bytes": 10415,
+      "mqtt_frame_bytes": 15095,
+      "payload_B_min": 1041.5,
+      "mqtt_frame_B_min": 1509.5,
+      "slope_C_hour": 2.0000238905479555,
+      "correct_classification": true,
+      "slope_absolute_error": 2.3890547955485175e-05,
+      "complete": true,
+      "device_socket_bytes": 15131,
+      "device_socket_B_min": 1513.1,
+      "failed_writes": 0,
+      "publish_counts_and_payload_match_device": true
+    },
+    "agg60": {
+      "messages": 10,
+      "payload_bytes": 1723,
+      "mqtt_frame_bytes": 2143,
+      "payload_B_min": 172.3,
+      "mqtt_frame_B_min": 214.3,
+      "slope_C_hour": 1.9996363636363645,
+      "correct_classification": true,
+      "slope_absolute_error": 0.0003636363636354556,
+      "complete": true,
+      "device_socket_bytes": 2223,
+      "device_socket_B_min": 222.3,
+      "failed_writes": 0,
+      "publish_counts_and_payload_match_device": true
+    },
+    "agg300": {
+      "messages": 2,
+      "payload_bytes": 343,
+      "mqtt_frame_bytes": 429,
+      "payload_B_min": 34.3,
+      "mqtt_frame_B_min": 42.9,
+      "slope_C_hour": 2.0039999999999765,
+      "correct_classification": true,
+      "slope_absolute_error": 0.003999999999976467,
+      "complete": true,
+      "device_socket_bytes": 524,
+      "device_socket_B_min": 52.4,
+      "failed_writes": 0,
+      "publish_counts_and_payload_match_device": true
+    },
+    "capture_metadata": {
+      "first_received_unix": 1795132227.8356915,
+      "last_received_unix": 1795132827.872532,
+      "receive_span_s": 600.0368404388428,
+      "actual_device_duration_ms": 600000,
+      "valid_timing": true,
+      "synthetic_temperature_input": true,
+      "physical_sensor_ramp": false,
+      "complete_IP_or_WiFi_capture": false
+    }
+  },
+  "flat": {
+    "raw": {
+      "messages": 120,
+      "payload_bytes": 10415,
+      "mqtt_frame_bytes": 15095,
+      "payload_B_min": 1041.5,
+      "mqtt_frame_B_min": 1509.5,
+      "slope_C_hour": 0.0,
+      "correct_classification": true,
+      "slope_absolute_error": 0.0,
+      "complete": true,
+      "device_socket_bytes": 15131,
+      "device_socket_B_min": 1513.1,
+      "failed_writes": 0,
+      "publish_counts_and_payload_match_device": true
+    },
+    "agg60": {
+      "messages": 10,
+      "payload_bytes": 1723,
+      "mqtt_frame_bytes": 2143,
+      "payload_B_min": 172.3,
+      "mqtt_frame_B_min": 214.3,
+      "slope_C_hour": 0.0,
+      "correct_classification": true,
+      "slope_absolute_error": 0.0,
+      "complete": true,
+      "device_socket_bytes": 2223,
+      "device_socket_B_min": 222.3,
+      "failed_writes": 0,
+      "publish_counts_and_payload_match_device": true
+    },
+    "agg300": {
+      "messages": 2,
+      "payload_bytes": 343,
+      "mqtt_frame_bytes": 429,
+      "payload_B_min": 34.3,
+      "mqtt_frame_B_min": 42.9,
+      "slope_C_hour": 0.0,
+      "correct_classification": true,
+      "slope_absolute_error": 0.0,
+      "complete": true,
+      "device_socket_bytes": 524,
+      "device_socket_B_min": 52.4,
+      "failed_writes": 0,
+      "publish_counts_and_payload_match_device": true
+    },
+    "capture_metadata": {
+      "first_received_unix": 1795132834.9304304,
+      "last_received_unix": 1795133434.9681695,
+      "receive_span_s": 600.0377390384674,
+      "actual_device_duration_ms": 600000,
+      "valid_timing": true,
+      "synthetic_temperature_input": true,
+      "physical_sensor_ramp": false,
+      "complete_IP_or_WiFi_capture": false
+    }
+  }
+}

@@ -1,0 +1,188 @@
+1795413335: New connection from 127.0.0.1:50388 on port 1883.
+1795413335: New client connected from 127.0.0.1:50388 as cems-ingestion (p4, c0, k60).
+1795413528: New connection from 192.168.137.105:54216 on port 1883.
+1795413528: New client connected from 192.168.137.105:54216 as NODE002 (p4, c1, k30).
+1795413530: New connection from 192.168.137.68:59516 on port 1883.
+1795413530: New client connected from 192.168.137.68:59516 as NODE001 (p4, c1, k30).
+1795413726: Client NODE001 [192.168.137.68:59516] disconnected: connection closed by client.
+1795413728: New connection from 192.168.137.68:59517 on port 1883.
+1795413728: New client connected from 192.168.137.68:59517 as NODE001 (p4, c1, k30).
+1795413759: New connection from 192.168.137.68:63226 on port 1883.
+1795413759: Client NODE001 [192.168.137.68:59517] disconnected: session taken over.
+1795413759: New client connected from 192.168.137.68:63226 as NODE001 (p4, c1, k30).
+1795413764: New connection from 192.168.137.105:60647 on port 1883.
+1795413764: Client NODE002 [192.168.137.105:54216] disconnected: session taken over.
+1795413764: New client connected from 192.168.137.105:60647 as NODE002 (p4, c1, k30).
+1795413795: New connection from 192.168.137.105:51511 on port 1883.
+1795413795: Client NODE002 [192.168.137.105:60647] disconnected: session taken over.
+1795413795: New client connected from 192.168.137.105:51511 as NODE002 (p4, c1, k30).
+1795413807: New connection from 192.168.137.68:49603 on port 1883.
+1795413807: Client NODE001 [192.168.137.68:63226] disconnected: session taken over.
+1795413807: New client connected from 192.168.137.68:49603 as NODE001 (p4, c1, k30).
+1795414041: Client NODE001 [192.168.137.68:49603] disconnected: connection closed by client.
+1795414117: Client NODE002 [192.168.137.105:51511] disconnected: connection closed by client.
+1795415725: Client cems-ingestion [127.0.0.1:50388] disconnected: exceeded timeout.
+1795415730: New connection from 127.0.0.1:53924 on port 1883.
+1795415730: Client cems-ingestion [127.0.0.1:50388] disconnected: session taken over.
+1795415730: New client connected from 127.0.0.1:53924 as cems-ingestion (p4, c0, k60).
+1795416166: New connection from 127.0.0.1:53504 on port 1883.
+1795416166: New client connected from 127.0.0.1:53504 as auto-E0896461-75CA-9561-18DD-D63F4FDBE882 (p4, c1, k60).
+1795416201: New connection from 127.0.0.1:55881 on port 1883.
+1795416201: New client connected from 127.0.0.1:55881 as auto-4FDB72AF-F5DF-91C4-8E8F-F8C6E8CCDAD4 (p4, c1, k60).
+1795416236: New connection from 192.168.137.129:63612 on port 1883.
+1795416236: New client connected from 192.168.137.129:63612 as NODE001 (p4, c1, k30).
+1795417377: Client NODE001 [192.168.137.129:63612] disconnected: connection closed by client.
+1795420832: New connection from 192.168.137.90:60922 on port 1883.
+1795420832: New client connected from 192.168.137.90:60922 as NODE001 (p4, c1, k30).
+1795420846: New connection from 192.168.137.161:60595 on port 1883.
+1795420846: New client connected from 192.168.137.161:60595 as NODE002 (p4, c1, k30).
+1795420987: New connection from 192.168.137.90:58586 on port 1883.
+1795420987: Client NODE001 [192.168.137.90:60922] disconnected: session taken over.
+1795420987: New client connected from 192.168.137.90:58586 as NODE001 (p4, c1, k30).
+1795421221: Client NODE001 [192.168.137.90:58586] disconnected: connection closed by client.
+1795421221: New connection from 192.168.137.90:53485 on port 1883.
+1795421221: New client connected from 192.168.137.90:53485 as NODE001 (p4, c1, k30).
+1795421422: New connection from 192.168.137.90:57814 on port 1883.
+1795421422: Client NODE001 [192.168.137.90:53485] disconnected: session taken over.
+1795421422: New client connected from 192.168.137.90:57814 as NODE001 (p4, c1, k30).
+1795421435: New connection from 192.168.137.161:63357 on port 1883.
+1795421435: Client NODE002 [192.168.137.161:60595] disconnected: session taken over.
+1795421435: New client connected from 192.168.137.161:63357 as NODE002 (p4, c1, k30).
+1795421449: New connection from 192.168.137.90:63176 on port 1883.
+1795421449: Client NODE001 [192.168.137.90:57814] disconnected: session taken over.
+1795421449: New client connected from 192.168.137.90:63176 as NODE001 (p4, c1, k30).
+1795421648: Client NODE001 [192.168.137.90:63176] disconnected: connection closed by client.
+1795421762: New connection from 192.168.137.90:55455 on port 1883.
+1795421762: New client connected from 192.168.137.90:55455 as NODE001 (p4, c1, k30).
+1795422799: Client auto-4FDB72AF-F5DF-91C4-8E8F-F8C6E8CCDAD4 [127.0.0.1:55881] disconnected: exceeded timeout.
+1795422799: Client NODE001 [192.168.137.90:55455] disconnected: exceeded timeout.
+1795422799: Client NODE002 [192.168.137.161:63357] disconnected: exceeded timeout.
+1795422799: Client auto-E0896461-75CA-9561-18DD-D63F4FDBE882 [127.0.0.1:53504] disconnected: exceeded timeout.
+1795422799: Client cems-ingestion [127.0.0.1:53924] disconnected: exceeded timeout.
+1795422800: New connection from 127.0.0.1:56095 on port 1883.
+1795422800: New client connected from 127.0.0.1:56095 as auto-8A9CAD95-B5D9-41DD-2938-C07175CD6BD2 (p4, c1, k60).
+1795422800: New connection from 127.0.0.1:56096 on port 1883.
+1795422800: New client connected from 127.0.0.1:56096 as auto-750E3E18-489E-1BD0-53A6-824420D3141C (p4, c1, k60).
+1795422804: New connection from 127.0.0.1:49708 on port 1883.
+1795422804: Client cems-ingestion [127.0.0.1:53924] disconnected: session taken over.
+1795422804: New client connected from 127.0.0.1:49708 as cems-ingestion (p4, c0, k60).
+1795435275: Client auto-8A9CAD95-B5D9-41DD-2938-C07175CD6BD2 [127.0.0.1:56095] disconnected: exceeded timeout.
+1795435275: Client auto-750E3E18-489E-1BD0-53A6-824420D3141C [127.0.0.1:56096] disconnected: exceeded timeout.
+1795435275: Client cems-ingestion [127.0.0.1:49708] disconnected: exceeded timeout.
+1795435276: New connection from 127.0.0.1:62271 on port 1883.
+1795435276: New connection from 127.0.0.1:62270 on port 1883.
+1795435276: New client connected from 127.0.0.1:62271 as auto-5D83E440-2EAC-0FD3-71E4-C27F1BB9AA1B (p4, c1, k60).
+1795435276: New client connected from 127.0.0.1:62270 as auto-D1C1CB78-96A2-E35D-B0ED-5BE413EFF2EA (p4, c1, k60).
+1795435281: New connection from 127.0.0.1:62368 on port 1883.
+1795435281: Client cems-ingestion [127.0.0.1:49708] disconnected: session taken over.
+1795435281: New client connected from 127.0.0.1:62368 as cems-ingestion (p4, c0, k60).
+1795435643: Client auto-5D83E440-2EAC-0FD3-71E4-C27F1BB9AA1B [127.0.0.1:62271] disconnected: exceeded timeout.
+1795435643: Client auto-D1C1CB78-96A2-E35D-B0ED-5BE413EFF2EA [127.0.0.1:62270] disconnected: exceeded timeout.
+1795435644: New connection from 127.0.0.1:61395 on port 1883.
+1795435644: New connection from 127.0.0.1:61394 on port 1883.
+1795435644: New client connected from 127.0.0.1:61395 as auto-C52CE3CD-329D-E9A4-60E3-6A8F521BF705 (p4, c1, k60).
+1795435644: New client connected from 127.0.0.1:61394 as auto-FE00694C-C0F6-6100-6025-65EFD1CA2DD0 (p4, c1, k60).
+1795445470: Client auto-C52CE3CD-329D-E9A4-60E3-6A8F521BF705 [127.0.0.1:61395] disconnected: exceeded timeout.
+1795445470: Client auto-FE00694C-C0F6-6100-6025-65EFD1CA2DD0 [127.0.0.1:61394] disconnected: exceeded timeout.
+1795445470: Client cems-ingestion [127.0.0.1:62368] disconnected: exceeded timeout.
+1795445471: New connection from 127.0.0.1:56527 on port 1883.
+1795445471: New connection from 127.0.0.1:56528 on port 1883.
+1795445471: New client connected from 127.0.0.1:56527 as auto-E5710D4A-709A-F7C3-892E-A736404C841F (p4, c1, k60).
+1795445471: New client connected from 127.0.0.1:56528 as auto-5F38677F-BD7C-8340-0455-2A5DA1BD641B (p4, c1, k60).
+1795445475: New connection from 127.0.0.1:59894 on port 1883.
+1795445475: Client cems-ingestion [127.0.0.1:62368] disconnected: session taken over.
+1795445475: New client connected from 127.0.0.1:59894 as cems-ingestion (p4, c0, k60).
+1795449593: Client auto-E5710D4A-709A-F7C3-892E-A736404C841F [127.0.0.1:56527] disconnected: exceeded timeout.
+1795449593: Client auto-5F38677F-BD7C-8340-0455-2A5DA1BD641B [127.0.0.1:56528] disconnected: exceeded timeout.
+1795449593: Client cems-ingestion [127.0.0.1:59894] disconnected: exceeded timeout.
+1795449594: New connection from 127.0.0.1:55931 on port 1883.
+1795449594: New connection from 127.0.0.1:55932 on port 1883.
+1795449594: New client connected from 127.0.0.1:55931 as auto-943616B7-922D-8B93-E80F-A89F6F27E59F (p4, c1, k60).
+1795449594: New client connected from 127.0.0.1:55932 as auto-CD334150-2D44-18C9-8734-1147E20FC0C2 (p4, c1, k60).
+1795449598: New connection from 127.0.0.1:64083 on port 1883.
+1795449598: Client cems-ingestion [127.0.0.1:59894] disconnected: session taken over.
+1795449598: New client connected from 127.0.0.1:64083 as cems-ingestion (p4, c0, k60).
+1795451675: Client auto-CD334150-2D44-18C9-8734-1147E20FC0C2 [127.0.0.1:55932] disconnected: exceeded timeout.
+1795451675: Client auto-943616B7-922D-8B93-E80F-A89F6F27E59F [127.0.0.1:55931] disconnected: exceeded timeout.
+1795451675: Client cems-ingestion [127.0.0.1:64083] disconnected: exceeded timeout.
+1795451676: New connection from 127.0.0.1:58243 on port 1883.
+1795451676: New connection from 127.0.0.1:58242 on port 1883.
+1795451676: New client connected from 127.0.0.1:58243 as auto-E0EB83C4-D00F-CFDE-C7D1-AAE6E59B80EA (p4, c1, k60).
+1795451676: New client connected from 127.0.0.1:58242 as auto-DE770134-4AAF-BA81-5E6E-D70131BEE0D8 (p4, c1, k60).
+1795451680: New connection from 127.0.0.1:61832 on port 1883.
+1795451680: Client cems-ingestion [127.0.0.1:64083] disconnected: session taken over.
+1795451680: New client connected from 127.0.0.1:61832 as cems-ingestion (p4, c0, k60).
+1795453926: Client auto-DE770134-4AAF-BA81-5E6E-D70131BEE0D8 [127.0.0.1:58242] disconnected: exceeded timeout.
+1795453926: Client auto-E0EB83C4-D00F-CFDE-C7D1-AAE6E59B80EA [127.0.0.1:58243] disconnected: exceeded timeout.
+1795453926: Client cems-ingestion [127.0.0.1:61832] disconnected: exceeded timeout.
+1795453927: New connection from 127.0.0.1:54766 on port 1883.
+1795453927: New connection from 127.0.0.1:54765 on port 1883.
+1795453927: New client connected from 127.0.0.1:54766 as auto-0701492A-4DE2-A71A-A0D9-087A98E5D9EA (p4, c1, k60).
+1795453927: New client connected from 127.0.0.1:54765 as auto-070928EF-C587-A9DA-4345-E96FAD10B944 (p4, c1, k60).
+1795454336: Client auto-0701492A-4DE2-A71A-A0D9-087A98E5D9EA [127.0.0.1:54766] disconnected: exceeded timeout.
+1795454336: Client auto-070928EF-C587-A9DA-4345-E96FAD10B944 [127.0.0.1:54765] disconnected: exceeded timeout.
+1795454336: New connection from 127.0.0.1:50199 on port 1883.
+1795454336: Client cems-ingestion [127.0.0.1:61832] disconnected: session taken over.
+1795454336: New client connected from 127.0.0.1:50199 as cems-ingestion (p4, c0, k60).
+1795454337: New connection from 127.0.0.1:50203 on port 1883.
+1795454337: New connection from 127.0.0.1:50204 on port 1883.
+1795454337: New client connected from 127.0.0.1:50203 as auto-D70F1A96-10EE-E18C-71BB-D1C0541498B7 (p4, c1, k60).
+1795454337: New client connected from 127.0.0.1:50204 as auto-7A2BCA09-87B2-EC27-B391-572A784C61FE (p4, c1, k60).
+1795454635: Client auto-7A2BCA09-87B2-EC27-B391-572A784C61FE [127.0.0.1:50204] disconnected: exceeded timeout.
+1795454635: Client auto-D70F1A96-10EE-E18C-71BB-D1C0541498B7 [127.0.0.1:50203] disconnected: exceeded timeout.
+1795454635: Client cems-ingestion [127.0.0.1:50199] disconnected: exceeded timeout.
+1795454636: New connection from 127.0.0.1:58277 on port 1883.
+1795454636: New connection from 127.0.0.1:58278 on port 1883.
+1795454636: New client connected from 127.0.0.1:58277 as auto-6573A2F9-F364-20A0-07A5-FEDA68C40496 (p4, c1, k60).
+1795454636: New client connected from 127.0.0.1:58278 as auto-D333E065-304A-EF6C-7DEF-259B3BCE94CD (p4, c1, k60).
+1795454641: New connection from 127.0.0.1:61405 on port 1883.
+1795454641: Client cems-ingestion [127.0.0.1:50199] disconnected: session taken over.
+1795454641: New client connected from 127.0.0.1:61405 as cems-ingestion (p4, c0, k60).
+1795455100: Client auto-D333E065-304A-EF6C-7DEF-259B3BCE94CD [127.0.0.1:58278] disconnected: exceeded timeout.
+1795455100: Client auto-6573A2F9-F364-20A0-07A5-FEDA68C40496 [127.0.0.1:58277] disconnected: exceeded timeout.
+1795455100: Client cems-ingestion [127.0.0.1:61405] disconnected: exceeded timeout.
+1795455101: New connection from 127.0.0.1:61228 on port 1883.
+1795455101: New connection from 127.0.0.1:61229 on port 1883.
+1795455101: New client connected from 127.0.0.1:61228 as auto-ED11F997-03B5-4C53-DA26-FC0533BC9C71 (p4, c1, k60).
+1795455101: New client connected from 127.0.0.1:61229 as auto-D6BFD730-1CE7-55B2-C3A5-4D92056870D9 (p4, c1, k60).
+1795456676: Client auto-ED11F997-03B5-4C53-DA26-FC0533BC9C71 [127.0.0.1:61228] disconnected: exceeded timeout.
+1795456676: Client auto-D6BFD730-1CE7-55B2-C3A5-4D92056870D9 [127.0.0.1:61229] disconnected: exceeded timeout.
+1795456677: New connection from 127.0.0.1:57156 on port 1883.
+1795456677: Client cems-ingestion [127.0.0.1:61405] disconnected: session taken over.
+1795456677: New client connected from 127.0.0.1:57156 as cems-ingestion (p4, c0, k60).
+1795456677: New connection from 127.0.0.1:52333 on port 1883.
+1795456677: New connection from 127.0.0.1:52334 on port 1883.
+1795456677: New client connected from 127.0.0.1:52333 as auto-E3EE6D9D-5122-88D6-19A2-7C1E6DE90686 (p4, c1, k60).
+1795456677: New client connected from 127.0.0.1:52334 as auto-00DE9522-2AB0-27C8-AE21-AFDE4B467DE6 (p4, c1, k60).
+1795478980: Client auto-00DE9522-2AB0-27C8-AE21-AFDE4B467DE6 [127.0.0.1:52334] disconnected: exceeded timeout.
+1795478980: Client auto-E3EE6D9D-5122-88D6-19A2-7C1E6DE90686 [127.0.0.1:52333] disconnected: exceeded timeout.
+1795478980: Client cems-ingestion [127.0.0.1:57156] disconnected: exceeded timeout.
+1795478981: New connection from 127.0.0.1:65216 on port 1883.
+1795478981: New connection from 127.0.0.1:65217 on port 1883.
+1795478981: New client connected from 127.0.0.1:65216 as auto-0954C439-4894-619A-DF91-118DBB7B94F6 (p4, c1, k60).
+1795478981: New client connected from 127.0.0.1:65217 as auto-B3D65D3E-3D10-D18F-FA4E-C34DA11CAB97 (p4, c1, k60).
+1795478985: New connection from 127.0.0.1:55749 on port 1883.
+1795478985: Client cems-ingestion [127.0.0.1:57156] disconnected: session taken over.
+1795478985: New client connected from 127.0.0.1:55749 as cems-ingestion (p4, c0, k60).
+1795482093: Client auto-B3D65D3E-3D10-D18F-FA4E-C34DA11CAB97 [127.0.0.1:65217] disconnected: exceeded timeout.
+1795482093: Client auto-0954C439-4894-619A-DF91-118DBB7B94F6 [127.0.0.1:65216] disconnected: exceeded timeout.
+1795482093: Client cems-ingestion [127.0.0.1:55749] disconnected: exceeded timeout.
+1795482094: New connection from 127.0.0.1:50268 on port 1883.
+1795482094: New connection from 127.0.0.1:50269 on port 1883.
+1795482094: New client connected from 127.0.0.1:50268 as auto-305815AF-CCDD-3DCD-B8C9-3C5DCBDF51F5 (p4, c1, k60).
+1795482094: New client connected from 127.0.0.1:50269 as auto-C6A95857-3F1F-DA3C-B189-7E8DD635A396 (p4, c1, k60).
+1795483773: Client auto-305815AF-CCDD-3DCD-B8C9-3C5DCBDF51F5 [127.0.0.1:50268] disconnected: exceeded timeout.
+1795483773: Client auto-C6A95857-3F1F-DA3C-B189-7E8DD635A396 [127.0.0.1:50269] disconnected: exceeded timeout.
+1795483774: New connection from 127.0.0.1:59883 on port 1883.
+1795483774: New connection from 127.0.0.1:59884 on port 1883.
+1795483774: New client connected from 127.0.0.1:59883 as auto-70F7A135-A993-3C91-030E-0029505C4C46 (p4, c1, k60).
+1795483774: New client connected from 127.0.0.1:59884 as auto-9C2A1278-2A0C-A95F-EECF-0439CDE7C4C0 (p4, c1, k60).
+1795483777: New connection from 127.0.0.1:62268 on port 1883.
+1795483777: Client cems-ingestion [127.0.0.1:55749] disconnected: session taken over.
+1795483777: New client connected from 127.0.0.1:62268 as cems-ingestion (p4, c0, k60).
+1795489502: Client auto-70F7A135-A993-3C91-030E-0029505C4C46 [127.0.0.1:59883] disconnected: exceeded timeout.
+1795489502: Client auto-9C2A1278-2A0C-A95F-EECF-0439CDE7C4C0 [127.0.0.1:59884] disconnected: exceeded timeout.
+1795489502: Client cems-ingestion [127.0.0.1:62268] disconnected: exceeded timeout.
+1795489503: New connection from 127.0.0.1:61199 on port 1883.
+1795489503: New client connected from 127.0.0.1:61199 as auto-CD0AA2F3-1304-181F-A5CD-0F175120ED57 (p4, c1, k60).
+1795489503: 

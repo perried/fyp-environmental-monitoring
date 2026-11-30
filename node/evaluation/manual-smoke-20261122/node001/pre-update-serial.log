@@ -1,0 +1,33 @@
+----------------------------------
+Node: NODE001  Uptime: 327639 ms
+Temperature: 26.1 C  Cooling: OFF
+Humidity: 67.5 %RH
+Power: LOST
+Buzzer: OFF
+Temp fault: 0
+Status: BLACKOUT
+MQ1 | Raw: 12.6 | Rs: 81.34 kOhm | Rs/Ro: 13.24 | Health: HEALTHY | Gas: NO
+Gas status: NORMAL
+Objective2: generated=2 stored=2 acked=0 rejected=0 queue=2 available=1
+MQTT: Wi-Fi=DOWN UTC=WAITING broker=DOWN acknowledged=0
+Wi-Fi: connecting...
+----------------------------------
+Node: NODE001  Uptime: 330145 ms
+Temperature: 26.1 C  Cooling: OFF
+Humidity: 67.6 %RH
+Power: LOST
+Buzzer: OFF
+Temp fault: 0
+Status: BLACKOUT
+MQ1 | Raw: 12.8 | Rs: 80.05 kOhm | Rs/Ro: 13.03 | Health: HEALTHY | Gas: NO
+Gas status: NORMAL
+----------------------------------
+Node: NODE001  Uptime: 332639 ms
+Temperature: 26.1 C  Cooling: OFF
+Humidity: 67.6 %RH
+Power: LOST
+Buzzer: OFF
+Temp fault: 0
+Status: BLACKOUT
+MQ1 | Raw: 12.1 | Rs: 84.75 kOhm | Rs/Ro: 13.79 | Health: HEALTHY | Gas: NO
+Gas status: NORMAL

@@ -1,0 +1,11 @@
+{
+  "application_restored": true,
+  "verified_partition_bytes": 1310720,
+  "production_image_matches_pretest_backup": true,
+  "filesystem_never_flashed": true,
+  "nvs_restored_from_backup": true,
+  "full_flash_byte_identical": true,
+  "restored_sha256": "0e32a6cc409530b4d3932a0bd816171585ab15ff4e2299e7ec65a194a7b26d21",
+  "finished_unix": 1795134312.9615421,
+  "restoration_helper": "restore_objective3_single_session.py"
+}

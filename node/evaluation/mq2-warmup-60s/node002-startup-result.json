@@ -1,0 +1,17 @@
+{
+  "node": "NODE002",
+  "warmup_ms": 60000,
+  "test_type": "ESP32 warm restart; user confirmed MQ-2 stayed powered throughout uploads",
+  "cold_start_verified": false,
+  "ready_between_serial_uptime_ms": [
+    60203,
+    62697
+  ],
+  "buzzer_on_reports": 0,
+  "new_smoke_transitions": 0,
+  "warmup_reports": 24,
+  "smoke_resumed_after_ready": true,
+  "new_dashboard_smoke_alerts": [],
+  "app_sha256": "5eeb94d5af1cbb5cfb1fb61cc0e246748985272185464034b10289215eec1796",
+  "physical_smoke_test": "Existing detection/clearance physically verified with previous 300000 ms build; only duration changed for this trial."
+}

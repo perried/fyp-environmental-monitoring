@@ -1,0 +1,7 @@
+{
+  "restored_at": "2026-11-19T23:13:45.3721098+00:00",
+  "broker_pid": 16424,
+  "production_application": "node/build-clock-sync/EnvironmentalMonitor.ino.bin",
+  "simulation_enabled": false,
+  "backend_pid": 31696
+}

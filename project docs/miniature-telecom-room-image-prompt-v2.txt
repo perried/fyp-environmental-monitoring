@@ -1,0 +1,4 @@
+Tool: built-in image_gen (edit)
+Replaces the earlier concept: solid walls, no doors or viewing windows, lift-off roof access only.
+
+undefined

@@ -1,0 +1,74 @@
+{
+  "nodes": [
+    {
+      "node_id": "NODE002",
+      "age_seconds": 3.58,
+      "live": true
+    },
+    {
+      "node_id": "NODE001",
+      "age_seconds": 1.03,
+      "live": true
+    }
+  ],
+  "firmware": [
+    {
+      "node_id": "NODE001",
+      "full_flash_verified": true
+    },
+    {
+      "node_id": "NODE002",
+      "full_flash_verified": true
+    }
+  ],
+  "settings": [
+    {
+      "site_id": "SITE001",
+      "temperature": 28.5,
+      "humidity_low": 40.0,
+      "humidity_high": 55.0,
+      "updated_at": "2026-11-20T13:07:51.100389Z"
+    },
+    {
+      "site_id": "SITE002",
+      "temperature": 28.5,
+      "humidity_low": 40.0,
+      "humidity_high": 55.0,
+      "updated_at": "2026-11-20T13:29:05.974096Z"
+    }
+  ],
+  "temperature_state": [
+    {
+      "message_id": "NODE002-82772d951ea6ce1010f40e44d8fbe3f8-501",
+      "node_id": "NODE002",
+      "event_time": "2026-11-22T12:11:51.538894Z",
+      "raw_c": 28.2,
+      "filtered_c": 28.2,
+      "status": "NORMAL",
+      "active": 0,
+      "fan_on": 0,
+      "severity": "NONE",
+      "last_alarm_epoch": 0
+    },
+    {
+      "message_id": "NODE001-8fc401c41f53567b388910c415c8c9f5-167",
+      "node_id": "NODE001",
+      "event_time": "2026-11-22T12:11:55.116938Z",
+      "raw_c": 27.9,
+      "filtered_c": 27.9,
+      "status": "NORMAL",
+      "active": 0,
+      "fan_on": 0,
+      "severity": "NONE",
+      "last_alarm_epoch": 0
+    }
+  ],
+  "tests": {
+    "backend": 72,
+    "frontend": 41,
+    "temperature": 12,
+    "replay": 1,
+    "queue_scenario_groups": 19,
+    "short_write_cut_points": 1790
+  }
+}

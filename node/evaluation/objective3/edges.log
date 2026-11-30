@@ -1,0 +1,1 @@
+PASS: finite-input exclusion, partial/empty windows, independent min/max/mean, rollover, serializer bounds and MQTT variable-length boundary

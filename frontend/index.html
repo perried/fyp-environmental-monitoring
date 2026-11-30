@@ -1,0 +1,107 @@
+﻿<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Environmental Overview · EMS</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="dashboard.css?v=20261120-no-devices">
+  <script src="app.js?v=20261120-no-devices" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to main content</a>
+  <button id="sidebar-backdrop" class="sidebar-backdrop" aria-label="Close sidebar" tabindex="-1" hidden></button>
+  <aside class="sidebar" id="sidebar" aria-label="Sidebar navigation">
+    <button id="sidebar-close" class="sidebar-close" aria-label="Close sidebar"><span class="material-symbols-outlined" aria-hidden="true">close</span></button>
+    <nav aria-label="Main navigation">
+      <a href="#dashboard" data-page="dashboard" class="selected" aria-current="page" aria-label="Dashboard"><span class="material-symbols-outlined" aria-hidden="true">space_dashboard</span><span>Dashboard</span></a>
+      <a href="#alerts" data-page="alerts" aria-label="Alerts"><span class="material-symbols-outlined" aria-hidden="true">warning</span><span>Alerts</span><b id="nav-count">—</b></a>
+      <a href="#sites" data-page="sites" aria-label="Remote Sites"><span class="material-symbols-outlined" aria-hidden="true">cell_tower</span><span>Remote Sites</span></a>
+      <a href="#trends" data-page="trends" aria-label="Trends"><span class="material-symbols-outlined" aria-hidden="true">monitoring</span><span>Trends</span></a>
+      <a href="#evaluation" data-page="evaluation" class="connected-nav"><span class="material-symbols-outlined" aria-hidden="true">science</span><span>Evaluation</span></a>
+    </nav>
+    <div class="operator"><span class="material-symbols-outlined" aria-hidden="true">account_circle</span><span>System Operator<small>NOC Level 2</small></span></div>
+  </aside>
+  <main id="main" tabindex="-1">
+    <header class="page-header">
+      <div class="header-title"><button id="sidebar-toggle" class="sidebar-toggle" type="button" aria-controls="sidebar" aria-expanded="true" aria-label="Close sidebar" title="Close sidebar"><span id="sidebar-toggle-icon" class="material-symbols-outlined" aria-hidden="true">menu_open</span></button><h1>Environmental Monitoring System</h1></div>
+      <div class="header-actions"><span class="badge">Sample data</span><label class="sr-only" for="scenario">Demo dataset</label><select id="scenario"><option value="fleet">240 sites · attention needed</option><option value="normal">240 sites · all normal</option><option value="outage">240 sites · link outage</option><option value="demo">2 sites · demonstration</option></select></div>
+    </header>
+    <div id="overview-page" class="overview-page">
+    <section class="overview-bar" aria-label="Fleet condition summary"><div id="summary" class="summary" aria-live="polite"></div><span class="snapshot">Snapshot 10:30 CAT</span></section>
+    <section id="parameters" class="parameter-grid" aria-label="Environmental conditions across the fleet"></section>
+    <div class="overview-content">
+      <section class="panel alerts" id="priority-alerts" aria-labelledby="alerts-title">
+        <div class="panel-header"><div><h2 id="alerts-title">Priority alerts <span id="alert-count" class="count"></span></h2><p id="alert-subtitle">Highest severity first · across all sites</p></div><span class="material-symbols-outlined" aria-hidden="true">notifications_active</span></div>
+        <div id="severity-summary" class="severity-summary"></div>
+        <div id="alert-list" class="alert-list" aria-live="polite"></div>
+        <div class="panel-footer"><span id="alert-coverage"></span><button id="all-alerts">Review alerts</button></div>
+      </section>
+      <div class="context-column">
+        <section class="panel focus-panel" id="focus" tabindex="-1" aria-labelledby="focus-heading"><div class="panel-header"><div><p class="eyebrow">ROOM IN FOCUS</p><h2 id="focus-heading"></h2></div><span id="focus-status" class="status"></span></div><div id="focus-metrics" class="metrics"></div><p id="focus-note" class="focus-note"></p><div id="focus-freshness" class="focus-freshness"></div></section>
+        <section class="panel focus-panel" id="focus-secondary" tabindex="-1" aria-labelledby="focus-secondary-heading"><div class="panel-header"><div><p class="eyebrow">ROOM IN FOCUS</p><h2 id="focus-secondary-heading"></h2></div><span id="focus-secondary-status" class="status"></span></div><div id="focus-secondary-metrics" class="metrics"></div><p id="focus-secondary-note" class="focus-note"></p><div id="focus-secondary-freshness" class="focus-freshness"></div></section>
+      </div>
+    </div>
+    </div>
+    <section id="alerts-page" class="workspace-page" hidden aria-label="Alerts">
+      <div class="workspace-intro"><div><p class="eyebrow">OPERATIONS / ALERTS</p><h2>Know what needs attention.</h2><p>Investigate environmental hazards and reporting gaps across your sites.</p></div><span class="snapshot">Snapshot 10:30 CAT</span></div>
+      <div id="queue-stats" class="parameter-grid"></div>
+      <section class="panel"><div class="panel-header"><div><h2>Active alert queue</h2><p>Highest severity first · acknowledgment keeps the condition active</p></div></div>
+        <form id="alert-filters" class="filters" role="search" aria-label="Filter alerts">
+          <label class="search-field">Search alerts<input id="alert-search" type="search" placeholder="Site ID or condition" autocomplete="off"></label>
+          <label>Severity<select id="alert-severity"><option value="all">All severities</option><option>Critical</option><option>Warning</option></select></label>
+          <label>Review status<select id="alert-review"><option value="all">All active</option><option value="new">Needs acknowledgment</option><option value="ack">Acknowledged</option></select></label>
+          <label>Condition<select id="alert-condition"><option value="all">All conditions</option><option value="temperature">Temperature</option><option value="smoke">Smoke</option><option value="power">Mains loss</option><option value="link">Reporting gap</option></select></label>
+          <button type="reset">Reset</button>
+        </form>
+        <div id="queue-results"></div><div id="queue-pagination" class="panel-footer"></div>
+      </section>
+      <p class="workspace-note">Missing reports do not confirm recovery. Last-known hazards stay active until fresh readings confirm that conditions are safe.</p>
+    </section>
+    <section id="sites-page" class="workspace-page" hidden aria-label="Remote Sites">
+      <div class="workspace-intro"><div><p class="eyebrow">OPERATIONS / REMOTE SITES</p><h2>Every equipment room, in view.</h2><p>Check environmental conditions, reporting health and monitoring-node resilience.</p></div><span class="snapshot">Snapshot 10:30 CAT</span></div>
+      <div id="site-stats" class="parameter-grid"></div>
+      <section class="panel"><div class="panel-header"><div><h2>Site inventory</h2><p>Select a site to manage its fan and thresholds · edits reset on reload or dataset change</p></div><button id="add-site" class="primary-button">Add site</button></div>
+        <form id="site-filters" class="filters" role="search" aria-label="Filter sites">
+          <label class="search-field">Search sites<input id="site-search" type="search" placeholder="Site ID, room or region" autocomplete="off"></label>
+          <label>Region<select id="site-region"><option value="all">All regions</option><option>Northern</option><option>Central</option><option>Southern</option></select></label>
+          <label>Site condition<select id="site-condition"><option value="all">All sites</option><option value="abnormal">Abnormal</option><option value="unknown">Unknown / stale</option><option value="normal">Within limits</option></select></label>
+          <button type="reset">Reset</button>
+        </form>
+        <div id="site-results"></div><div id="site-pagination" class="panel-footer"></div>
+      </section>
+      <p class="workspace-note">Unknown sites are excluded from current condition counts. Battery and fan readings describe the monitoring node, not the telecom equipment backup system.</p>
+    </section>
+    <section id="site-page" class="workspace-page" hidden aria-label="Site details"></section>
+    <section id="extension-page" class="workspace-page" hidden aria-label="Additional monitoring views"></section>
+    <footer class="page-footer"><span>08 Sep 2026 · CAT (UTC+02:00) · simulated readings</span><span>Default limits: &gt;32 °C · outside 30–60% RH · site overrides may apply</span></footer>
+  </main>
+  <dialog id="detail" aria-labelledby="detail-title"><div class="dialog-header"><div><h2 id="detail-title">Active alerts</h2><p>Sample events · acknowledgment does not clear a condition</p></div><button id="close-detail" aria-label="Close active alerts"><span class="material-symbols-outlined" aria-hidden="true">close</span></button></div><div id="detail-body"></div><form method="dialog"><button>Close</button></form></dialog>
+  <div id="announcement" class="sr-only" role="status"></div>
+  <dialog id="record-detail" aria-labelledby="record-title"><div class="dialog-header"><div><p class="eyebrow">ALERT DETAILS</p><h2 id="record-title"></h2></div><button id="close-record" aria-label="Close alert details">Close</button></div><div id="record-body"></div></dialog>
+  <dialog id="site-editor" aria-labelledby="site-editor-title">
+    <div class="dialog-header"><div><h2 id="site-editor-title">Add remote site</h2><p>Register a site in this sample session.</p></div><button data-close-management="site-editor" type="button">Cancel</button></div>
+    <form id="create-site-form" class="management-form">
+      <label>Site ID<input id="new-site-id" required pattern="SITE-[0-9]{3,6}" placeholder="SITE-241" maxlength="11"><small>Unique ID, for example SITE-241.</small></label>
+      <label>Room name<input id="new-site-name" required maxlength="60" placeholder="Equipment room"></label>
+      <label>Region<select id="new-site-region"><option>Southern</option><option>Central</option><option>Northern</option></select></label>
+      <p class="workspace-note">New sites start with unknown conditions until a report arrives. You can load sample readings from site details to try the controls.</p>
+      <p id="create-site-error" class="form-error" role="alert"></p><button class="primary-button" type="submit">Add site</button>
+    </form>
+  </dialog>
+  <dialog id="remove-site-dialog" aria-labelledby="remove-site-title"><h2 id="remove-site-title">Remove site?</h2><p id="remove-site-description" class="record-description"></p><p class="workspace-note">This removes the site and its alerts from this sample session, without resolving hazards or shutting down a node. Reloading or changing the dataset restores the original sample fleet.</p><div class="record-actions"><button data-close-management="remove-site-dialog">Cancel</button><button id="confirm-remove-site" class="primary-button">Remove site</button></div></dialog>
+  <noscript>This overview requires JavaScript to display its sample environmental readings.</noscript>
+  <dialog id="clear-alert-dialog" aria-labelledby="clear-alert-title" aria-describedby="clear-alert-explanation">
+    <h2 id="clear-alert-title">Clear alert?</h2>
+    <p id="clear-alert-description" class="record-description"></p>
+    <p id="clear-alert-explanation" class="workspace-note">Remove this alert from the active list and keep it in history as manually cleared. This does not confirm recovery or stop alarms and controls on the node. Check current conditions before clearing.</p>
+    <form id="clear-alert-form" class="management-form">
+      <label>Reason for clearing<input id="clear-alert-reason" required minlength="3" maxlength="500" placeholder="For example: checked current readings after reconnecting"></label>
+      <p id="clear-alert-error" class="form-error" role="alert"></p>
+      <div class="record-actions"><button type="button" data-close-management="clear-alert-dialog">Cancel</button><button id="confirm-clear-alert" type="submit" class="primary-button">Clear alert</button></div>
+    </form>
+  </dialog>
+</body>
+</html>

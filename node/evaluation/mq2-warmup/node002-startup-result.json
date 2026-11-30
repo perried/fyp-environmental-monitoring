@@ -1,0 +1,247 @@
+{
+  "node": "NODE002",
+  "date": "2026-11-20",
+  "app_sha256": "da55b93dd1bf296115b0ea1bcbc0aba58157db2dbada677fcf515ee94df610d6",
+  "ready_between_serial_uptime_ms": [
+    300213,
+    302707
+  ],
+  "buzzer_on_reports": 0,
+  "new_smoke_transition_logs": 0,
+  "warmup_reports": 120,
+  "dashboard_checks": [
+    {
+      "seconds": 20,
+      "smoke": {
+        "sensor_id": "N2_SMK01",
+        "event_time": "2026-11-20T07:37:23.244746Z",
+        "received_at": "2026-11-20T07:37:27.338948Z",
+        "value": 0.0,
+        "aggregation_method": "raw",
+        "node_id": "NODE002",
+        "sensor_type": "smoke",
+        "unit": "status"
+      },
+      "temperature": {
+        "sensor_id": "N2_TEMP01",
+        "event_time": "2026-11-20T08:15:37.453492Z",
+        "received_at": "2026-11-20T08:15:42.497201Z",
+        "value": 26.6,
+        "aggregation_method": "raw",
+        "node_id": "NODE002",
+        "sensor_type": "temperature",
+        "unit": "\u00b0C"
+      },
+      "humidity": {
+        "sensor_id": "N2_HUM01",
+        "event_time": "2026-11-20T08:15:37.453532Z",
+        "received_at": "2026-11-20T08:15:42.523149Z",
+        "value": 70.7,
+        "aggregation_method": "raw",
+        "node_id": "NODE002",
+        "sensor_type": "humidity",
+        "unit": "%RH"
+      },
+      "new_smoke_alerts": []
+    },
+    {
+      "seconds": 80,
+      "smoke": {
+        "sensor_id": "N2_SMK01",
+        "event_time": "2026-11-20T07:37:23.244746Z",
+        "received_at": "2026-11-20T07:37:27.338948Z",
+        "value": 0.0,
+        "aggregation_method": "raw",
+        "node_id": "NODE002",
+        "sensor_type": "smoke",
+        "unit": "status"
+      },
+      "temperature": {
+        "sensor_id": "N2_TEMP01",
+        "event_time": "2026-11-20T08:16:37.453532Z",
+        "received_at": "2026-11-20T08:16:42.569643Z",
+        "value": 26.6,
+        "aggregation_method": "raw",
+        "node_id": "NODE002",
+        "sensor_type": "temperature",
+        "unit": "\u00b0C"
+      },
+      "humidity": {
+        "sensor_id": "N2_HUM01",
+        "event_time": "2026-11-20T08:16:37.453572Z",
+        "received_at": "2026-11-20T08:16:42.588773Z",
+        "value": 70.5,
+        "aggregation_method": "raw",
+        "node_id": "NODE002",
+        "sensor_type": "humidity",
+        "unit": "%RH"
+      },
+      "new_smoke_alerts": []
+    },
+    {
+      "seconds": 140,
+      "smoke": {
+        "sensor_id": "N2_SMK01",
+        "event_time": "2026-11-20T07:37:23.244746Z",
+        "received_at": "2026-11-20T07:37:27.338948Z",
+        "value": 0.0,
+        "aggregation_method": "raw",
+        "node_id": "NODE002",
+        "sensor_type": "smoke",
+        "unit": "status"
+      },
+      "temperature": {
+        "sensor_id": "N2_TEMP01",
+        "event_time": "2026-11-20T08:17:37.453666Z",
+        "received_at": "2026-11-20T08:17:42.859910Z",
+        "value": 26.6,
+        "aggregation_method": "raw",
+        "node_id": "NODE002",
+        "sensor_type": "temperature",
+        "unit": "\u00b0C"
+      },
+      "humidity": {
+        "sensor_id": "N2_HUM01",
+        "event_time": "2026-11-20T08:17:37.453706Z",
+        "received_at": "2026-11-20T08:17:43.049030Z",
+        "value": 70.3,
+        "aggregation_method": "raw",
+        "node_id": "NODE002",
+        "sensor_type": "humidity",
+        "unit": "%RH"
+      },
+      "new_smoke_alerts": []
+    },
+    {
+      "seconds": 200,
+      "smoke": {
+        "sensor_id": "N2_SMK01",
+        "event_time": "2026-11-20T07:37:23.244746Z",
+        "received_at": "2026-11-20T07:37:27.338948Z",
+        "value": 0.0,
+        "aggregation_method": "raw",
+        "node_id": "NODE002",
+        "sensor_type": "smoke",
+        "unit": "status"
+      },
+      "temperature": {
+        "sensor_id": "N2_TEMP01",
+        "event_time": "2026-11-20T08:18:37.453614Z",
+        "received_at": "2026-11-20T08:18:46.347420Z",
+        "value": 26.6,
+        "aggregation_method": "raw",
+        "node_id": "NODE002",
+        "sensor_type": "temperature",
+        "unit": "\u00b0C"
+      },
+      "humidity": {
+        "sensor_id": "N2_HUM01",
+        "event_time": "2026-11-20T08:18:37.453654Z",
+        "received_at": "2026-11-20T08:18:46.358879Z",
+        "value": 70.1,
+        "aggregation_method": "raw",
+        "node_id": "NODE002",
+        "sensor_type": "humidity",
+        "unit": "%RH"
+      },
+      "new_smoke_alerts": []
+    },
+    {
+      "seconds": 260,
+      "smoke": {
+        "sensor_id": "N2_SMK01",
+        "event_time": "2026-11-20T07:37:23.244746Z",
+        "received_at": "2026-11-20T07:37:27.338948Z",
+        "value": 0.0,
+        "aggregation_method": "raw",
+        "node_id": "NODE002",
+        "sensor_type": "smoke",
+        "unit": "status"
+      },
+      "temperature": {
+        "sensor_id": "N2_TEMP01",
+        "event_time": "2026-11-20T08:19:37.453656Z",
+        "received_at": "2026-11-20T08:19:42.479997Z",
+        "value": 26.6,
+        "aggregation_method": "raw",
+        "node_id": "NODE002",
+        "sensor_type": "temperature",
+        "unit": "\u00b0C"
+      },
+      "humidity": {
+        "sensor_id": "N2_HUM01",
+        "event_time": "2026-11-20T08:19:37.453696Z",
+        "received_at": "2026-11-20T08:19:42.504841Z",
+        "value": 70.3,
+        "aggregation_method": "raw",
+        "node_id": "NODE002",
+        "sensor_type": "humidity",
+        "unit": "%RH"
+      },
+      "new_smoke_alerts": []
+    },
+    {
+      "seconds": 320,
+      "smoke": {
+        "sensor_id": "N2_SMK01",
+        "event_time": "2026-11-20T08:20:33.281642Z",
+        "received_at": "2026-11-20T08:20:37.571187Z",
+        "value": 0.0,
+        "aggregation_method": "raw",
+        "node_id": "NODE002",
+        "sensor_type": "smoke",
+        "unit": "status"
+      },
+      "temperature": {
+        "sensor_id": "N2_TEMP01",
+        "event_time": "2026-11-20T08:20:33.453616Z",
+        "received_at": "2026-11-20T08:20:37.526696Z",
+        "value": 26.6,
+        "aggregation_method": "raw",
+        "node_id": "NODE002",
+        "sensor_type": "temperature",
+        "unit": "\u00b0C"
+      },
+      "humidity": {
+        "sensor_id": "N2_HUM01",
+        "event_time": "2026-11-20T08:20:33.453656Z",
+        "received_at": "2026-11-20T08:20:37.581586Z",
+        "value": 70.1,
+        "aggregation_method": "raw",
+        "node_id": "NODE002",
+        "sensor_type": "humidity",
+        "unit": "%RH"
+      },
+      "new_smoke_alerts": []
+    }
+  ],
+  "physical_buzzer_observation": "User confirmed buzzer was silent during startup",
+  "physical_smoke_test": {
+    "result": "PASS",
+    "user_observation": "Buzzer sounded, then stopped",
+    "dashboard_alert": {
+      "alert_id": "A-e04566b41d7b029c306e215c489108c3",
+      "node_id": "NODE002",
+      "sensor_id": null,
+      "alert_type": "SMOKE",
+      "severity": "EMERGENCY",
+      "priority": 1,
+      "message": "Room MQ-2 confirms sustained gas/smoke detection (single-sensor temporal validation).",
+      "event_time": "2026-11-20T08:23:10.878857Z",
+      "received_at": "2026-11-20T08:23:36.112711Z",
+      "status": "RESOLVED",
+      "acknowledged_at": null,
+      "resolved_at": "2026-11-20T08:23:31.404825Z",
+      "clock_skew_ms": 0,
+      "clock_quality": "utc",
+      "event_uptime_ms": 467638,
+      "simulated": 0,
+      "clearance_reason": null,
+      "cleared_at": null,
+      "device_resolved_at": null,
+      "resolution_source": "device"
+    },
+    "capture": "node002-smoke-test.log",
+    "note": "Transient outbox saturation/reconnection observed; durable alert and resolution eventually reached dashboard."
+  }
+}

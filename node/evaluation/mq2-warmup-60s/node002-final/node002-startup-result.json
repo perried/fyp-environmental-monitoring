@@ -1,0 +1,18 @@
+{
+  "node": "NODE002",
+  "warmup_ms": 60000,
+  "app_sha256": "0ac24aa947e12271f0709bfb265e1312014e298c3da86b7e2bb720bffaec09ba",
+  "ready_between_serial_uptime_ms": [
+    60182,
+    62676
+  ],
+  "buzzer_on_reports": 0,
+  "warmup_reports": 24,
+  "gpio32_33_init_errors": false,
+  "dashboard_smoke_resumed": true,
+  "new_smoke_alerts": [],
+  "wifi_and_mqtt_connected": true,
+  "cooling_on_command_during_warmup": true,
+  "user_reported_cold_start": "User independently tested NODE002 cold start and reported buzzer was off; this final automated capture is an ESP32 reset after the matching GPIO application upload.",
+  "physical_smoke_test": "Physical detection and clearance verified earlier in this session; final NODE002 reflash changed output initialization only."
+}

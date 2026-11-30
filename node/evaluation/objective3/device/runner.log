@@ -1,0 +1,12 @@
+P3,START,ramp,duration_ms=600000,real_time=1,injected=1
+P3,SUMMARY,raw,120,10415,15131,0
+P3,SUMMARY,agg60,10,1723,2223,0
+P3,SUMMARY,agg300,2,343,524,0
+P3,END,ramp,valid=1,wall_ms=600000
+P3,START,flat,duration_ms=600000,real_time=1,injected=1
+P3,SUMMARY,raw,120,10415,15131,0
+P3,SUMMARY,agg60,10,1723,2223,0
+P3,SUMMARY,agg300,2,343,524,0
+P3,END,flat,valid=1,wall_ms=600000
+RESTORING_PRODUCTION
+RESTORE_NEEDS_DOWNLOAD_MODE: hold BOOT, tap EN, release BOOT; waiting for restore-ready.flag

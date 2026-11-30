@@ -1,0 +1,187 @@
+[
+  {
+    "checked_at": "2026-11-19T14:06:49.841048+00:00",
+    "last_seen": "2026-11-19T14:06:49.287755Z",
+    "age_seconds": 0.55,
+    "latest": [
+      {
+        "sensor_id": "N1_SMK01",
+        "event_time": "2026-11-19T14:06:45.173233Z",
+        "received_at": "2026-11-19T14:06:45.371857Z",
+        "value": 0.0,
+        "aggregation_method": "raw",
+        "node_id": "NODE001",
+        "sensor_type": "smoke",
+        "unit": "status"
+      },
+      {
+        "sensor_id": "N1_TEMP01",
+        "event_time": "2026-11-19T14:06:10.122305Z",
+        "received_at": "2026-11-19T14:06:10.200824Z",
+        "value": 28.5,
+        "aggregation_method": "raw",
+        "node_id": "NODE001",
+        "sensor_type": "temperature",
+        "unit": "\u00b0C"
+      },
+      {
+        "sensor_id": "N1_HUM01",
+        "event_time": "2026-11-19T14:06:10.122350Z",
+        "received_at": "2026-11-19T14:06:10.235655Z",
+        "value": 64.9,
+        "aggregation_method": "raw",
+        "node_id": "NODE001",
+        "sensor_type": "humidity",
+        "unit": "%RH"
+      }
+    ]
+  },
+  {
+    "checked_at": "2026-11-19T14:06:54.962000+00:00",
+    "last_seen": "2026-11-19T14:06:53.291486Z",
+    "age_seconds": 1.67,
+    "latest": [
+      {
+        "sensor_id": "N1_SMK01",
+        "event_time": "2026-11-19T14:06:50.154839Z",
+        "received_at": "2026-11-19T14:06:50.318938Z",
+        "value": 0.0,
+        "aggregation_method": "raw",
+        "node_id": "NODE001",
+        "sensor_type": "smoke",
+        "unit": "status"
+      },
+      {
+        "sensor_id": "N1_TEMP01",
+        "event_time": "2026-11-19T14:06:48.803669Z",
+        "received_at": "2026-11-19T14:06:50.297305Z",
+        "value": 28.5,
+        "aggregation_method": "raw",
+        "node_id": "NODE001",
+        "sensor_type": "temperature",
+        "unit": "\u00b0C"
+      },
+      {
+        "sensor_id": "N1_HUM01",
+        "event_time": "2026-11-19T14:06:48.803709Z",
+        "received_at": "2026-11-19T14:06:50.328687Z",
+        "value": 64.8,
+        "aggregation_method": "raw",
+        "node_id": "NODE001",
+        "sensor_type": "humidity",
+        "unit": "%RH"
+      }
+    ]
+  },
+  {
+    "checked_at": "2026-11-19T14:07:00.088727+00:00",
+    "last_seen": "2026-11-19T14:06:59.288649Z",
+    "age_seconds": 0.8,
+    "latest": [
+      {
+        "sensor_id": "N1_SMK01",
+        "event_time": "2026-11-19T14:06:55.154841Z",
+        "received_at": "2026-11-19T14:06:55.317397Z",
+        "value": 0.0,
+        "aggregation_method": "raw",
+        "node_id": "NODE001",
+        "sensor_type": "smoke",
+        "unit": "status"
+      },
+      {
+        "sensor_id": "N1_TEMP01",
+        "event_time": "2026-11-19T14:06:54.803753Z",
+        "received_at": "2026-11-19T14:06:55.305558Z",
+        "value": 28.5,
+        "aggregation_method": "raw",
+        "node_id": "NODE001",
+        "sensor_type": "temperature",
+        "unit": "\u00b0C"
+      },
+      {
+        "sensor_id": "N1_HUM01",
+        "event_time": "2026-11-19T14:06:54.803798Z",
+        "received_at": "2026-11-19T14:06:55.330134Z",
+        "value": 64.9,
+        "aggregation_method": "raw",
+        "node_id": "NODE001",
+        "sensor_type": "humidity",
+        "unit": "%RH"
+      }
+    ]
+  },
+  {
+    "checked_at": "2026-11-19T14:07:05.203409+00:00",
+    "last_seen": "2026-11-19T14:07:03.292682Z",
+    "age_seconds": 1.91,
+    "latest": [
+      {
+        "sensor_id": "N1_SMK01",
+        "event_time": "2026-11-19T14:07:00.154839Z",
+        "received_at": "2026-11-19T14:07:00.306402Z",
+        "value": 0.0,
+        "aggregation_method": "raw",
+        "node_id": "NODE001",
+        "sensor_type": "smoke",
+        "unit": "status"
+      },
+      {
+        "sensor_id": "N1_TEMP01",
+        "event_time": "2026-11-19T14:06:58.803760Z",
+        "received_at": "2026-11-19T14:07:00.289983Z",
+        "value": 28.5,
+        "aggregation_method": "raw",
+        "node_id": "NODE001",
+        "sensor_type": "temperature",
+        "unit": "\u00b0C"
+      },
+      {
+        "sensor_id": "N1_HUM01",
+        "event_time": "2026-11-19T14:06:58.803806Z",
+        "received_at": "2026-11-19T14:07:00.316840Z",
+        "value": 64.9,
+        "aggregation_method": "raw",
+        "node_id": "NODE001",
+        "sensor_type": "humidity",
+        "unit": "%RH"
+      }
+    ]
+  },
+  {
+    "checked_at": "2026-11-19T14:07:10.322834+00:00",
+    "last_seen": "2026-11-19T14:07:09.316410Z",
+    "age_seconds": 1.01,
+    "latest": [
+      {
+        "sensor_id": "N1_SMK01",
+        "event_time": "2026-11-19T14:07:05.154840Z",
+        "received_at": "2026-11-19T14:07:05.328423Z",
+        "value": 0.0,
+        "aggregation_method": "raw",
+        "node_id": "NODE001",
+        "sensor_type": "smoke",
+        "unit": "status"
+      },
+      {
+        "sensor_id": "N1_TEMP01",
+        "event_time": "2026-11-19T14:07:04.803764Z",
+        "received_at": "2026-11-19T14:07:05.319141Z",
+        "value": 28.5,
+        "aggregation_method": "raw",
+        "node_id": "NODE001",
+        "sensor_type": "temperature",
+        "unit": "\u00b0C"
+      },
+      {
+        "sensor_id": "N1_HUM01",
+        "event_time": "2026-11-19T14:07:04.803809Z",
+        "received_at": "2026-11-19T14:07:05.339911Z",
+        "value": 65.0,
+        "aggregation_method": "raw",
+        "node_id": "NODE001",
+        "sensor_type": "humidity",
+        "unit": "%RH"
+      }
+    ]
+  }
+]

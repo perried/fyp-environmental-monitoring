@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="940" viewBox="0 0 1400 940">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10" fill="#1985a1"/></marker><pattern id="wood" width="20" height="20" patternUnits="userSpaceOnUse"><rect width="20" height="20" fill="#e9d2ac"/><path d="M0 4H20M0 15H20" stroke="#caa777" stroke-width=".6"/></pattern></defs>
+<rect width="1400" height="940" fill="#f7f8f7"/>
+<g font-family="Arial,sans-serif" fill="#173038">
+<text x="60" y="65" font-size="32" font-weight="bold">CEMS / MINIATURE TELECOM ROOM</text>
+<text x="60" y="98" font-size="18">Proposed plywood model · 500 W × 400 D × 400 H mm · one independent room per node</text>
+<text x="80" y="155" font-size="21" font-weight="bold">01 / FLOOR PLAN — ROOF REMOVED</text>
+<text x="80" y="181" font-size="15">Front at bottom. Coordinates in build notes start inside front-left.</text>
+<!-- Floor plan at 1 SVG unit per mm; rear at top -->
+<rect x="100" y="225" width="500" height="400" fill="#fff" stroke="#173038" stroke-width="2"/>
+<path d="M100 225H600V625H100Z M106 231V619H594V231Z" fill="url(#wood)" fill-rule="evenodd" stroke="#947754"/>
+<rect x="166" y="279" width="150" height="120" rx="3" fill="#293d46"/>
+<text x="241" y="326" text-anchor="middle" font-size="18" fill="white">TELECOM</text><text x="241" y="351" text-anchor="middle" font-size="18" fill="white">RACK</text><text x="241" y="378" text-anchor="middle" font-size="14" fill="#d3e5e8">150 × 120</text>
+<rect x="376" y="233" width="180" height="24" fill="#c5dfd5" stroke="#416d60"/>
+<text x="466" y="277" font-size="14" text-anchor="middle">Electronics on rear wall</text>
+<rect x="460" y="222" width="80" height="12" fill="#1985a1"/><text x="500" y="212" text-anchor="middle" font-size="15">Exhaust above</text>
+<rect x="100" y="438" width="15" height="22" fill="#f2cb68" stroke="#866d30"/><text x="126" y="454" font-size="15">DHT22</text>
+<rect x="100" y="316" width="15" height="22" fill="#f2cb68" stroke="#866d30"/><text x="126" y="268" font-size="15">MQ-2 high</text>
+<rect x="410" y="619" width="120" height="6" fill="#1985a1"/>
+<path d="M470 676V557Q470 490 420 465Q365 440 400 365L492 255" fill="none" stroke="#1985a1" stroke-width="4" stroke-dasharray="9 6" marker-end="url(#arr)"/>
+<text x="485" y="655" font-size="15">Low inlet</text>
+<path d="M100 198H600M100 191V205M600 191V205" stroke="#173038"/><text x="350" y="193" text-anchor="middle" font-size="16">500</text>
+<path d="M75 225V625M68 225H82M68 625H82" stroke="#173038"/><text x="64" y="425" text-anchor="middle" font-size="16" transform="rotate(-90 64 425)">400</text>
+<text x="750" y="155" font-size="21" font-weight="bold">02 / FRONT ELEVATION</text>
+<text x="750" y="181" font-size="15">Wall height 388 between 6 mm base and 6 mm roof.</text>
+<rect x="770" y="225" width="500" height="400" fill="url(#wood)" stroke="#173038" stroke-width="2"/>
+<path d="M770 231H1270M770 619H1270" stroke="#947754" stroke-width="2"/>
+<text x="1020" y="407" font-size="15" text-anchor="middle">CEMS</text><text x="1020" y="429" font-size="15" text-anchor="middle">TELECOM ROOM</text>
+<rect x="1080" y="519" width="120" height="60" fill="#293d46"/>
+<path d="M1087 530H1193M1087 540H1193M1087 550H1193M1087 560H1193M1087 570H1193" stroke="#91a8ae" stroke-width="2"/>
+<text x="1140" y="505" text-anchor="middle" font-size="15">120 × 60 inlet</text>
+<text x="1020" y="256" text-anchor="middle" font-size="15">LIFT-OFF PLYWOOD ROOF</text>
+<path d="M1300 225V625M1293 225H1307M1293 625H1307" stroke="#173038"/><text x="1320" y="425" font-size="16" transform="rotate(-90 1320 425)">400 overall</text>
+<text x="770" y="660" font-size="16">Solid plywood walls; access through roof only.</text>
+<text x="770" y="688" font-size="16">No doors, windows, hinges or glazing.</text>
+<rect x="60" y="815" width="1280" height="85" rx="10" fill="#e4edeb"/>
+<text x="82" y="846" font-size="17" font-weight="bold">BUILD NOTES</text>
+<text x="82" y="874" font-size="16">6 mm plywood + 12 × 12 timber cleats. Units: mm. Use written cut list; verify fan and board dimensions before cutting.</text>
+<text x="60" y="925" font-size="14" fill="#516b72">Schematic design / not a fabrication template / indoor educational model / no physical fit or cooling validation yet</text>
+</g></svg>
+

@@ -1,0 +1,35 @@
+{
+  "raw": {
+    "messages": 120,
+    "payload_bytes": 10415,
+    "mqtt_frame_bytes": 15095,
+    "payload_B_min": 1041.5,
+    "mqtt_frame_B_min": 1509.5,
+    "slope_C_hour": 2.0000238905479555,
+    "correct_classification": true,
+    "slope_absolute_error": 2.3890547955485175e-05,
+    "complete": true
+  },
+  "agg60": {
+    "messages": 10,
+    "payload_bytes": 1723,
+    "mqtt_frame_bytes": 2143,
+    "payload_B_min": 172.3,
+    "mqtt_frame_B_min": 214.3,
+    "slope_C_hour": 1.9996363636363645,
+    "correct_classification": true,
+    "slope_absolute_error": 0.0003636363636354556,
+    "complete": true
+  },
+  "agg300": {
+    "messages": 2,
+    "payload_bytes": 343,
+    "mqtt_frame_bytes": 429,
+    "payload_B_min": 34.3,
+    "mqtt_frame_B_min": 42.9,
+    "slope_C_hour": 2.0039999999999765,
+    "correct_classification": true,
+    "slope_absolute_error": 0.003999999999976467,
+    "complete": true
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "ramp": {
+    "raw": {
+      "messages": 720,
+      "payload_bytes": 63135,
+      "mqtt_frame_bytes": 91215,
+      "payload_B_min": 1052.25,
+      "mqtt_frame_B_min": 1520.25,
+      "slope_C_hour": 1.9944250625483462,
+      "correct_classification": true,
+      "slope_absolute_error": 0.0055749374516538275,
+      "complete": true
+    },
+    "agg60": {
+      "messages": 60,
+      "payload_bytes": 10460,
+      "mqtt_frame_bytes": 12980,
+      "payload_B_min": 174.33333333333334,
+      "mqtt_frame_B_min": 216.33333333333334,
+      "slope_C_hour": 1.9947340928035575,
+      "correct_classification": true,
+      "slope_absolute_error": 0.0052659071964424875,
+      "complete": true
+    },
+    "agg300": {
+      "messages": 12,
+      "payload_bytes": 2100,
+      "mqtt_frame_bytes": 2616,
+      "payload_B_min": 35.0,
+      "mqtt_frame_B_min": 43.6,
+      "slope_C_hour": 1.994811188811189,
+      "correct_classification": true,
+      "slope_absolute_error": 0.005188811188810982,
+      "complete": true
+    }
+  },
+  "flat": {
+    "raw": {
+      "messages": 720,
+      "payload_bytes": 63135,
+      "mqtt_frame_bytes": 91215,
+      "payload_B_min": 1052.25,
+      "mqtt_frame_B_min": 1520.25,
+      "slope_C_hour": -0.005472637871600923,
+      "correct_classification": true,
+      "slope_absolute_error": 0.005472637871600923,
+      "complete": true
+    },
+    "agg60": {
+      "messages": 60,
+      "payload_bytes": 10460,
+      "mqtt_frame_bytes": 12980,
+      "payload_B_min": 174.33333333333334,
+      "mqtt_frame_B_min": 216.33333333333334,
+      "slope_C_hour": -0.005354820783550168,
+      "correct_classification": true,
+      "slope_absolute_error": 0.005354820783550168,
+      "complete": true
+    },
+    "agg300": {
+      "messages": 12,
+      "payload_bytes": 2100,
+      "mqtt_frame_bytes": 2616,
+      "payload_B_min": 35.0,
+      "mqtt_frame_B_min": 43.6,
+      "slope_C_hour": -0.004993006993007877,
+      "correct_classification": true,
+      "slope_absolute_error": 0.004993006993007877,
+      "complete": true
+    }
+  }
+}

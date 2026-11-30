@@ -1,0 +1,17 @@
+✔ replay counts missed hazards, false windows and rejects malformed ground truth (652.5998ms)
+✔ rolling median rejects spike, replaces oldest, and computes startup median (10.8069ms)
+✔ five fresh samples and 10 seconds continuous high required; equality resets pending (0.7999ms)
+✔ hysteresis holds high alarm in band; recovery requires 10 seconds at <=25 C (0.7609ms)
+✔ invalid NAN, infinity and out-of-range values report fault, reset evidence, latch active (0.9733ms)
+✔ invalid pending sample or scheduling gap restarts confirmation (1.1551ms)
+✔ threshold update resets candidate without clearing active hazard (0.866ms)
+✔ millis rollover preserves timing (0.6615ms)
+✔ local fan safety overrides manual OFF without network; independent smoke always sounds buzzer (0.7345ms)
+ℹ tests 9
+ℹ suites 0
+ℹ pass 9
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 838.5986

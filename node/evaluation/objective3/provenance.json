@@ -1,0 +1,8 @@
+{
+  "starter_zip_sha256": "b9565cac25f6e23aae3d755ac41b157887507cf421bee1f7ac8b959dedc42c91",
+  "source_header_sha256": "12e986c20b600e51e40a63a5f6a4818e0e7a2760651ebfead1f55e5a6f8be55b",
+  "assertions_enabled": true,
+  "classification_threshold_C_hour": 1.5,
+  "KB_bytes": 1000,
+  "primary_synthetic_trials_per_mode": 200
+}

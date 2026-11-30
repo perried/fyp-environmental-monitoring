@@ -1,0 +1,35 @@
+MQTT: queued 3/3 sensor readings on cems/NODE002/messages
+----------------------------------
+Node: NODE002  Uptime: 242757 ms
+Temperature: 26.7 C  Cooling: OFF
+Humidity: 68.1 %RH
+Power: PRESENT
+Buzzer: OFF
+Temp fault: 0
+Status: NORMAL
+Smoke latch: clear (manual clear required for latched alarm).
+MQ1 | Raw: 19.0 | Rs: 53.39 kOhm | Rs/Ro: 8.69 | Health: HEALTHY | Gas: NO
+Gas status: NORMAL
+----------------------------------
+Node: NODE002  Uptime: 245257 ms
+Temperature: 26.7 C  Cooling: OFF
+Humidity: 68.0 %RH
+Power: PRESENT
+Buzzer: OFF
+Temp fault: 0
+Status: NORMAL
+Smoke latch: clear (manual clear required for latched alarm).
+MQ1 | Raw: 18.6 | Rs: 54.41 kOhm | Rs/Ro: 8.85 | Health: HEALTHY | Gas: NO
+Gas status: NORMAL
+MQTT: queued 3/3 sensor readings on cems/NODE002/messages
+----------------------------------
+Node: NODE002  Uptime: 247757 ms
+Temperature: 26.7 C  Cooling: OFF
+Humidity: 67.8 %RH
+Power: PRESENT
+Buzzer: OFF
+Temp fault: 0
+Status: NORMAL
+Smoke latch: clear (manual clear required for latched alarm).
+MQ1 | Raw: 18.3 | Rs: 55.62 kOhm | Rs/Ro: 9.05 | Health: HEALTHY | Gas: NO
+Gas status: NORMAL

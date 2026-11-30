@@ -1,0 +1,39 @@
+✔ connected controller retains original dashboard sections and all sidebar routes (188.5497ms)
+✔ focus prioritizes alerts and incomplete sites while preserving explicit inspections (8.5119ms)
+✔ unconfigured and stale readings remain unknown without fabricated diagnostics (8.0083ms)
+✔ smoke uses readings while mains uses power events (7.0734ms)
+✔ power ignores old telemetry, persists until restoration and becomes unknown offline (5.069ms)
+✔ multiple nodes require coverage and cannot hide another node hazard (6.9391ms)
+✔ single-sensor rooms classify independently and retired sensors do not block coverage (6.7358ms)
+✔ acknowledgment sends a persistent API request and does not resolve alerts (5.4628ms)
+✔ manual clearance asks for a reason, saves it and distinguishes history from recovery (13.8013ms)
+✔ actuator controls wait for device reports, show interlocks and preserve thresholds (21.2797ms)
+✔ site names and messages are escaped in existing site and alert views (6.6558ms)
+✔ new device forms accept new IDs and use parent relationships (8.4032ms)
+✔ API loss marks current data unknown and blocks saving until reconnect (9.326ms)
+✔ history handles empty and constant series without synthetic values (5.2931ms)
+✔ stored samples use fixed freshness while device sites use current time (4.5983ms)
+✔ sample history labels its source and snapshot alongside stored values (7.1287ms)
+✔ threshold synchronization distinguishes saved, applied, superseded and rejected settings (6.8356ms)
+✔ automatic polling keeps fetching while thresholds are dirty and preserves the form (13.81ms)
+✔ polling pauses in hidden tabs, resumes on visibility, and recovers after API loss (9.6879ms)
+✔ Objective 4 distinguishes pending, confirmed, fault and stale algorithm reports (7.4905ms)
+✔ store-forward alert preserves event/receipt times and marks unknown UTC and simulation (6.0824ms)
+✔ all scenarios reconcile overview, inventory and queue; stale hazards remain active (91.7646ms)
+✔ alert filters combine; acknowledgment never clears the underlying condition (15.989ms)
+✔ inventory search, regions, condition and pagination behave together (14.6737ms)
+✔ site routes expose stale evidence, healthy details and missing-site state (12.2089ms)
+✔ alert detail separates delayed delivery, operator review and transport priority (12.8727ms)
+✔ scenario control clears acknowledgments and filters across pages (20.3635ms)
+✔ new sites start unknown, reject duplicate IDs and render user names safely (20.6757ms)
+✔ threshold changes affect shared counts and descriptions, validate bounds, retain stale hazards (19.3196ms)
+✔ fan override is per-site, automatic follows its limit and does not clear alarms (12.1357ms)
+✔ removing a site reconciles its alerts and scenario changes reset all management edits (19.2173ms)
+ℹ tests 31
+ℹ suites 0
+ℹ pass 31
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 512.9278

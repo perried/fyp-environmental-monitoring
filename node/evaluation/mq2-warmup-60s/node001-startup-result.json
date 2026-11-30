@@ -1,0 +1,44 @@
+{
+  "node": "NODE001",
+  "warmup_ms": 60000,
+  "app_sha256": "1bb187fbb9a24e29f556108e9c63eeb5ad837ab94a681b253d08932debcfcc13",
+  "ready_between_serial_uptime_ms": [
+    60141,
+    62635
+  ],
+  "buzzer_on_reports": 0,
+  "warmup_reports": 24,
+  "gpio32_33_init_errors": false,
+  "dashboard_smoke_resumed": true,
+  "new_smoke_alerts": [],
+  "wifi_and_mqtt_connected": true,
+  "cold_heater_start_verified": false,
+  "physical_buzzer_observation": "User confirmed silent during startup",
+  "physical_smoke_test": {
+    "result": "PASS",
+    "user_observation": "Sounded after stimulus; stopped after removal",
+    "dashboard_alert": {
+      "alert_id": "A-c9ed22d43d1b7eda89f2cccfd303e209",
+      "node_id": "NODE001",
+      "sensor_id": null,
+      "alert_type": "SMOKE",
+      "severity": "EMERGENCY",
+      "priority": 1,
+      "message": "Room MQ-2 confirms sustained gas/smoke detection (single-sensor temporal validation).",
+      "event_time": "2026-11-20T08:57:23.416065Z",
+      "received_at": "2026-11-20T08:57:27.520003Z",
+      "status": "RESOLVED",
+      "acknowledged_at": null,
+      "resolved_at": "2026-11-20T08:58:04.922052Z",
+      "clock_skew_ms": 0,
+      "clock_quality": "utc",
+      "event_uptime_ms": 299541,
+      "simulated": 0,
+      "clearance_reason": null,
+      "cleared_at": null,
+      "device_resolved_at": null,
+      "resolution_source": "device"
+    },
+    "capture": "node001-smoke-test.log"
+  }
+}

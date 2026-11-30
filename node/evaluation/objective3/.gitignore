@@ -1,0 +1,7 @@
+# Full flash images contain private Wi-Fi configuration and persistent event data.
+device/*.bin
+cache/
+*.exe
+*.pdb
+starter/*.exe
+starter/*.pdb

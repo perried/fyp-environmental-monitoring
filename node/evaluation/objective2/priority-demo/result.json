@@ -1,0 +1,204 @@
+{
+  "passed": true,
+  "scope": "One physical ESP32 four-message synthetic demonstration; Wi-Fi stays on, broker restored",
+  "commands": "4312",
+  "commands_sent_at": "2026-11-19T23:09:53.734885+00:00",
+  "initial_metrics": {
+    "generated": 1,
+    "stored": 1,
+    "acked": 1,
+    "rejected": 0,
+    "queue": 0,
+    "available": 1
+  },
+  "pending_metrics": {
+    "generated": 5,
+    "stored": 5,
+    "acked": 1,
+    "rejected": 0,
+    "queue": 4,
+    "available": 1
+  },
+  "final_metrics": {
+    "generated": 5,
+    "stored": 5,
+    "acked": 5,
+    "rejected": 0,
+    "queue": 0,
+    "available": 1
+  },
+  "messages": {
+    "SIM-9c230f55adde6bcb878d38b06e97acc7-open": {
+      "message_id": "SIM-9c230f55adde6bcb878d38b06e97acc7-open",
+      "node_id": "NODE001",
+      "message_type": "alert",
+      "alert_id": "SIM-9c230f55adde6bcb878d38b06e97acc7",
+      "alert_type": "SMOKE",
+      "severity": "EMERGENCY",
+      "event_time": "2026-11-19T23:09:51.887504Z",
+      "priority": 1,
+      "message": "SIMULATED: Room MQ-2 confirms sustained gas/smoke detection (single-sensor temporal validation).",
+      "clock_quality": "utc",
+      "event_uptime_ms": 108461,
+      "simulated": true
+    },
+    "SIM-0315cbc4ef1d7d5dfb514cd1bf8bdf0c-open": {
+      "message_id": "SIM-0315cbc4ef1d7d5dfb514cd1bf8bdf0c-open",
+      "node_id": "NODE001",
+      "message_type": "alert",
+      "alert_id": "SIM-0315cbc4ef1d7d5dfb514cd1bf8bdf0c",
+      "alert_type": "POWER_LOSS",
+      "severity": "EMERGENCY",
+      "event_time": "2026-11-19T23:09:51.983491Z",
+      "priority": 1,
+      "message": "SIMULATED: Mains power lost (PC817 input confirmed).",
+      "clock_quality": "utc",
+      "event_uptime_ms": 108556,
+      "simulated": true
+    },
+    "SIM-3c6427666b50a0a5da52d5966c79472f-open": {
+      "message_id": "SIM-3c6427666b50a0a5da52d5966c79472f-open",
+      "node_id": "NODE001",
+      "message_type": "alert",
+      "alert_id": "SIM-3c6427666b50a0a5da52d5966c79472f",
+      "alert_type": "HIGH_TEMPERATURE",
+      "severity": "CRITICAL",
+      "event_time": "2026-11-19T23:09:51.796501Z",
+      "priority": 2,
+      "message": "SIMULATED: Room temperature above 30.0 C for 10 seconds (median-5 and temporal validation).",
+      "clock_quality": "utc",
+      "event_uptime_ms": 108370,
+      "simulated": true
+    },
+    "SIM-6e588c51cd431d4d5cc0a867b72a8909": {
+      "message_id": "SIM-6e588c51cd431d4d5cc0a867b72a8909",
+      "node_id": "NODE001",
+      "message_type": "telemetry",
+      "event_time": "2026-11-19T23:09:51.716427Z",
+      "priority": 3,
+      "sensor_id": "N1_TEMP01",
+      "sensor_type": "temperature",
+      "value": 24.0,
+      "simulated": true,
+      "clock_quality": "utc",
+      "event_uptime_ms": 108289
+    }
+  },
+  "records": [
+    {
+      "rowid": 137192,
+      "message_id": "SIM-9c230f55adde6bcb878d38b06e97acc7-open",
+      "node_id": "NODE001",
+      "message_type": "alert",
+      "priority": 1,
+      "qos": 0,
+      "aggregation_method": "raw",
+      "payload_bytes": 424,
+      "event_time": "2026-11-19T23:09:51.887504Z",
+      "received_at": "2026-11-19T23:10:11.845020Z",
+      "replayed": 0,
+      "payload_hash": "4fa34d28a3db4ab57d24eb8594536fd0da42064730d1cf3189316517a205629b",
+      "clock_skew_ms": 0,
+      "clock_quality": "utc",
+      "event_uptime_ms": 108461,
+      "simulated": 1
+    },
+    {
+      "rowid": 137193,
+      "message_id": "SIM-0315cbc4ef1d7d5dfb514cd1bf8bdf0c-open",
+      "node_id": "NODE001",
+      "message_type": "alert",
+      "priority": 1,
+      "qos": 0,
+      "aggregation_method": "raw",
+      "payload_bytes": 385,
+      "event_time": "2026-11-19T23:09:51.983491Z",
+      "received_at": "2026-11-19T23:10:12.148455Z",
+      "replayed": 0,
+      "payload_hash": "15dff4679171e75ae47c6194fe0953134370ae58b017ddab130532d2635c8e95",
+      "clock_skew_ms": 0,
+      "clock_quality": "utc",
+      "event_uptime_ms": 108556,
+      "simulated": 1
+    },
+    {
+      "rowid": 137194,
+      "message_id": "SIM-3c6427666b50a0a5da52d5966c79472f-open",
+      "node_id": "NODE001",
+      "message_type": "alert",
+      "priority": 2,
+      "qos": 0,
+      "aggregation_method": "raw",
+      "payload_bytes": 429,
+      "event_time": "2026-11-19T23:09:51.796501Z",
+      "received_at": "2026-11-19T23:10:12.279626Z",
+      "replayed": 0,
+      "payload_hash": "bfebfc2ba1c91e5ba5a0e8f03436c0d4c319206c4549caf7e2942fe7a2d9676d",
+      "clock_skew_ms": 0,
+      "clock_quality": "utc",
+      "event_uptime_ms": 108370,
+      "simulated": 1
+    },
+    {
+      "rowid": 137195,
+      "message_id": "SIM-6e588c51cd431d4d5cc0a867b72a8909",
+      "node_id": "NODE001",
+      "message_type": "telemetry",
+      "priority": 3,
+      "qos": 0,
+      "aggregation_method": "raw",
+      "payload_bytes": 285,
+      "event_time": "2026-11-19T23:09:51.716427Z",
+      "received_at": "2026-11-19T23:10:12.389128Z",
+      "replayed": 0,
+      "payload_hash": "44b50999dd554e3bffd06ffe7662f81de0ba9da84c33c94450a4bf0fcee06f18",
+      "clock_skew_ms": 0,
+      "clock_quality": "utc",
+      "event_uptime_ms": 108289,
+      "simulated": 1
+    }
+  ],
+  "persistence_priorities": [
+    1,
+    1,
+    2,
+    3
+  ],
+  "observed_transmission_priorities": [
+    1,
+    1,
+    2,
+    3
+  ],
+  "emergency_fifo": [
+    "SMOKE",
+    "POWER_LOSS"
+  ],
+  "storage_row_counts": {
+    "SIM-9c230f55adde6bcb878d38b06e97acc7-open": 1,
+    "SIM-0315cbc4ef1d7d5dfb514cd1bf8bdf0c-open": 1,
+    "SIM-3c6427666b50a0a5da52d5966c79472f-open": 1,
+    "SIM-6e588c51cd431d4d5cc0a867b72a8909": 1
+  },
+  "acknowledged_ids": [
+    "SIM-0315cbc4ef1d7d5dfb514cd1bf8bdf0c-open",
+    "SIM-3c6427666b50a0a5da52d5966c79472f-open",
+    "SIM-6e588c51cd431d4d5cc0a867b72a8909",
+    "SIM-9c230f55adde6bcb878d38b06e97acc7-open"
+  ],
+  "restoration_bracket": {
+    "last_failed_probe": "2026-11-19T23:10:05.691989+00:00",
+    "first_success_probe_started": "2026-11-19T23:10:05.847340+00:00",
+    "first_success_probe_completed": "2026-11-19T23:10:05.848332+00:00",
+    "conservative_lower_bound": "2026-11-19T23:10:05.578803+00:00"
+  },
+  "conservative_priority1_latency_seconds": {
+    "SIM-9c230f55adde6bcb878d38b06e97acc7-open": 6.266217,
+    "SIM-0315cbc4ef1d7d5dfb514cd1bf8bdf0c-open": 6.569652
+  },
+  "limits": [
+    "TCP probe brackets hotspot-address broker availability; does not time Wi-Fi radio restoration.",
+    "Controlled four-synthetic-message backlog; incidental non-synthetic records remain in wire/serial logs.",
+    "Simulation tests delivery priority, not physical smoke/temperature sensing or actuator behavior."
+  ]
+}

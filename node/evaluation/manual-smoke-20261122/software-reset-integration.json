@@ -1,0 +1,12 @@
+{
+  "scope": "Production C++ queue envelopes, real isolated MQTT/SQLite, simulated node reset acknowledgments; no ESP32 outputs",
+  "automatic_smoke_clear_ignored": true,
+  "unsafe_reset_keeps_alert": true,
+  "explicit_reset_resolves": true,
+  "buzzer_override_cancelled": true,
+  "unique_alerts": 1,
+  "unique_message_deliveries": 3,
+  "manual_override_seconds": 300,
+  "reset_requests": 2,
+  "duplicate_logical_alerts": 0
+}

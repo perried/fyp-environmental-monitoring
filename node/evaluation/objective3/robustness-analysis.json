@@ -1,0 +1,62 @@
+[
+  {
+    "scenario": "flat",
+    "mode": "agg300",
+    "messages": 12,
+    "missing_raw_samples": 20,
+    "partial_windows": 12,
+    "slope_C_hour": 0.013048951048950147,
+    "correct_slope_classification": true,
+    "primary_trial_complete": false
+  },
+  {
+    "scenario": "flat",
+    "mode": "agg60",
+    "messages": 60,
+    "missing_raw_samples": 20,
+    "partial_windows": 20,
+    "slope_C_hour": 0.013457071408723974,
+    "correct_slope_classification": true,
+    "primary_trial_complete": false
+  },
+  {
+    "scenario": "flat",
+    "mode": "raw",
+    "messages": 700,
+    "missing_raw_samples": 20,
+    "partial_windows": 0,
+    "slope_C_hour": 0.013318275246983978,
+    "correct_slope_classification": true,
+    "primary_trial_complete": false
+  },
+  {
+    "scenario": "ramp",
+    "mode": "agg300",
+    "messages": 12,
+    "missing_raw_samples": 20,
+    "partial_windows": 12,
+    "slope_C_hour": 2.0127692307692313,
+    "correct_slope_classification": true,
+    "primary_trial_complete": false
+  },
+  {
+    "scenario": "ramp",
+    "mode": "agg60",
+    "messages": 60,
+    "missing_raw_samples": 20,
+    "partial_windows": 20,
+    "slope_C_hour": 2.012999166435121,
+    "correct_slope_classification": true,
+    "primary_trial_complete": false
+  },
+  {
+    "scenario": "ramp",
+    "mode": "raw",
+    "messages": 700,
+    "missing_raw_samples": 20,
+    "partial_windows": 0,
+    "slope_C_hour": 2.0134189601964354,
+    "correct_slope_classification": true,
+    "primary_trial_complete": false
+  }
+]

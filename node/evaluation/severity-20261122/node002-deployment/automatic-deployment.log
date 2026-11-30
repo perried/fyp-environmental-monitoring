@@ -1,0 +1,14 @@
+Connecting.............
+Traceback (most recent call last):
+  File "C:\Users\perie\Desktop\FYP\node\tests\deploy_severity_node002.py", line 29, in <module>
+    with esptool.detect_chip(args.port, baud=115200, connect_mode=args.before, connect_attempts=2) as rom:
+         ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Espressif\tools\python\v6.0.1\venv\Lib\site-packages\esptool\cmds.py", line 138, in detect_chip
+    detect_port.connect(connect_mode, connect_attempts, detecting=True)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Espressif\tools\python\v6.0.1\venv\Lib\site-packages\esptool\loader.py", line 881, in connect
+    raise FatalError(
+    ...<6 lines>...
+    )
+esptool.util.FatalError: Failed to connect to Espressif device: Wrong boot mode detected (0x13)! The chip needs to be in download mode.
+For troubleshooting steps visit: https://docs.espressif.com/projects/esptool/en/latest/troubleshooting.html

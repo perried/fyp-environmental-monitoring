@@ -1,0 +1,32 @@
+{
+  "node": [
+    {
+      "node_id": "NODE002",
+      "last_seen": "2026-11-20T13:55:28.900991Z"
+    }
+  ],
+  "temperature": [
+    {
+      "message_id": "NODE002-b42807341c5f5bf8d5239666f5f872c2-43",
+      "node_id": "NODE002",
+      "event_time": "2026-11-20T13:55:25.869492Z",
+      "raw_c": 27.6,
+      "filtered_c": 27.6,
+      "status": "NORMAL",
+      "active": 0,
+      "fan_on": 0,
+      "severity": "NONE",
+      "last_alarm_epoch": 0
+    }
+  ],
+  "configuration": [
+    {
+      "node_id": "NODE002",
+      "revision": 15,
+      "desired": "{\"temperature\": 28.5, \"humidity_low\": 40, \"humidity_high\": 55}",
+      "applied_revision": 15,
+      "applied_at": "2026-11-20T13:55:28.124527Z",
+      "last_error": null
+    }
+  ]
+}

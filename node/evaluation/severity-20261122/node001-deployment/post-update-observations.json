@@ -1,0 +1,1037 @@
+[
+  {
+    "elapsed_s": 0.26,
+    "server_time": "2026-11-22T10:55:57.142095Z",
+    "nodes": [
+      {
+        "node_id": "NODE002",
+        "site_id": "SITE002",
+        "node_name": "Site Node 2",
+        "firmware_version": null,
+        "installed_at": null,
+        "last_seen": "2026-11-22T10:55:55.193022Z",
+        "enabled": 1
+      },
+      {
+        "node_id": "NODE001",
+        "site_id": "SITE001",
+        "node_name": "Site Node 1",
+        "firmware_version": null,
+        "installed_at": null,
+        "last_seen": "2026-11-22T10:55:56.008729Z",
+        "enabled": 1
+      }
+    ],
+    "temperature_state": [
+      {
+        "message_id": "NODE002-bd83d750a0744da7da7e0b0eb613cdfd-2235",
+        "node_id": "NODE002",
+        "event_time": "2026-11-22T10:55:53.281997Z",
+        "raw_c": 28.3,
+        "filtered_c": 28.3,
+        "status": "NORMAL",
+        "active": 0,
+        "fan_on": 0,
+        "severity": "NONE",
+        "last_alarm_epoch": 0
+      },
+      {
+        "message_id": "NODE001-cdf3e6db121d1d22c21bf4821634b97d-27",
+        "node_id": "NODE001",
+        "event_time": "2026-11-22T10:55:54.530024Z",
+        "raw_c": 28.2,
+        "filtered_c": 28.2,
+        "status": "NORMAL",
+        "active": 0,
+        "fan_on": 0,
+        "severity": "NONE",
+        "last_alarm_epoch": 0
+      }
+    ],
+    "settings": [
+      {
+        "site_id": "SITE001",
+        "temperature": 28.5,
+        "humidity_low": 40.0,
+        "humidity_high": 55.0,
+        "updated_at": "2026-11-20T13:07:51.100389Z"
+      },
+      {
+        "site_id": "SITE002",
+        "temperature": 28.5,
+        "humidity_low": 40.0,
+        "humidity_high": 55.0,
+        "updated_at": "2026-11-20T13:29:05.974096Z"
+      }
+    ],
+    "latest": [
+      {
+        "sensor_id": "N1_SMK01",
+        "event_time": "2026-11-22T10:47:07.870331Z",
+        "received_at": "2026-11-22T10:47:08.538918Z",
+        "value": 0.0,
+        "aggregation_method": "raw",
+        "node_id": "NODE001",
+        "sensor_type": "smoke",
+        "unit": "status"
+      },
+      {
+        "sensor_id": "N1_SMK02",
+        "event_time": "2026-09-25T12:57:14.074599Z",
+        "received_at": "2026-09-25T12:57:15.746751Z",
+        "value": 0.0,
+        "aggregation_method": "raw",
+        "node_id": "NODE001",
+        "sensor_type": "smoke",
+        "unit": "status"
+      },
+      {
+        "sensor_id": "N1_TEMP01",
+        "event_time": "2026-11-22T10:55:54.530024Z",
+        "received_at": "2026-11-22T10:55:54.841378Z",
+        "value": 28.2,
+        "aggregation_method": "raw",
+        "node_id": "NODE001",
+        "sensor_type": "temperature",
+        "unit": "\u00b0C"
+      },
+      {
+        "sensor_id": "N1_TEMP02",
+        "event_time": "2026-09-25T12:57:13.171209Z",
+        "received_at": "2026-09-25T12:57:15.564335Z",
+        "value": 34.2,
+        "aggregation_method": "raw",
+        "node_id": "NODE001",
+        "sensor_type": "temperature",
+        "unit": "\u00b0C"
+      },
+      {
+        "sensor_id": "N1_HUM01",
+        "event_time": "2026-11-22T10:55:54.530064Z",
+        "received_at": "2026-11-22T10:55:54.866565Z",
+        "value": 63.5,
+        "aggregation_method": "raw",
+        "node_id": "NODE001",
+        "sensor_type": "humidity",
+        "unit": "%RH"
+      },
+      {
+        "sensor_id": "N1_HUM02",
+        "event_time": "2026-09-25T12:57:13.171271Z",
+        "received_at": "2026-09-25T12:57:15.813209Z",
+        "value": 36.0,
+        "aggregation_method": "raw",
+        "node_id": "NODE001",
+        "sensor_type": "humidity",
+        "unit": "%RH"
+      },
+      {
+        "sensor_id": "N1_PWR01",
+        "event_time": "2026-10-19T12:01:48.529537Z",
+        "received_at": "2026-10-19T12:01:58.821978Z",
+        "value": 0.0,
+        "aggregation_method": "raw",
+        "node_id": "NODE001",
+        "sensor_type": "power",
+        "unit": "status"
+      }
+    ],
+    "active_alerts": [
+      {
+        "alert_id": "A-b8d8d63027a08a3a617d5ae3b5b6bf4a",
+        "node_id": "NODE001",
+        "sensor_id": null,
+        "alert_type": "HUMIDITY_OUT_OF_RANGE",
+        "severity": "WARNING",
+        "priority": 2,
+        "message": "Room humidity outside 40.0-55.0 %RH for 60 seconds.",
+        "event_time": "2026-11-19T06:41:06.792418Z",
+        "received_at": "2026-11-19T06:43:57.973626Z",
+        "status": "ACTIVE",
+        "acknowledged_at": null,
+        "resolved_at": null,
+        "clock_skew_ms": 0,
+        "clock_quality": "utc",
+        "event_uptime_ms": null,
+        "simulated": 0,
+        "clearance_reason": null,
+        "cleared_at": null,
+        "device_resolved_at": null,
+        "resolution_source": null
+      },
+      {
+        "alert_id": "A-c29ce7793d22f0c40b39d2ba3c7fa29f",
+        "node_id": "NODE001",
+        "sensor_id": null,
+        "alert_type": "HUMIDITY_OUT_OF_RANGE",
+        "severity": "WARNING",
+        "priority": 2,
+        "message": "Room humidity outside 40.0-55.0 %RH for 60 seconds.",
+        "event_time": "1970-01-01T00:00:00.000000Z",
+        "received_at": "2026-11-19T13:42:24.667922Z",
+        "status": "ACTIVE",
+        "acknowledged_at": null,
+        "resolved_at": null,
+        "clock_skew_ms": 0,
+        "clock_quality": "utc",
+        "event_uptime_ms": null,
+        "simulated": 0,
+        "clearance_reason": null,
+        "cleared_at": null,
+        "device_resolved_at": null,
+        "resolution_source": null
+      },
+      {
+        "alert_id": "A-c5b73e9cca04aa713f64f9fe1feba35f",
+        "node_id": "NODE001",
+        "sensor_id": null,
+        "alert_type": "POWER_LOSS",
+        "severity": "CRITICAL",
+        "priority": 1,
+        "message": "Mains power lost (PC817 input confirmed).",
+        "event_time": "2026-11-22T10:45:13.427481Z",
+        "received_at": "2026-11-22T10:45:13.427481Z",
+        "status": "ACTIVE",
+        "acknowledged_at": null,
+        "resolved_at": null,
+        "clock_skew_ms": 0,
+        "clock_quality": "unknown",
+        "event_uptime_ms": 397,
+        "simulated": 0,
+        "clearance_reason": null,
+        "cleared_at": null,
+        "device_resolved_at": null,
+        "resolution_source": null,
+        "original_severity": "EMERGENCY"
+      }
+    ]
+  },
+  {
+    "elapsed_s": 15.31,
+    "server_time": "2026-11-22T10:56:12.093844Z",
+    "nodes": [
+      {
+        "node_id": "NODE002",
+        "site_id": "SITE002",
+        "node_name": "Site Node 2",
+        "firmware_version": null,
+        "installed_at": null,
+        "last_seen": "2026-11-22T10:56:11.186912Z",
+        "enabled": 1
+      },
+      {
+        "node_id": "NODE001",
+        "site_id": "SITE001",
+        "node_name": "Site Node 1",
+        "firmware_version": null,
+        "installed_at": null,
+        "last_seen": "2026-11-22T10:56:10.041264Z",
+        "enabled": 1
+      }
+    ],
+    "temperature_state": [
+      {
+        "message_id": "NODE001-cdf3e6db121d1d22c21bf4821634b97d-40",
+        "node_id": "NODE001",
+        "event_time": "2026-11-22T10:56:08.530069Z",
+        "raw_c": 28.2,
+        "filtered_c": 28.2,
+        "status": "NORMAL",
+        "active": 0,
+        "fan_on": 0,
+        "severity": "NONE",
+        "last_alarm_epoch": 0
+      },
+      {
+        "message_id": "NODE002-bd83d750a0744da7da7e0b0eb613cdfd-2252",
+        "node_id": "NODE002",
+        "event_time": "2026-11-22T10:56:09.281954Z",
+        "raw_c": 28.3,
+        "filtered_c": 28.3,
+        "status": "NORMAL",
+        "active": 0,
+        "fan_on": 0,
+        "severity": "NONE",
+        "last_alarm_epoch": 0
+      }
+    ],
+    "settings": [
+      {
+        "site_id": "SITE001",
+        "temperature": 28.5,
+        "humidity_low": 40.0,
+        "humidity_high": 55.0,
+        "updated_at": "2026-11-20T13:07:51.100389Z"
+      },
+      {
+        "site_id": "SITE002",
+        "temperature": 28.5,
+        "humidity_low": 40.0,
+        "humidity_high": 55.0,
+        "updated_at": "2026-11-20T13:29:05.974096Z"
+      }
+    ],
+    "latest": [
+      {
+        "sensor_id": "N1_SMK01",
+        "event_time": "2026-11-22T10:47:07.870331Z",
+        "received_at": "2026-11-22T10:47:08.538918Z",
+        "value": 0.0,
+        "aggregation_method": "raw",
+        "node_id": "NODE001",
+        "sensor_type": "smoke",
+        "unit": "status"
+      },
+      {
+        "sensor_id": "N1_SMK02",
+        "event_time": "2026-09-25T12:57:14.074599Z",
+        "received_at": "2026-09-25T12:57:15.746751Z",
+        "value": 0.0,
+        "aggregation_method": "raw",
+        "node_id": "NODE001",
+        "sensor_type": "smoke",
+        "unit": "status"
+      },
+      {
+        "sensor_id": "N1_TEMP01",
+        "event_time": "2026-11-22T10:56:08.530069Z",
+        "received_at": "2026-11-22T10:56:09.850851Z",
+        "value": 28.2,
+        "aggregation_method": "raw",
+        "node_id": "NODE001",
+        "sensor_type": "temperature",
+        "unit": "\u00b0C"
+      },
+      {
+        "sensor_id": "N1_TEMP02",
+        "event_time": "2026-09-25T12:57:13.171209Z",
+        "received_at": "2026-09-25T12:57:15.564335Z",
+        "value": 34.2,
+        "aggregation_method": "raw",
+        "node_id": "NODE001",
+        "sensor_type": "temperature",
+        "unit": "\u00b0C"
+      },
+      {
+        "sensor_id": "N1_HUM01",
+        "event_time": "2026-11-22T10:56:08.530109Z",
+        "received_at": "2026-11-22T10:56:09.876017Z",
+        "value": 63.7,
+        "aggregation_method": "raw",
+        "node_id": "NODE001",
+        "sensor_type": "humidity",
+        "unit": "%RH"
+      },
+      {
+        "sensor_id": "N1_HUM02",
+        "event_time": "2026-09-25T12:57:13.171271Z",
+        "received_at": "2026-09-25T12:57:15.813209Z",
+        "value": 36.0,
+        "aggregation_method": "raw",
+        "node_id": "NODE001",
+        "sensor_type": "humidity",
+        "unit": "%RH"
+      },
+      {
+        "sensor_id": "N1_PWR01",
+        "event_time": "2026-10-19T12:01:48.529537Z",
+        "received_at": "2026-10-19T12:01:58.821978Z",
+        "value": 0.0,
+        "aggregation_method": "raw",
+        "node_id": "NODE001",
+        "sensor_type": "power",
+        "unit": "status"
+      }
+    ],
+    "active_alerts": [
+      {
+        "alert_id": "A-b8d8d63027a08a3a617d5ae3b5b6bf4a",
+        "node_id": "NODE001",
+        "sensor_id": null,
+        "alert_type": "HUMIDITY_OUT_OF_RANGE",
+        "severity": "WARNING",
+        "priority": 2,
+        "message": "Room humidity outside 40.0-55.0 %RH for 60 seconds.",
+        "event_time": "2026-11-19T06:41:06.792418Z",
+        "received_at": "2026-11-19T06:43:57.973626Z",
+        "status": "ACTIVE",
+        "acknowledged_at": null,
+        "resolved_at": null,
+        "clock_skew_ms": 0,
+        "clock_quality": "utc",
+        "event_uptime_ms": null,
+        "simulated": 0,
+        "clearance_reason": null,
+        "cleared_at": null,
+        "device_resolved_at": null,
+        "resolution_source": null
+      },
+      {
+        "alert_id": "A-c29ce7793d22f0c40b39d2ba3c7fa29f",
+        "node_id": "NODE001",
+        "sensor_id": null,
+        "alert_type": "HUMIDITY_OUT_OF_RANGE",
+        "severity": "WARNING",
+        "priority": 2,
+        "message": "Room humidity outside 40.0-55.0 %RH for 60 seconds.",
+        "event_time": "1970-01-01T00:00:00.000000Z",
+        "received_at": "2026-11-19T13:42:24.667922Z",
+        "status": "ACTIVE",
+        "acknowledged_at": null,
+        "resolved_at": null,
+        "clock_skew_ms": 0,
+        "clock_quality": "utc",
+        "event_uptime_ms": null,
+        "simulated": 0,
+        "clearance_reason": null,
+        "cleared_at": null,
+        "device_resolved_at": null,
+        "resolution_source": null
+      },
+      {
+        "alert_id": "A-c5b73e9cca04aa713f64f9fe1feba35f",
+        "node_id": "NODE001",
+        "sensor_id": null,
+        "alert_type": "POWER_LOSS",
+        "severity": "CRITICAL",
+        "priority": 1,
+        "message": "Mains power lost (PC817 input confirmed).",
+        "event_time": "2026-11-22T10:45:13.427481Z",
+        "received_at": "2026-11-22T10:45:13.427481Z",
+        "status": "ACTIVE",
+        "acknowledged_at": null,
+        "resolved_at": null,
+        "clock_skew_ms": 0,
+        "clock_quality": "unknown",
+        "event_uptime_ms": 397,
+        "simulated": 0,
+        "clearance_reason": null,
+        "cleared_at": null,
+        "device_resolved_at": null,
+        "resolution_source": null,
+        "original_severity": "EMERGENCY"
+      }
+    ]
+  },
+  {
+    "elapsed_s": 30.4,
+    "server_time": "2026-11-22T10:56:27.221091Z",
+    "nodes": [
+      {
+        "node_id": "NODE002",
+        "site_id": "SITE002",
+        "node_name": "Site Node 2",
+        "firmware_version": null,
+        "installed_at": null,
+        "last_seen": "2026-11-22T10:56:25.216323Z",
+        "enabled": 1
+      },
+      {
+        "node_id": "NODE001",
+        "site_id": "SITE001",
+        "node_name": "Site Node 1",
+        "firmware_version": null,
+        "installed_at": null,
+        "last_seen": "2026-11-22T10:56:26.032677Z",
+        "enabled": 1
+      }
+    ],
+    "temperature_state": [
+      {
+        "message_id": "NODE002-bd83d750a0744da7da7e0b0eb613cdfd-2268",
+        "node_id": "NODE002",
+        "event_time": "2026-11-22T10:56:23.282042Z",
+        "raw_c": 28.3,
+        "filtered_c": 28.4,
+        "status": "NORMAL",
+        "active": 0,
+        "fan_on": 0,
+        "severity": "NONE",
+        "last_alarm_epoch": 0
+      },
+      {
+        "message_id": "NODE001-cdf3e6db121d1d22c21bf4821634b97d-54",
+        "node_id": "NODE001",
+        "event_time": "2026-11-22T10:56:24.530020Z",
+        "raw_c": 28.2,
+        "filtered_c": 28.2,
+        "status": "NORMAL",
+        "active": 0,
+        "fan_on": 0,
+        "severity": "NONE",
+        "last_alarm_epoch": 0
+      }
+    ],
+    "settings": [
+      {
+        "site_id": "SITE001",
+        "temperature": 28.5,
+        "humidity_low": 40.0,
+        "humidity_high": 55.0,
+        "updated_at": "2026-11-20T13:07:51.100389Z"
+      },
+      {
+        "site_id": "SITE002",
+        "temperature": 28.5,
+        "humidity_low": 40.0,
+        "humidity_high": 55.0,
+        "updated_at": "2026-11-20T13:29:05.974096Z"
+      }
+    ],
+    "latest": [
+      {
+        "sensor_id": "N1_SMK01",
+        "event_time": "2026-11-22T10:47:07.870331Z",
+        "received_at": "2026-11-22T10:47:08.538918Z",
+        "value": 0.0,
+        "aggregation_method": "raw",
+        "node_id": "NODE001",
+        "sensor_type": "smoke",
+        "unit": "status"
+      },
+      {
+        "sensor_id": "N1_SMK02",
+        "event_time": "2026-09-25T12:57:14.074599Z",
+        "received_at": "2026-09-25T12:57:15.746751Z",
+        "value": 0.0,
+        "aggregation_method": "raw",
+        "node_id": "NODE001",
+        "sensor_type": "smoke",
+        "unit": "status"
+      },
+      {
+        "sensor_id": "N1_TEMP01",
+        "event_time": "2026-11-22T10:56:24.530020Z",
+        "received_at": "2026-11-22T10:56:24.863847Z",
+        "value": 28.2,
+        "aggregation_method": "raw",
+        "node_id": "NODE001",
+        "sensor_type": "temperature",
+        "unit": "\u00b0C"
+      },
+      {
+        "sensor_id": "N1_TEMP02",
+        "event_time": "2026-09-25T12:57:13.171209Z",
+        "received_at": "2026-09-25T12:57:15.564335Z",
+        "value": 34.2,
+        "aggregation_method": "raw",
+        "node_id": "NODE001",
+        "sensor_type": "temperature",
+        "unit": "\u00b0C"
+      },
+      {
+        "sensor_id": "N1_HUM01",
+        "event_time": "2026-11-22T10:56:24.530060Z",
+        "received_at": "2026-11-22T10:56:24.973892Z",
+        "value": 63.5,
+        "aggregation_method": "raw",
+        "node_id": "NODE001",
+        "sensor_type": "humidity",
+        "unit": "%RH"
+      },
+      {
+        "sensor_id": "N1_HUM02",
+        "event_time": "2026-09-25T12:57:13.171271Z",
+        "received_at": "2026-09-25T12:57:15.813209Z",
+        "value": 36.0,
+        "aggregation_method": "raw",
+        "node_id": "NODE001",
+        "sensor_type": "humidity",
+        "unit": "%RH"
+      },
+      {
+        "sensor_id": "N1_PWR01",
+        "event_time": "2026-10-19T12:01:48.529537Z",
+        "received_at": "2026-10-19T12:01:58.821978Z",
+        "value": 0.0,
+        "aggregation_method": "raw",
+        "node_id": "NODE001",
+        "sensor_type": "power",
+        "unit": "status"
+      }
+    ],
+    "active_alerts": [
+      {
+        "alert_id": "A-b8d8d63027a08a3a617d5ae3b5b6bf4a",
+        "node_id": "NODE001",
+        "sensor_id": null,
+        "alert_type": "HUMIDITY_OUT_OF_RANGE",
+        "severity": "WARNING",
+        "priority": 2,
+        "message": "Room humidity outside 40.0-55.0 %RH for 60 seconds.",
+        "event_time": "2026-11-19T06:41:06.792418Z",
+        "received_at": "2026-11-19T06:43:57.973626Z",
+        "status": "ACTIVE",
+        "acknowledged_at": null,
+        "resolved_at": null,
+        "clock_skew_ms": 0,
+        "clock_quality": "utc",
+        "event_uptime_ms": null,
+        "simulated": 0,
+        "clearance_reason": null,
+        "cleared_at": null,
+        "device_resolved_at": null,
+        "resolution_source": null
+      },
+      {
+        "alert_id": "A-c29ce7793d22f0c40b39d2ba3c7fa29f",
+        "node_id": "NODE001",
+        "sensor_id": null,
+        "alert_type": "HUMIDITY_OUT_OF_RANGE",
+        "severity": "WARNING",
+        "priority": 2,
+        "message": "Room humidity outside 40.0-55.0 %RH for 60 seconds.",
+        "event_time": "1970-01-01T00:00:00.000000Z",
+        "received_at": "2026-11-19T13:42:24.667922Z",
+        "status": "ACTIVE",
+        "acknowledged_at": null,
+        "resolved_at": null,
+        "clock_skew_ms": 0,
+        "clock_quality": "utc",
+        "event_uptime_ms": null,
+        "simulated": 0,
+        "clearance_reason": null,
+        "cleared_at": null,
+        "device_resolved_at": null,
+        "resolution_source": null
+      },
+      {
+        "alert_id": "A-c5b73e9cca04aa713f64f9fe1feba35f",
+        "node_id": "NODE001",
+        "sensor_id": null,
+        "alert_type": "POWER_LOSS",
+        "severity": "CRITICAL",
+        "priority": 1,
+        "message": "Mains power lost (PC817 input confirmed).",
+        "event_time": "2026-11-22T10:45:13.427481Z",
+        "received_at": "2026-11-22T10:45:13.427481Z",
+        "status": "ACTIVE",
+        "acknowledged_at": null,
+        "resolved_at": null,
+        "clock_skew_ms": 0,
+        "clock_quality": "unknown",
+        "event_uptime_ms": 397,
+        "simulated": 0,
+        "clearance_reason": null,
+        "cleared_at": null,
+        "device_resolved_at": null,
+        "resolution_source": null,
+        "original_severity": "EMERGENCY"
+      }
+    ]
+  },
+  {
+    "elapsed_s": 45.6,
+    "server_time": "2026-11-22T10:56:42.395189Z",
+    "nodes": [
+      {
+        "node_id": "NODE002",
+        "site_id": "SITE002",
+        "node_name": "Site Node 2",
+        "firmware_version": null,
+        "installed_at": null,
+        "last_seen": "2026-11-22T10:56:41.141163Z",
+        "enabled": 1
+      },
+      {
+        "node_id": "NODE001",
+        "site_id": "SITE001",
+        "node_name": "Site Node 1",
+        "firmware_version": null,
+        "installed_at": null,
+        "last_seen": "2026-11-22T10:56:42.029963Z",
+        "enabled": 1
+      }
+    ],
+    "temperature_state": [
+      {
+        "message_id": "NODE002-bd83d750a0744da7da7e0b0eb613cdfd-2285",
+        "node_id": "NODE002",
+        "event_time": "2026-11-22T10:56:39.281780Z",
+        "raw_c": 28.4,
+        "filtered_c": 28.3,
+        "status": "NORMAL",
+        "active": 0,
+        "fan_on": 0,
+        "severity": "NONE",
+        "last_alarm_epoch": 0
+      },
+      {
+        "message_id": "NODE001-cdf3e6db121d1d22c21bf4821634b97d-71",
+        "node_id": "NODE001",
+        "event_time": "2026-11-22T10:56:40.530069Z",
+        "raw_c": 28.2,
+        "filtered_c": 28.2,
+        "status": "NORMAL",
+        "active": 0,
+        "fan_on": 0,
+        "severity": "NONE",
+        "last_alarm_epoch": 0
+      }
+    ],
+    "settings": [
+      {
+        "site_id": "SITE001",
+        "temperature": 28.5,
+        "humidity_low": 40.0,
+        "humidity_high": 55.0,
+        "updated_at": "2026-11-20T13:07:51.100389Z"
+      },
+      {
+        "site_id": "SITE002",
+        "temperature": 28.5,
+        "humidity_low": 40.0,
+        "humidity_high": 55.0,
+        "updated_at": "2026-11-20T13:29:05.974096Z"
+      }
+    ],
+    "latest": [
+      {
+        "sensor_id": "N1_SMK01",
+        "event_time": "2026-11-22T10:56:39.427042Z",
+        "received_at": "2026-11-22T10:56:39.873435Z",
+        "value": 0.0,
+        "aggregation_method": "raw",
+        "node_id": "NODE001",
+        "sensor_type": "smoke",
+        "unit": "status"
+      },
+      {
+        "sensor_id": "N1_SMK02",
+        "event_time": "2026-09-25T12:57:14.074599Z",
+        "received_at": "2026-09-25T12:57:15.746751Z",
+        "value": 0.0,
+        "aggregation_method": "raw",
+        "node_id": "NODE001",
+        "sensor_type": "smoke",
+        "unit": "status"
+      },
+      {
+        "sensor_id": "N1_TEMP01",
+        "event_time": "2026-11-22T10:56:38.530013Z",
+        "received_at": "2026-11-22T10:56:39.841764Z",
+        "value": 28.2,
+        "aggregation_method": "raw",
+        "node_id": "NODE001",
+        "sensor_type": "temperature",
+        "unit": "\u00b0C"
+      },
+      {
+        "sensor_id": "N1_TEMP02",
+        "event_time": "2026-09-25T12:57:13.171209Z",
+        "received_at": "2026-09-25T12:57:15.564335Z",
+        "value": 34.2,
+        "aggregation_method": "raw",
+        "node_id": "NODE001",
+        "sensor_type": "temperature",
+        "unit": "\u00b0C"
+      },
+      {
+        "sensor_id": "N1_HUM01",
+        "event_time": "2026-11-22T10:56:38.530053Z",
+        "received_at": "2026-11-22T10:56:39.880457Z",
+        "value": 63.6,
+        "aggregation_method": "raw",
+        "node_id": "NODE001",
+        "sensor_type": "humidity",
+        "unit": "%RH"
+      },
+      {
+        "sensor_id": "N1_HUM02",
+        "event_time": "2026-09-25T12:57:13.171271Z",
+        "received_at": "2026-09-25T12:57:15.813209Z",
+        "value": 36.0,
+        "aggregation_method": "raw",
+        "node_id": "NODE001",
+        "sensor_type": "humidity",
+        "unit": "%RH"
+      },
+      {
+        "sensor_id": "N1_PWR01",
+        "event_time": "2026-10-19T12:01:48.529537Z",
+        "received_at": "2026-10-19T12:01:58.821978Z",
+        "value": 0.0,
+        "aggregation_method": "raw",
+        "node_id": "NODE001",
+        "sensor_type": "power",
+        "unit": "status"
+      }
+    ],
+    "active_alerts": [
+      {
+        "alert_id": "A-b8d8d63027a08a3a617d5ae3b5b6bf4a",
+        "node_id": "NODE001",
+        "sensor_id": null,
+        "alert_type": "HUMIDITY_OUT_OF_RANGE",
+        "severity": "WARNING",
+        "priority": 2,
+        "message": "Room humidity outside 40.0-55.0 %RH for 60 seconds.",
+        "event_time": "2026-11-19T06:41:06.792418Z",
+        "received_at": "2026-11-19T06:43:57.973626Z",
+        "status": "ACTIVE",
+        "acknowledged_at": null,
+        "resolved_at": null,
+        "clock_skew_ms": 0,
+        "clock_quality": "utc",
+        "event_uptime_ms": null,
+        "simulated": 0,
+        "clearance_reason": null,
+        "cleared_at": null,
+        "device_resolved_at": null,
+        "resolution_source": null
+      },
+      {
+        "alert_id": "A-c29ce7793d22f0c40b39d2ba3c7fa29f",
+        "node_id": "NODE001",
+        "sensor_id": null,
+        "alert_type": "HUMIDITY_OUT_OF_RANGE",
+        "severity": "WARNING",
+        "priority": 2,
+        "message": "Room humidity outside 40.0-55.0 %RH for 60 seconds.",
+        "event_time": "1970-01-01T00:00:00.000000Z",
+        "received_at": "2026-11-19T13:42:24.667922Z",
+        "status": "ACTIVE",
+        "acknowledged_at": null,
+        "resolved_at": null,
+        "clock_skew_ms": 0,
+        "clock_quality": "utc",
+        "event_uptime_ms": null,
+        "simulated": 0,
+        "clearance_reason": null,
+        "cleared_at": null,
+        "device_resolved_at": null,
+        "resolution_source": null
+      },
+      {
+        "alert_id": "A-c5b73e9cca04aa713f64f9fe1feba35f",
+        "node_id": "NODE001",
+        "sensor_id": null,
+        "alert_type": "POWER_LOSS",
+        "severity": "CRITICAL",
+        "priority": 1,
+        "message": "Mains power lost (PC817 input confirmed).",
+        "event_time": "2026-11-22T10:45:13.427481Z",
+        "received_at": "2026-11-22T10:45:13.427481Z",
+        "status": "ACTIVE",
+        "acknowledged_at": null,
+        "resolved_at": null,
+        "clock_skew_ms": 0,
+        "clock_quality": "unknown",
+        "event_uptime_ms": 397,
+        "simulated": 0,
+        "clearance_reason": null,
+        "cleared_at": null,
+        "device_resolved_at": null,
+        "resolution_source": null,
+        "original_severity": "EMERGENCY"
+      }
+    ]
+  },
+  {
+    "elapsed_s": 60.99,
+    "server_time": "2026-11-22T10:56:57.782502Z",
+    "nodes": [
+      {
+        "node_id": "NODE002",
+        "site_id": "SITE002",
+        "node_name": "Site Node 2",
+        "firmware_version": null,
+        "installed_at": null,
+        "last_seen": "2026-11-22T10:56:57.209043Z",
+        "enabled": 1
+      },
+      {
+        "node_id": "NODE001",
+        "site_id": "SITE001",
+        "node_name": "Site Node 1",
+        "firmware_version": null,
+        "installed_at": null,
+        "last_seen": "2026-11-22T10:56:56.012691Z",
+        "enabled": 1
+      }
+    ],
+    "temperature_state": [
+      {
+        "message_id": "NODE001-cdf3e6db121d1d22c21bf4821634b97d-87",
+        "node_id": "NODE001",
+        "event_time": "2026-11-22T10:56:54.530059Z",
+        "raw_c": 28.2,
+        "filtered_c": 28.2,
+        "status": "NORMAL",
+        "active": 0,
+        "fan_on": 0,
+        "severity": "NONE",
+        "last_alarm_epoch": 0
+      },
+      {
+        "message_id": "NODE002-bd83d750a0744da7da7e0b0eb613cdfd-2302",
+        "node_id": "NODE002",
+        "event_time": "2026-11-22T10:56:55.283001Z",
+        "raw_c": 28.4,
+        "filtered_c": 28.4,
+        "status": "NORMAL",
+        "active": 0,
+        "fan_on": 0,
+        "severity": "NONE",
+        "last_alarm_epoch": 0
+      }
+    ],
+    "settings": [
+      {
+        "site_id": "SITE001",
+        "temperature": 28.5,
+        "humidity_low": 40.0,
+        "humidity_high": 55.0,
+        "updated_at": "2026-11-20T13:07:51.100389Z"
+      },
+      {
+        "site_id": "SITE002",
+        "temperature": 28.5,
+        "humidity_low": 40.0,
+        "humidity_high": 55.0,
+        "updated_at": "2026-11-20T13:29:05.974096Z"
+      }
+    ],
+    "latest": [
+      {
+        "sensor_id": "N1_SMK01",
+        "event_time": "2026-11-22T10:56:54.428042Z",
+        "received_at": "2026-11-22T10:56:54.904282Z",
+        "value": 0.0,
+        "aggregation_method": "raw",
+        "node_id": "NODE001",
+        "sensor_type": "smoke",
+        "unit": "status"
+      },
+      {
+        "sensor_id": "N1_SMK02",
+        "event_time": "2026-09-25T12:57:14.074599Z",
+        "received_at": "2026-09-25T12:57:15.746751Z",
+        "value": 0.0,
+        "aggregation_method": "raw",
+        "node_id": "NODE001",
+        "sensor_type": "smoke",
+        "unit": "status"
+      },
+      {
+        "sensor_id": "N1_TEMP01",
+        "event_time": "2026-11-22T10:56:54.530059Z",
+        "received_at": "2026-11-22T10:56:54.876860Z",
+        "value": 28.2,
+        "aggregation_method": "raw",
+        "node_id": "NODE001",
+        "sensor_type": "temperature",
+        "unit": "\u00b0C"
+      },
+      {
+        "sensor_id": "N1_TEMP02",
+        "event_time": "2026-09-25T12:57:13.171209Z",
+        "received_at": "2026-09-25T12:57:15.564335Z",
+        "value": 34.2,
+        "aggregation_method": "raw",
+        "node_id": "NODE001",
+        "sensor_type": "temperature",
+        "unit": "\u00b0C"
+      },
+      {
+        "sensor_id": "N1_HUM01",
+        "event_time": "2026-11-22T10:56:54.530099Z",
+        "received_at": "2026-11-22T10:56:54.911786Z",
+        "value": 63.7,
+        "aggregation_method": "raw",
+        "node_id": "NODE001",
+        "sensor_type": "humidity",
+        "unit": "%RH"
+      },
+      {
+        "sensor_id": "N1_HUM02",
+        "event_time": "2026-09-25T12:57:13.171271Z",
+        "received_at": "2026-09-25T12:57:15.813209Z",
+        "value": 36.0,
+        "aggregation_method": "raw",
+        "node_id": "NODE001",
+        "sensor_type": "humidity",
+        "unit": "%RH"
+      },
+      {
+        "sensor_id": "N1_PWR01",
+        "event_time": "2026-10-19T12:01:48.529537Z",
+        "received_at": "2026-10-19T12:01:58.821978Z",
+        "value": 0.0,
+        "aggregation_method": "raw",
+        "node_id": "NODE001",
+        "sensor_type": "power",
+        "unit": "status"
+      }
+    ],
+    "active_alerts": [
+      {
+        "alert_id": "A-b8d8d63027a08a3a617d5ae3b5b6bf4a",
+        "node_id": "NODE001",
+        "sensor_id": null,
+        "alert_type": "HUMIDITY_OUT_OF_RANGE",
+        "severity": "WARNING",
+        "priority": 2,
+        "message": "Room humidity outside 40.0-55.0 %RH for 60 seconds.",
+        "event_time": "2026-11-19T06:41:06.792418Z",
+        "received_at": "2026-11-19T06:43:57.973626Z",
+        "status": "ACTIVE",
+        "acknowledged_at": null,
+        "resolved_at": null,
+        "clock_skew_ms": 0,
+        "clock_quality": "utc",
+        "event_uptime_ms": null,
+        "simulated": 0,
+        "clearance_reason": null,
+        "cleared_at": null,
+        "device_resolved_at": null,
+        "resolution_source": null
+      },
+      {
+        "alert_id": "A-c29ce7793d22f0c40b39d2ba3c7fa29f",
+        "node_id": "NODE001",
+        "sensor_id": null,
+        "alert_type": "HUMIDITY_OUT_OF_RANGE",
+        "severity": "WARNING",
+        "priority": 2,
+        "message": "Room humidity outside 40.0-55.0 %RH for 60 seconds.",
+        "event_time": "1970-01-01T00:00:00.000000Z",
+        "received_at": "2026-11-19T13:42:24.667922Z",
+        "status": "ACTIVE",
+        "acknowledged_at": null,
+        "resolved_at": null,
+        "clock_skew_ms": 0,
+        "clock_quality": "utc",
+        "event_uptime_ms": null,
+        "simulated": 0,
+        "clearance_reason": null,
+        "cleared_at": null,
+        "device_resolved_at": null,
+        "resolution_source": null
+      },
+      {
+        "alert_id": "A-c5b73e9cca04aa713f64f9fe1feba35f",
+        "node_id": "NODE001",
+        "sensor_id": null,
+        "alert_type": "POWER_LOSS",
+        "severity": "CRITICAL",
+        "priority": 1,
+        "message": "Mains power lost (PC817 input confirmed).",
+        "event_time": "2026-11-22T10:45:13.427481Z",
+        "received_at": "2026-11-22T10:45:13.427481Z",
+        "status": "ACTIVE",
+        "acknowledged_at": null,
+        "resolved_at": null,
+        "clock_skew_ms": 0,
+        "clock_quality": "unknown",
+        "event_uptime_ms": 397,
+        "simulated": 0,
+        "clearance_reason": null,
+        "cleared_at": null,
+        "device_resolved_at": null,
+        "resolution_source": null,
+        "original_severity": "EMERGENCY"
+      }
+    ]
+  }
+]

@@ -1,0 +1,8 @@
+{
+  "full_flash_byte_identical": true,
+  "bytes_verified": 4194304,
+  "sha256": "0e32a6cc409530b4d3932a0bd816171585ab15ff4e2299e7ec65a194a7b26d21",
+  "esptool_version": "5.3.0",
+  "verification_before_application_restart": true,
+  "nvs_restored_from_backup": true
+}

@@ -1,0 +1,56 @@
+{
+  "node_id": "NODE001",
+  "port": "COM4",
+  "mac": "1c:c3:ab:c2:7d:d8",
+  "partitions": [
+    {
+      "type": 1,
+      "subtype": 2,
+      "offset": 36864,
+      "size": 20480,
+      "label": "nvs"
+    },
+    {
+      "type": 1,
+      "subtype": 0,
+      "offset": 57344,
+      "size": 8192,
+      "label": "otadata"
+    },
+    {
+      "type": 0,
+      "subtype": 16,
+      "offset": 65536,
+      "size": 1310720,
+      "label": "app0"
+    },
+    {
+      "type": 0,
+      "subtype": 17,
+      "offset": 1376256,
+      "size": 1310720,
+      "label": "app1"
+    },
+    {
+      "type": 1,
+      "subtype": 130,
+      "offset": 2686976,
+      "size": 1441792,
+      "label": "spiffs"
+    },
+    {
+      "type": 1,
+      "subtype": 3,
+      "offset": 4128768,
+      "size": 65536,
+      "label": "coredump"
+    }
+  ],
+  "partition_table_matches": true,
+  "backup_bytes": 4194304,
+  "backup_sha256": "462bb9261aa6bfbe0eb96f1c3c69928438ce1adab7306ec1dc9a09bfd163935e",
+  "image_bytes": 1210688,
+  "image_sha256": "880e5d452ce88bea0f2e5e5c3abe70b8aa1ab623b64571eb177a37c41452cb5c",
+  "application_offset": 65536,
+  "erase_end": 1277952
+}
